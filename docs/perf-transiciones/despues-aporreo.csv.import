@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://b0ug7b3x3t18p"
+
+[deps]
+
+files=["res://docs/perf-transiciones/despues-aporreo.t.translation", "res://docs/perf-transiciones/despues-aporreo.nombre.translation", "res://docs/perf-transiciones/despues-aporreo.dur.translation", "res://docs/perf-transiciones/despues-aporreo.frames.translation", "res://docs/perf-transiciones/despues-aporreo.max.translation", "res://docs/perf-transiciones/despues-aporreo.sobre.translation", "res://docs/perf-transiciones/despues-aporreo.sobre.translation", "res://docs/perf-transiciones/despues-aporreo.pipelines.translation", "res://docs/perf-transiciones/despues-aporreo.detalle.translation"]
+
+source_file="res://docs/perf-transiciones/despues-aporreo.csv"
+dest_files=["res://docs/perf-transiciones/despues-aporreo.t.translation", "res://docs/perf-transiciones/despues-aporreo.nombre.translation", "res://docs/perf-transiciones/despues-aporreo.dur.translation", "res://docs/perf-transiciones/despues-aporreo.frames.translation", "res://docs/perf-transiciones/despues-aporreo.max.translation", "res://docs/perf-transiciones/despues-aporreo.sobre.translation", "res://docs/perf-transiciones/despues-aporreo.sobre.translation", "res://docs/perf-transiciones/despues-aporreo.pipelines.translation", "res://docs/perf-transiciones/despues-aporreo.detalle.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://db2v6bsr2756o"
+
+[deps]
+
+files=["res://docs/perf-transiciones/despues-caliente.t.translation", "res://docs/perf-transiciones/despues-caliente.nombre.translation", "res://docs/perf-transiciones/despues-caliente.dur.translation", "res://docs/perf-transiciones/despues-caliente.frames.translation", "res://docs/perf-transiciones/despues-caliente.max.translation", "res://docs/perf-transiciones/despues-caliente.sobre.translation", "res://docs/perf-transiciones/despues-caliente.sobre.translation", "res://docs/perf-transiciones/despues-caliente.pipelines.translation", "res://docs/perf-transiciones/despues-caliente.detalle.translation"]
+
+source_file="res://docs/perf-transiciones/despues-caliente.csv"
+dest_files=["res://docs/perf-transiciones/despues-caliente.t.translation", "res://docs/perf-transiciones/despues-caliente.nombre.translation", "res://docs/perf-transiciones/despues-caliente.dur.translation", "res://docs/perf-transiciones/despues-caliente.frames.translation", "res://docs/perf-transiciones/despues-caliente.max.translation", "res://docs/perf-transiciones/despues-caliente.sobre.translation", "res://docs/perf-transiciones/despues-caliente.sobre.translation", "res://docs/perf-transiciones/despues-caliente.pipelines.translation", "res://docs/perf-transiciones/despues-caliente.detalle.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

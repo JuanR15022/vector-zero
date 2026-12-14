@@ -1,0 +1,383 @@
+{
+  "_comentario": "Configuración de voces de VECTOR ZERO (tools/voces/generar_voces.py). Cambiar una voz, un ajuste o un filtro regenera solo las líneas afectadas. Detalle y licencias en docs/VOCES.md.",
+  "version_proceso": 3,
+  "salida": "assets/voces/es",
+  "frecuencia": 22050,
+  "calidad_ogg": 2,
+  "rms_objetivo_db": -18,
+  "pico_max_db": -1.5,
+  "_comentario_nivel": "rms_objetivo_db es el nivel de la parte hablada con ponderación de sonoridad (generar_voces.ponderar). pausas: segundos de silencio entre frases según cómo cierran (se multiplican por pausa_factor del personaje) y tope de los silencios dentro de una frase.",
+  "pausas": {
+    "frase": 0.3,
+    "exclamacion": 0.26,
+    "suspensivos": 0.46,
+    "max_interna": 0.34,
+    "factor_radio": 0.8
+  },
+  "modelos": {
+    "ald": {
+      "archivo": "es_MX-ald-medium/es_MX-ald-medium.onnx",
+      "licencia": "Unlicense (dataset ald); base rdh CC0"
+    },
+    "claude": {
+      "archivo": "es_MX-claude-high/es_MX-claude-high.onnx",
+      "licencia": "Apache-2.0 (según su MODEL_CARD; procedencia del dataset sin verificar)"
+    },
+    "sharvard": {
+      "archivo": "es_ES-sharvard-medium/es_ES-sharvard-medium.onnx",
+      "licencia": "CC BY 3.0 (dataset Sharvard, Univ. de Edimburgo); base hifi_tts_92 CC BY 4.0: requiere atribución"
+    },
+    "davefx": {
+      "archivo": "es_ES-davefx-medium/es_ES-davefx-medium.onnx",
+      "licencia": "CC0 (dataset davefx); base rdh CC0"
+    },
+    "carlfm": {
+      "archivo": "es_ES-carlfm-x_low/es_ES-carlfm-x_low.onnx",
+      "licencia": "Dominio público (dataset carlfm01)"
+    }
+  },
+  "personajes": {
+    "mateo": {
+      "modelo": "ald",
+      "hablante": 0,
+      "length_scale": 0.92,
+      "noise_scale": 0.667,
+      "noise_w": 0.6,
+      "semitonos": 0,
+      "filtro_radio": "radio",
+      "filtro_cine": "cine",
+      "presencia_db": 2
+    },
+    "clara": {
+      "modelo": "claude",
+      "hablante": 0,
+      "length_scale": 0.92,
+      "noise_scale": 0.667,
+      "noise_w": 0.7,
+      "semitonos": 0.5,
+      "filtro_radio": "radio",
+      "filtro_cine": "cine"
+    },
+    "mendez": {
+      "modelo": "sharvard",
+      "hablante": 1,
+      "length_scale": 1.02,
+      "noise_scale": 0.5,
+      "noise_w": 0.4,
+      "semitonos": -1.5,
+      "filtro_radio": "mando",
+      "filtro_cine": "cine"
+    },
+    "krane": {
+      "modelo": "davefx",
+      "hablante": 0,
+      "length_scale": 1,
+      "noise_scale": 0.6,
+      "noise_w": 0.5,
+      "semitonos": -2,
+      "filtro_radio": "radio_sucia",
+      "filtro_cine": "cine"
+    },
+    "abaco": {
+      "modelo": "sharvard",
+      "hablante": 0,
+      "length_scale": 1.1,
+      "noise_scale": 0.3,
+      "noise_w": 0.15,
+      "semitonos": -3,
+      "filtro_radio": "sintetico",
+      "filtro_cine": "sintetico_suave",
+      "pausa_factor": 1.3
+    },
+    "vesper": {
+      "modelo": "claude",
+      "hablante": 0,
+      "length_scale": 1.06,
+      "noise_scale": 0.3,
+      "noise_w": 0.12,
+      "semitonos": -2.5,
+      "filtro_radio": "frio",
+      "filtro_cine": "frio_suave",
+      "pausa_factor": 1.2
+    },
+    "piloto_rescatado": {
+      "modelo": "carlfm",
+      "hablante": 0,
+      "length_scale": 0.98,
+      "noise_scale": 0.6,
+      "noise_w": 0.6,
+      "semitonos": 0,
+      "filtro_radio": "auxilio",
+      "filtro_cine": "auxilio"
+    },
+    "registro": {
+      "modelo": "sharvard",
+      "hablante": 0,
+      "length_scale": 1.04,
+      "noise_scale": 0.4,
+      "noise_w": 0.25,
+      "semitonos": -1,
+      "filtro_radio": "registro",
+      "filtro_cine": "registro",
+      "pausa_factor": 1.1
+    },
+    "narrador": {
+      "modelo": "davefx",
+      "hablante": 0,
+      "length_scale": 1.1,
+      "noise_scale": 0.45,
+      "noise_w": 0.35,
+      "semitonos": -3,
+      "filtro_radio": "cine",
+      "filtro_cine": "cine",
+      "pausa_factor": 1.2
+    },
+    "copiloto": {
+      "modelo": "sharvard",
+      "hablante": 1,
+      "length_scale": 0.86,
+      "noise_scale": 0.35,
+      "noise_w": 0.2,
+      "semitonos": 3,
+      "pausa_factor": 0.6,
+      "filtro_radio": "cabina",
+      "filtro_cine": "cabina"
+    }
+  },
+  "por_defecto": "mateo",
+  "patrones": [
+    {
+      "regex": "^RADIO_PRESA_",
+      "personaje": "clara",
+      "tipo": "radio"
+    },
+    {
+      "regex": "^brief_m\\d+$",
+      "personaje": "mendez",
+      "tipo": "cine"
+    },
+    {
+      "regex": "^ARCH_M\\d+_\\d+$",
+      "personaje": "registro",
+      "tipo": "archivo"
+    },
+    {
+      "regex": "^DERROTA_RADIO_M\\d+$",
+      "personaje": "mendez",
+      "tipo": "radio"
+    },
+    {
+      "regex": "^COP_V_",
+      "personaje": "copiloto",
+      "tipo": "radio"
+    }
+  ],
+  "filtros": {
+    "radio": {
+      "hp": 300,
+      "lp": 4600,
+      "orden": 3,
+      "umbral_db": -24,
+      "razon": 4,
+      "saturacion": 1.35,
+      "estatica_db": -46,
+      "chasquido_db": -24,
+      "anillo_hz": 0,
+      "anillo_mezcla": 0,
+      "peine_ms": 0,
+      "peine_g": 0,
+      "bits": 0,
+      "presencia_db": 2.5
+    },
+    "radio_sucia": {
+      "hp": 360,
+      "lp": 3800,
+      "orden": 3,
+      "umbral_db": -24,
+      "razon": 5,
+      "saturacion": 2,
+      "estatica_db": -38,
+      "chasquido_db": -20,
+      "anillo_hz": 0,
+      "anillo_mezcla": 0,
+      "peine_ms": 0,
+      "peine_g": 0,
+      "bits": 0,
+      "presencia_db": 2
+    },
+    "mando": {
+      "hp": 240,
+      "lp": 5200,
+      "orden": 3,
+      "umbral_db": -24,
+      "razon": 3.5,
+      "saturacion": 1.2,
+      "estatica_db": -48,
+      "chasquido_db": -24,
+      "anillo_hz": 0,
+      "anillo_mezcla": 0,
+      "peine_ms": 0,
+      "peine_g": 0,
+      "bits": 0,
+      "presencia_db": 2
+    },
+    "auxilio": {
+      "hp": 450,
+      "lp": 3000,
+      "orden": 4,
+      "umbral_db": -26,
+      "razon": 5,
+      "saturacion": 2.8,
+      "estatica_db": -31,
+      "chasquido_db": -18,
+      "anillo_hz": 0,
+      "anillo_mezcla": 0,
+      "peine_ms": 0,
+      "peine_g": 0,
+      "bits": 0,
+      "cortes": 2,
+      "presencia_db": 2
+    },
+    "sintetico": {
+      "hp": 260,
+      "lp": 5200,
+      "orden": 2,
+      "umbral_db": -24,
+      "razon": 4,
+      "saturacion": 1.4,
+      "estatica_db": -46,
+      "chasquido_db": -26,
+      "anillo_hz": 55,
+      "anillo_mezcla": 0.3,
+      "peine_ms": 4.5,
+      "peine_g": 0.35,
+      "bits": 8,
+      "presencia_db": 4.5
+    },
+    "sintetico_suave": {
+      "hp": 90,
+      "lp": 8000,
+      "orden": 2,
+      "umbral_db": -24,
+      "razon": 3,
+      "saturacion": 1.1,
+      "estatica_db": 0,
+      "chasquido_db": 0,
+      "anillo_hz": 55,
+      "anillo_mezcla": 0.3,
+      "peine_ms": 4.5,
+      "peine_g": 0.4,
+      "bits": 0
+    },
+    "frio": {
+      "hp": 200,
+      "lp": 5600,
+      "orden": 2,
+      "umbral_db": -24,
+      "razon": 3.5,
+      "saturacion": 1.2,
+      "estatica_db": 0,
+      "chasquido_db": -28,
+      "anillo_hz": 0,
+      "anillo_mezcla": 0,
+      "peine_ms": 2.2,
+      "peine_g": 0.38,
+      "bits": 0,
+      "eco_ms": 85,
+      "eco_g": 0.22
+    },
+    "frio_suave": {
+      "hp": 100,
+      "lp": 8500,
+      "orden": 2,
+      "umbral_db": -24,
+      "razon": 3,
+      "saturacion": 1,
+      "estatica_db": 0,
+      "chasquido_db": 0,
+      "anillo_hz": 0,
+      "anillo_mezcla": 0,
+      "peine_ms": 2.2,
+      "peine_g": 0.3,
+      "bits": 0,
+      "eco_ms": 85,
+      "eco_g": 0.2
+    },
+    "registro": {
+      "hp": 180,
+      "lp": 6000,
+      "orden": 2,
+      "umbral_db": -24,
+      "razon": 3,
+      "saturacion": 1.2,
+      "estatica_db": -42,
+      "chasquido_db": 0,
+      "anillo_hz": 40,
+      "anillo_mezcla": 0.15,
+      "peine_ms": 0,
+      "peine_g": 0,
+      "bits": 8,
+      "presencia_db": 2
+    },
+    "cine": {
+      "hp": 80,
+      "lp": 9000,
+      "orden": 2,
+      "umbral_db": -22,
+      "razon": 2.5,
+      "saturacion": 1,
+      "estatica_db": 0,
+      "chasquido_db": 0,
+      "anillo_hz": 0,
+      "anillo_mezcla": 0,
+      "peine_ms": 0,
+      "peine_g": 0,
+      "bits": 0,
+      "presencia_db": 1.5
+    },
+    "cabina": {
+      "hp": 220,
+      "lp": 6500,
+      "orden": 2,
+      "umbral_db": -24,
+      "razon": 4,
+      "saturacion": 1.15,
+      "estatica_db": 0,
+      "chasquido_db": 0,
+      "anillo_hz": 0,
+      "anillo_mezcla": 0,
+      "peine_ms": 1.6,
+      "peine_g": 0.22,
+      "bits": 0,
+      "presencia_db": 3,
+      "margen_ini": 0.01,
+      "margen_fin": 0.03
+    }
+  },
+  "pronunciacion": {
+    "_comentario": "Sustituciones antes de sintetizar (palabra completa, distingue mayúsculas). Las reglas generales (Nombre-4, ceros a la izquierda, mayúsculas) están en generar_voces.py.",
+    "VZ-01": "uve zeta cero uno",
+    "Corona-IX": "Corona nueve",
+    "Ónix-V": "Ónix cinco",
+    "Anillo-B": "Anillo be",
+    "Taladro-K7": "Taladro ka siete",
+    "Arácnea-M4": "Arácnea eme cuatro",
+    "CIS": "Cis",
+    "IA": "i a",
+    "EMP": "e eme pe",
+    "ÁBACO": "Ábaco",
+    "VECTOR": "Vector",
+    "1/7": "uno de siete"
+  },
+  "sobrescribir": {
+    "_comentario": "Personaje que habla una clave concreta, por encima de lo que diga el código (p. ej. transmisiones de otra IA).",
+    "CINE_POS_06": "abaco",
+    "CINE_POS_07": "abaco"
+  },
+  "textos_voz": {
+    "_comentario": "Lo que se DICE cuando no conviene leer el texto de pantalla tal cual (clave -> texto para el TTS).",
+    "COP_V_DIST_300": "Trescientos.",
+    "COP_V_DIST_150": "Ciento cincuenta.",
+    "COP_V_ZONA_MOTOR_2": "Motor al treinta por ciento."
+  }
+}

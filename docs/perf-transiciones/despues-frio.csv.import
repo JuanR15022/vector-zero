@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://dk7j37viciobm"
+
+[deps]
+
+files=["res://docs/perf-transiciones/despues-frio.t.translation", "res://docs/perf-transiciones/despues-frio.nombre.translation", "res://docs/perf-transiciones/despues-frio.dur.translation", "res://docs/perf-transiciones/despues-frio.frames.translation", "res://docs/perf-transiciones/despues-frio.max.translation", "res://docs/perf-transiciones/despues-frio.sobre.translation", "res://docs/perf-transiciones/despues-frio.sobre.translation", "res://docs/perf-transiciones/despues-frio.pipelines.translation", "res://docs/perf-transiciones/despues-frio.detalle.translation"]
+
+source_file="res://docs/perf-transiciones/despues-frio.csv"
+dest_files=["res://docs/perf-transiciones/despues-frio.t.translation", "res://docs/perf-transiciones/despues-frio.nombre.translation", "res://docs/perf-transiciones/despues-frio.dur.translation", "res://docs/perf-transiciones/despues-frio.frames.translation", "res://docs/perf-transiciones/despues-frio.max.translation", "res://docs/perf-transiciones/despues-frio.sobre.translation", "res://docs/perf-transiciones/despues-frio.sobre.translation", "res://docs/perf-transiciones/despues-frio.pipelines.translation", "res://docs/perf-transiciones/despues-frio.detalle.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

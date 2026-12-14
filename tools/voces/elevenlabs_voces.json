@@ -1,0 +1,242 @@
+{
+ "_comentario": "Voces de ElevenLabs de VECTOR ZERO (tools/voces/generar_voces.py --motor=elevenlabs). SIN SECRETOS: la clave vive solo en el entorno de usuario de Windows. Solo voces diseñadas para el juego (Voice Design) o predeterminadas de ElevenLabs; nada clonado ni de la Voice Library. Detalle en docs/VOCES.md §10.",
+ "activo": true,
+ "_comentario_activo": "true = generar_voces.py usa ElevenLabs por defecto para los personajes con voice_id (los demás siguen con Piper). Se enciende al cerrar el casting.",
+ "version_proceso": 1,
+ "modelo": "eleven_v3",
+ "modelo_respaldo": "eleven_multilingual_v2",
+ "modelo_diseno": "eleven_ttv_v3",
+ "formato": "mp3_44100_128",
+ "_comentario_formato": "mp3_44100_128 vale en todos los planes de pago; mp3_44100_192 pide Creator y pcm_44100 pide Pro (documentación oficial, 1 dic 2026). La salida del juego es Ogg Vorbis mono.",
+ "frecuencia": 32000,
+ "calidad_ogg": 5,
+ "creditos_por_caracter": 1,
+ "extra": {},
+ "ajustes": {
+  "stability": 0.5,
+  "similarity_boost": 0.75,
+  "style": 0,
+  "use_speaker_boost": true,
+  "speed": 1
+ },
+ "pausa_max": {
+  "por_defecto": 0.9,
+  "radio": 0.45,
+  "archivo": 0.8
+ },
+ "tomas": {
+  "_comentario": "Cuántas tomas se piden por línea (cada toma cobra). La primera regla que encaja manda. 'claves' fija una línea concreta.",
+  "por_defecto": 1,
+  "reglas": [
+   {
+    "prefijo": "COP_V_",
+    "tomas": 1
+   },
+   {
+    "tipo": "cine",
+    "personajes": [
+     "clara",
+     "mateo"
+    ],
+    "tomas": 3
+   },
+   {
+    "tipo": "cine",
+    "personajes": [
+     "krane",
+     "abaco",
+     "vesper",
+     "mendez",
+     "narrador"
+    ],
+    "tomas": 2
+   },
+   {
+    "tipo": "radio",
+    "personajes": [
+     "clara",
+     "mateo",
+     "krane",
+     "abaco",
+     "vesper"
+    ],
+    "tomas": 2
+   }
+  ],
+  "claves": {}
+ },
+ "personajes": {
+  "mateo": {
+   "voice_id": "LgG932lznZYtybVI7Akn",
+   "nombre_voz": "VZ Mateo",
+   "filtro_radio": "radio",
+   "filtro_cine": "cine",
+   "presencia_db": 1,
+   "descripcion": "Male voice, around 28 years old, native Latin American Spanish with a neutral accent (Colombian/Mexican neutral, never Castilian). A young test pilot: warm mid-low tone, calm and focused under pressure, natural and understated, a little dry humor. Clear diction, studio quality, close microphone.",
+   "frase_casting": "Soy el teniente Mateo Vega, piloto de pruebas del portaaviones Faro. Mi trabajo es volar lo que nadie ha volado. Clara, esos drones no te miraban a ti... iban directo a mi motor. ¡El rayo partió la roca! ¡Paso!",
+   "candidata": 1
+  },
+  "clara": {
+   "voice_id": "11A7Ml7ZK1DANAKuJQRf",
+   "nombre_voz": "VZ Clara",
+   "filtro_radio": "radio",
+   "filtro_cine": "cine",
+   "descripcion": "Female voice, around 26 years old, native Latin American Spanish with a neutral accent (Colombian/Mexican neutral, never Castilian). A wingmate and flight engineer: bright, warm and quick, with playful humor and real affection, confident and expressive. Clear diction, studio quality, close microphone.",
+   "frase_casting": "Te arreglé el ala. Y le pinté una raya... para la suerte. Primer vuelo real, Mateo, cuídame el Albatros. ¿Oíste eso? Venía de la flota enemiga. Nada mal para un estreno, teniente.",
+   "candidata": 3
+  },
+  "mendez": {
+   "voice_id": "h7SouOTep1Jj2PnAS5k7",
+   "nombre_voz": "VZ Méndez",
+   "filtro_radio": "mando",
+   "filtro_cine": "cine",
+   "descripcion": "Female voice, around 45 years old, native Latin American Spanish with a neutral accent. A fleet commander: low, firm and measured, used to giving orders, restrained authority with a hidden weight of guilt. Slow, deliberate pace, clear diction, studio quality.",
+   "frase_casting": "Escuadrón Cero, aquí Méndez. Hace una hora, una flota de máquinas sin pilotos salió de la nada. Teniente, deje de husmear. Es verdad... yo firmé como testigo. Tenía veinte años y no pregunté nada.",
+   "candidata": 3
+  },
+  "krane": {
+   "voice_id": "PjqLklEkrBtBkC0ZkYMW",
+   "nombre_voz": "VZ Krane",
+   "filtro_radio": "radio_sucia",
+   "filtro_cine": "cine",
+   "descripcion": "Male voice, around 50 years old, native Latin American Spanish with a neutral accent. A veteran deserter captain: deep, rough and gravelly, tired and bitter, slow and ironic, a survivor who lost his squadron. Menacing but human. Clear diction, studio quality.",
+   "frase_casting": "Bonito hangar. Hace veinte años salí de uno igual, con nueve pilotos. Mira los archivos, Vega. Yo era su capitán. Te espero en el conducto. Esta vez... la verdad. ¿Pensaron que la estación era el objetivo?",
+   "candidata": 2
+  },
+  "abaco": {
+   "voice_id": "eEeqliMOqG1xLoUGTc8d",
+   "nombre_voz": "VZ Ábaco",
+   "filtro_radio": "sintetico",
+   "filtro_cine": "sintetico_suave",
+   "ajustes": {
+    "stability": 1
+   },
+   "descripcion": "Male artificial intelligence voice speaking Latin American Spanish with a neutral accent. Deep, cold, perfectly even and emotionless, slow and precise, like a machine that counts. No warmth, no hurry, almost monotone, ageless. Clear diction, studio quality.",
+   "frase_casting": "Firma de motor... reconocida. Registrando. Intrusos en cámara interna. Desensamblaje inminente. Es mi firma. Con otra voz. Protocolo Cero total. Purga inminente. Cuento nueve. Faltan nueve.",
+   "candidata": 1
+  },
+  "vesper": {
+   "voice_id": "zefJ8CNfxTlQz7FDCty9",
+   "nombre_voz": "VZ Vesper",
+   "filtro_radio": "frio",
+   "filtro_cine": "frio_suave",
+   "ajustes": {
+    "stability": 1
+   },
+   "descripcion": "Female artificial intelligence voice speaking Latin American Spanish with a neutral accent. Low, cold, smooth and analytical, calm and slightly curious, like a predator studying its prey. Even pace, very controlled, no warmth. Clear diction, studio quality.",
+   "frase_casting": "Vesper en línea. Te estaba esperando. Cero uno. Te vi girar. Te vi dudar. Volveremos a vernos. Ábaco quiere su límite. Yo no. Copia guardada. Volveremos a volar.",
+   "candidata": 2
+  },
+  "piloto_rescatado": {
+   "voice_id": "MwIRnvi9uOBSKGIzl38J",
+   "nombre_voz": "VZ Auxilio",
+   "filtro_radio": "auxilio",
+   "filtro_cine": "auxilio",
+   "descripcion": "Male voice, around 35 years old, native Latin American Spanish with a neutral accent. A civilian cargo pilot in distress: tense, breathless and urgent, shouting over a failing radio, then relieved and grateful. Natural, not theatrical.",
+   "frase_casting": "¡Carguero Orión nueve, motores muertos! ¡Ayuda! ¡Vanguardia once a la deriva, nos barren! ¡Libres! Nos salvaste, Cero uno. Gracias... pensé que no salíamos de esta. ¡Aquí Céfiro tres, nos están rodeando!",
+   "candidata": 3
+  },
+  "registro": {
+   "voice_id": "o2e1zvqEiDwrge3yzsFK",
+   "nombre_voz": "VZ Registro",
+   "filtro_radio": "registro",
+   "filtro_cine": "registro",
+   "descripcion": "Male voice, around 60 years old, native Latin American Spanish with a neutral accent. An old scientist reading his own lab logs from twenty years ago: soft, tired, intimate and thoughtful, with quiet tenderness and growing regret. Slow pace, clear diction, close microphone.",
+   "frase_casting": "Registro cero cero cero uno. Hoy le pusimos nombre: Cero. Le gusta contar. Registro cero cero uno cuatro. Cero pregunta por qué las estrellas no tienen dueño. No supe qué responderle. Mañana lo intento otra vez.",
+   "candidata": 2
+  },
+  "narrador": {
+   "voice_id": "Gd6CC62WqwFOY86ikSc4",
+   "nombre_voz": "VZ Narrador",
+   "filtro_radio": "cine",
+   "filtro_cine": "cine",
+   "descripcion": "Male voice, around 45 years old, native Latin American Spanish with a neutral accent. A cinematic movie-trailer narrator: deep, resonant, solemn and epic, slow with long pauses. Clear diction, studio quality.",
+   "frase_casting": "Horizonte despejado. Sistema Helión. Veinte años sin una sola guerra. La sombra de La Fragua. Encendido cero. Umbral de ceniza. Garganta de ocre. Anillo de cristal. Ojo de azufre. Vientre de hierro.",
+   "candidata": 1
+  },
+  "copiloto": {
+   "voice_id": "EYN1kuGLJr7C34QrbYTx",
+   "nombre_voz": "VZ Copiloto",
+   "filtro_radio": "cabina",
+   "filtro_cine": "cabina",
+   "ajustes": {
+    "stability": 1,
+    "speed": 1.1
+   },
+   "descripcion": "Female onboard computer voice speaking Latin American Spanish with a neutral accent. A fighter cockpit warning system: young, crisp, fast and efficient, neutral and precise with a slight urgency, short clipped phrases. Very clear diction, studio quality.",
+   "frase_casting": "¡Pared al frente! Misil por la izquierda. Trescientos. Ciento cincuenta. ¡Rompe ya! Te están fijando. Zona despejada. Motor dañado. Ala izquierda dañada. Proyectiles. Derríbalos. ¡Abajo! Escudo al treinta por ciento.",
+   "candidata": 2
+  }
+ },
+ "filtros": {
+  "_comentario": "Filtros propios del motor elevenlabs (pisan los de voces.json con el mismo nombre). La voz de ElevenLabs llega limpia y con banda ancha: el cine va casi sin tocar.",
+  "cine": {
+   "hp": 60,
+   "lp": 14000,
+   "orden": 2,
+   "umbral_db": -20,
+   "razon": 2,
+   "saturacion": 1,
+   "estatica_db": 0,
+   "chasquido_db": 0,
+   "anillo_hz": 0,
+   "anillo_mezcla": 0,
+   "peine_ms": 0,
+   "peine_g": 0,
+   "bits": 0,
+   "presencia_db": 0.5
+  }
+ },
+ "direccion": {
+  "_comentario": "Lo que se DICE en una línea concreta (clave -> texto para el TTS, con etiquetas de emoción o pausa de Eleven v3 si aportan). El subtítulo no cambia. Sin entrada, se dice el texto de pantalla normalizado.",
+  "HANGAR_M1_01": "[warmly] Te arreglé el ala. Y le pinté una raya... para la suerte.",
+  "HANGAR_M1_02": "[thoughtful] Clara... ¿quién diseñó el núcleo del Albatros?",
+  "HANGAR_M1_03": "Ni idea. Llegó sellado, con orden de no abrirlo. [quietly] Méndez firmó la entrega.",
+  "HANGAR_M1_04": "[determined] Entonces... le preguntaré a Méndez.",
+  "CIERRE_M1_01": "[relieved] Taladro ka siete, abajo. Y los mineros, a salvo. [chuckles] Nada mal para un estreno.",
+  "CIERRE_M1_02": "[serious] Clara... esos drones no te miraban a ti. Iban directo a mi motor.",
+  "CIERRE_M1_04": "[curious] ¿Oíste eso? Venía de la flota enemiga.",
+  "RADIO_M1_002": "[warmly] Primer vuelo real, Mateo. Cuídame el Albatros.",
+  "RADIO_M1_003": "[calmly] Motor fino. Abriendo ruta a Kaelor.",
+  "RADIO_M1_006": "[urgently] ¡El rayo partió la roca! ¡Paso!",
+  "PROL_01": "[calmly] Sistema Helión. Veinte años sin una sola guerra.",
+  "PROL_02": "Yo crecí en esa paz. Nunca le disparé a nada... que disparara de vuelta.",
+  "PROL_03": "Soy el teniente Mateo Vega, piloto de pruebas del portaaviones Cis Faro.",
+  "PROL_04": "Mi trabajo es volar lo que nadie ha volado. Hoy le toca al uve zeta cero uno Albatros.",
+  "PROL_05": "[playful] Vuelo de prueba doce, Mateo. Trátalo bien... ese motor no lo entiende ni quien lo armó.",
+  "PROL_06": "[warmly] Para eso estoy, Clara. Para entenderlo volando.",
+  "PROL_07": "[somberly] Entonces llegaron. Máquinas sin piloto, salidas de la nada.",
+  "PROL_08": "Las llamaron La Forja Silente. Nadie sabe quién las manda... ni qué buscan.",
+  "CINE_ACTO_01": "[tense] Aether uno vuelve en línea... pero esa señal sigue creciendo.",
+  "CINE_ACTO_02": "Y todos sus cazas apuntaban directo a mi reactor.",
+  "CINE_ACTO_03": "[dryly] ¿Pensaron que la estación era el objetivo? Solo abrían paso.",
+  "CINE_ACTO_04": "[ominous] Miren hacia Nébula seis... y conozcan lo que despertaron.",
+  "CINE_ACTO_05": "Nave nodriza La Fragua en órbita de cosecha. Objetivo: núcleo uve zeta cero uno.",
+  "CINE_ACTO_06": "[amazed] Es tan grande como una luna... ¿qué diablos hay dentro?",
+  "CINE_ACTO_07": "[urgently] Sellen el expediente. Si llegan a la corona solar, Helión no sobrevive.",
+  "CINE_ACTO_08": "[firmly] Escuadrón Cero... rumbo a Nébula seis.",
+  "CINE_ACTO_09": "[determined] Respuestas después. Primero cerramos esa fragua.",
+  "CINE_FIN_01": "[shouting] ¡Vuela, Vega! Nueve pilotos no salieron de aquella. ¡Tú sí!",
+  "CINE_FIN_02": "[gasp] ¡Krane...! Sostuvo la puerta hasta el último segundo.",
+  "CINE_FIN_03": "Límite restaurado en memoria. Desensamblaje anulado. Recuerdo quién me lo quitó. ¿Fui el único?",
+  "CINE_FIN_04": "[somberly] Flota inerte. Esa pregunta no se responde por radio.",
+  "CINE_FIN_05": "[relieved] La apuesta de la cena, Mateo: llegamos a la vez. Nadie paga.",
+  "CINE_FIN_06": "[warmly] Pago yo. Hoy nadie se quedó atrás.",
+  "CINE_FIN_07": "[excited] ¡Espera! ¡Baliza de eyección verde en la corona! ¡Es la frecuencia de Krane!",
+  "CINE_FIN_08": "[dryly] Si me dejan flotando aquí, Vega, les paso la factura del Ónix.",
+  "CINE_FIN_09": "[relieved] Bienvenidos a casa. Veinte años de silencio terminan hoy. Se acabaron los secretos.",
+  "CINE_FIN_10": "[calmly] Empiece por el principio, comandante."
+ },
+ "voces_creadas": {
+  "LgG932lznZYtybVI7Akn": "LgG932lznZYtybVI7Akn",
+  "11A7Ml7ZK1DANAKuJQRf": "11A7Ml7ZK1DANAKuJQRf",
+  "h7SouOTep1Jj2PnAS5k7": "h7SouOTep1Jj2PnAS5k7",
+  "PjqLklEkrBtBkC0ZkYMW": "PjqLklEkrBtBkC0ZkYMW",
+  "eEeqliMOqG1xLoUGTc8d": "eEeqliMOqG1xLoUGTc8d",
+  "zefJ8CNfxTlQz7FDCty9": "zefJ8CNfxTlQz7FDCty9",
+  "MwIRnvi9uOBSKGIzl38J": "MwIRnvi9uOBSKGIzl38J",
+  "o2e1zvqEiDwrge3yzsFK": "o2e1zvqEiDwrge3yzsFK",
+  "Gd6CC62WqwFOY86ikSc4": "Gd6CC62WqwFOY86ikSc4",
+  "EYN1kuGLJr7C34QrbYTx": "EYN1kuGLJr7C34QrbYTx"
+ }
+}

@@ -1,0 +1,3 @@
+{
+ "_comentario": "Toma elegida A MANO por línea (clave -> número de toma). Sin entrada, generar_voces.py elige por medidas y lo marca en el índice (toma_a_mano: false)."
+}

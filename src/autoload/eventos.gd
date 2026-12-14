@@ -1,0 +1,56 @@
+extends Node
+## Bus de señales globales (ARQUITECTURA §2). Las emiten otros sistemas; por eso se silencia el aviso de "sin usar".
+
+@warning_ignore("unused_signal")
+signal enemigo_destruido(enemigo: Node3D, por_jugador: bool)
+@warning_ignore("unused_signal")
+signal jugador_golpeado(golpe: Golpe, dano: float)
+@warning_ignore("unused_signal")
+signal jugador_muerto()
+@warning_ignore("unused_signal")
+signal combo_cambio(combo: int, multiplicador: float)
+@warning_ignore("unused_signal")
+signal objetivo_cumplido(id: StringName)
+@warning_ignore("unused_signal")
+signal secreto_encontrado(id: StringName)
+@warning_ignore("unused_signal")
+signal coleccionable(id: StringName)
+@warning_ignore("unused_signal")
+signal rescate(id: StringName)
+@warning_ignore("unused_signal")
+signal tramo_iniciado(indice: int)
+@warning_ignore("unused_signal")
+signal jefe_fase(fase: int)
+## v1.5 · Un jefe empieza a avisar un ataque (`tipo` de DatosJefes; &"nucleo" = núcleo expuesto por sobrecalentamiento);
+## `aviso` = segundos hasta que lo ejecuta. Lo oyen el HUD (alerta con cuenta atrás) y el copiloto.
+@warning_ignore("unused_signal")
+signal jefe_ataque(tipo: StringName, aviso: float)
+@warning_ignore("unused_signal")
+signal mision_terminada(resultado: Dictionary)
+@warning_ignore("unused_signal")
+signal radio(linea_id: StringName)
+## v1.2 · El as rival VESPER (paquete P): aparece (se anuncia al acercarse), se retira dañado (m2, m4) o es derribado.
+@warning_ignore("unused_signal")
+signal vesper_aparece(enemigo: Node3D)
+@warning_ignore("unused_signal")
+signal vesper_retirada(enemigo: Node3D)
+@warning_ignore("unused_signal")
+signal vesper_derribado(enemigo: Node3D)
+## v1.4 · MANEJO (para el HUD y los avisos por voz). Daño por zonas: una zona de la nave sube de estado (`fraccion` 0..1 de
+## daño de esa zona; estados en DatosDanoZonas) y las zonas se reparan. Sobrevuelo (hover) y sigilo: entra / sale del
+## sobrevuelo; pasa a estar oculta o deja de estarlo; estado de sigilo (DatosSigilo: libre, detectado, cubierto, buscado,
+## oculto). Frenos al rojo o ya fríos. Cámara lenta (foco) activa o no.
+@warning_ignore("unused_signal")
+signal zona_danada(zona: StringName, fraccion: float)
+@warning_ignore("unused_signal")
+signal zonas_reparadas()
+@warning_ignore("unused_signal")
+signal hover_cambio(activo: bool)
+@warning_ignore("unused_signal")
+signal oculto_cambio(oculto: bool)
+@warning_ignore("unused_signal")
+signal sigilo_cambio(estado: StringName)
+@warning_ignore("unused_signal")
+signal frenos_calientes(calientes: bool)
+@warning_ignore("unused_signal")
+signal foco_cambio(activo: bool)

@@ -1,0 +1,1635 @@
+keys,es,en
+HUD_ESCUDO,ESCUDO,SHIELD
+HUD_VIDA,CASCO,HULL
+HUD_TURBO,TURBO,BOOST
+HUD_PUNTAJE,PUNTAJE,SCORE
+HUD_COMBO,COMBO %d  ×%s,COMBO %d  ×%s
+HUD_MISIL,¡MISIL ENTRANTE!,INCOMING MISSILE!
+HUD_LIMITE,"¡SALIENDO DE LA ZONA, VUELVE!","LEAVING THE AREA, TURN BACK!"
+HUD_LIMITE_CORREDOR,"¡TORMENTA EN EL BORDE, VUELVE AL CORREDOR!","STORM AT THE EDGE, BACK TO THE CORRIDOR!"
+HUD_TRAMO_RAIL,CINTURÓN DE ASTEROIDES,ASTEROID BELT
+HUD_TRAMO_ARENA,ZONA ABIERTA: DESTRUYE TODO,OPEN ZONE: DESTROY EVERYTHING
+HUD_DERRIBADO,DERRIBADO,SHOT DOWN
+HUD_COMPLETADA,ZONA DESPEJADA,AREA CLEARED
+HUD_FIN,FIN DE LA PRUEBA,TEST OVER
+HUD_REINICIAR,Pulsa R para reiniciar,Press R to restart
+HUD_PAUSA,PAUSA,PAUSED
+HUD_PAUSA_AYUDA,Esc: seguir · R: reiniciar · Enter: hangar,Esc: resume · R: restart · Enter: hangar
+HUD_BIFURCACION,BIFURCACIÓN: ◄ %s  ·  %s ►,FORK: ◄ %s  ·  %s ►
+HUD_PORTAL,OBJETIVO CUMPLIDO: CRUZA EL PORTAL,OBJECTIVE COMPLETE: FLY THROUGH THE GATE
+HUD_SECRETO,SECRETO ENCONTRADO,SECRET FOUND
+HUD_NUCLEO,NÚCLEO DE DATOS %d/%d,DATA CORE %d/%d
+HUD_NUCLEOS,NÚCLEOS %d/%d,CORES %d/%d
+HUD_VIDAS,VIDAS %d,LIVES %d
+HUD_OBJETIVO,OBJETIVO CUMPLIDO,OBJECTIVE COMPLETE
+HUD_OPCIONAL,OBJETIVO OPCIONAL CUMPLIDO,OPTIONAL OBJECTIVE COMPLETE
+HUD_RESCATE,ALIADO RESCATADO: ESCUDO AL MÁXIMO,ALLY RESCUED: SHIELD FULLY CHARGED
+HUD_JEFE_FASE,FASE %d,PHASE %d
+MISION_PRUEBA,Escena de prueba,Test scene
+MISION_M1,M1 · Umbral de Ceniza,M1 · Ash Threshold
+MISION_M2,M2 · Garganta de Ocre,M2 · Ochre Gorge
+MISION_M3,M3 · Anillo de Cristal,M3 · Crystal Ring
+MISION_M4,M4 · Ojo de Azufre,M4 · Sulfur Eye
+MISION_M5,M5 · Vientre de Hierro,M5 · Iron Belly
+MISION_M6,M6 · Horizonte Cero,M6 · Horizon Zero
+M1_TRAMO_LANZAMIENTO,LANZAMIENTO DESDE EL CIS FARO,LAUNCH FROM THE CIS FARO
+M1_TRAMO_BIFURCACION,CAMPO FRACTURADO,FRACTURED FIELD
+M1_RUTA_ALTA,RUTA ALTA,HIGH ROUTE
+M1_RUTA_BAJA,RUTA BAJA,LOW ROUTE
+M1_TRAMO_CRATER,CRÁTER DE LA MINA SILENTE,SILENT MINE CRATER
+M1_TRAMO_ESCOMBROS,CAMPO DE ESCOMBROS,DEBRIS FIELD
+M1_TRAMO_JEFE,ASTEROIDE MADRE,MOTHER ASTEROID
+M1_OBJ_BALIZAS,Destruye las balizas de anclaje,Destroy the anchor beacons
+M1_OBJ_EXTRACTORES,Opcional: destruye los extractores,Optional: destroy the extractors
+JEFE_J1,TALADRO-K7 «PERFORADOR»,DRILL-K7 “BORER”
+NAVE_ALBATROS,VZ-01 Albatros,VZ-01 Albatros
+NAVE_CERNICALO,VZ-02 Cernícalo,VZ-02 Cernícalo
+NAVE_BASTION,VZ-03 Bastión,VZ-03 Bastión
+DIF_NORMAL,Normal,Normal
+DIF_DIFICIL,Difícil,Hard
+DIF_PESADILLA,Pesadilla,Nightmare
+MODO_CAMPANA,Campaña,Campaign
+MODO_ARCADE,Arcade,Arcade
+MODO_VUELO_LIBRE,Vuelo libre,Free flight
+RAMA_ARMAS,Armas,Weapons
+RAMA_ESCUDO,Escudo,Shield
+RAMA_MOTOR,Motor,Engine
+HANGAR_TITULO,HANGAR · CIS FARO,HANGAR · CIS FARO
+HANGAR_CREDITOS,Créditos: %d,Credits: %d
+HANGAR_NAVE,Nave,Ship
+HANGAR_DIFICULTAD,Dificultad,Difficulty
+HANGAR_MISION,Misión,Mission
+HANGAR_MODO,Modo,Mode
+HANGAR_PATRULLAS,Patrullas activas,Patrols active
+HANGAR_NIVEL,Nv. %d/%d,Lv. %d/%d
+HANGAR_MEJORAR,MEJORAR (%d cr),UPGRADE (%d cr)
+HANGAR_TOPE,NIVEL MÁXIMO,MAX LEVEL
+HANGAR_DESPEGAR,DESPEGAR,LAUNCH
+HANGAR_VUELO_BLOQUEADO,Completa la misión en campaña para volarla libre.,Complete the mission in campaign to fly it freely.
+HANGAR_ARCADE_AYUDA,"Arcade: nave base sin mejoras, 3 vidas, misiones seguidas.","Arcade: base ship without upgrades, 3 lives, back-to-back missions."
+HANGAR_RECORDS,Récords arcade (%s):,Arcade records (%s):
+RES_COMPLETADA,MISIÓN COMPLETADA,MISSION COMPLETE
+RES_FALLIDA,MISIÓN FALLIDA,MISSION FAILED
+RES_COMBATE,Combate: %d,Combat: %d
+RES_JEFE,Jefe: %d,Boss: %d
+RES_TIEMPO,Tiempo: %d,Time: %d
+RES_SALUD,Casco: %d,Hull: %d
+RES_EXPLORACION,Exploración: %d,Exploration: %d
+RES_MULTIPLICADOR,Dificultad: ×%s,Difficulty: ×%s
+RES_TOTAL,TOTAL: %d,TOTAL: %d
+RES_MEDALLA,Medalla: %s,Medal: %s
+RES_INSIGNIAS,Insignias: %s,Badges: %s
+RES_EXPLORACION_DETALLE,Núcleos %d/%d · secretos %d · opcionales %d · rescates %d,Cores %d/%d · secrets %d · optional %d · rescues %d
+RES_CREDITOS,Créditos ganados: +%d,Credits earned: +%d
+RES_ARCADE,Arcade: %d puntos · %d vidas,Arcade: %d points · %d lives
+RES_RECORD,¡Nuevo récord! Puesto %d,New record! Rank %d
+RES_CONTINUAR,Enter: continuar · R: reintentar,Enter: continue · R: retry
+MEDALLA_BRONCE,Bronce,Bronze
+MEDALLA_PLATA,Plata,Silver
+MEDALLA_ORO,Oro,Gold
+MEDALLA_NINGUNA,ninguna,none
+INSIGNIA_AS,As (intocable),Ace (untouchable)
+INSIGNIA_ARCHIVISTA,Archivista,Archivist
+INSIGNIA_RELAMPAGO,Relámpago,Lightning
+INSIGNIA_HEROE,Héroe del Sector,Sector Hero
+M2_TRAMO_CANON,CAÑÓN PRINCIPAL DE KAELOR,KAELOR MAIN CANYON
+M2_TRAMO_BIFURCACION,PUENTES DE LA FORJA,FORGE BRIDGES
+M2_RUTA_CRESTA,CRESTA ALTA,HIGH RIDGE
+M2_RUTA_LECHO,LECHO SECO,DRY RIVERBED
+M2_TRAMO_CUENCA,CUENCA DE LOS MONOLITOS,MONOLITH BASIN
+M2_TRAMO_PRESA,DESCENSO A LA PRESA,DAM DESCENT
+M2_TRAMO_JEFE,MURO DE LA PRESA,DAM WALL
+M2_OBJ_RADARES,Destruye los puestos de radar,Destroy the radar outposts
+M2_OBJ_ANTENAS,Opcional: derriba las antenas de interferencia,Optional: destroy the jamming antennas
+M3_TRAMO_APROXIMACION,APROXIMACIÓN A AETHER-1,APPROACH TO AETHER-1
+M3_TRAMO_BIFURCACION,ANILLO GRAVITATORIO,GRAVITY RING
+M3_RUTA_EXTERIOR,ANILLO EXTERIOR,OUTER RING
+M3_RUTA_HANGARES,GALERÍA DE HANGARES,HANGAR GALLERY
+M3_TRAMO_ANILLO_B,SECTOR ORBITAL ANILLO-B,RING-B ORBITAL SECTOR
+M3_TRAMO_FOSO,FOSO DEL REACTOR CENTRAL,CENTRAL REACTOR SHAFT
+M3_TRAMO_JEFE,CORONA DE AETHER-1,AETHER-1 CROWN
+M3_OBJ_ANCLAJES,Destruye los anclajes de abordaje,Destroy the boarding clamps
+M3_OBJ_ESTABILIZADORES,Opcional: destruye los saboteadores de órbita,Optional: destroy the orbit saboteurs
+M4_TRAMO_EMBUDO,EMBUDO DE TORMENTA DE NÉBULA-6,NÉBULA-6 STORM FUNNEL
+M4_TRAMO_BIFURCACION,FRENTE ELÉCTRICO,ELECTRICAL FRONT
+M4_RUTA_TORMENTA,CAPA DE TORMENTA,STORM LAYER
+M4_RUTA_PUENTES,PUENTES DE COSECHA,HARVESTER BRIDGES
+M4_TRAMO_ARCHIPIELAGO,ARCHIPIÉLAGO DEL VÓRTICE,VORTEX ARCHIPELAGO
+M4_TRAMO_OJO,OJO DEL HURACÁN,EYE OF THE STORM
+M4_TRAMO_JEFE,CORAZÓN DEL VÓRTICE,HEART OF THE VORTEX
+M4_OBJ_TORRES,Desconecta las torres colectoras,Shut down the collector towers
+M4_OBJ_RECOLECTORAS,Opcional: destruye las recolectoras antes del ascenso,Optional: destroy the harvesters before ascent
+M5_TRAMO_ENSAMBLAJE,LÍNEA DE ENSAMBLAJE DE LA FRAGUA,LA FRAGUA ASSEMBLY LINE
+M5_TRAMO_BIFURCACION,GALERÍA DE FUNDICIÓN,FOUNDRY GALLERY
+M5_RUTA_FUNDICION,LÍNEA DE FUNDICIÓN,FOUNDRY LINE
+M5_RUTA_DEPOSITO,DEPÓSITO DE ENSAMBLAJE,ASSEMBLY DEPOT
+M5_TRAMO_HANGAR,GRAN HANGAR DE ENSAMBLAJE,GRAND ASSEMBLY HANGAR
+M5_TRAMO_CONDUCTO,CONDUCTO DE FIBRA CUÁNTICA,QUANTUM FIBER SHAFT
+M5_TRAMO_JEFE,CÁMARA DEL TRONO MECÁNICO,MECHANICAL THRONE CHAMBER
+M5_OBJ_CERROJOS,Destruye los cerrojos del núcleo,Destroy the core bulkhead locks
+M5_OBJ_LINEAS,Opcional: sabotea las líneas de ensamblaje,Optional: sabotage the assembly lines
+M6_TRAMO_APROXIMACION,CORONA SOLAR DE HELIÓN,HELIÓN SOLAR CORONA
+M6_TRAMO_BIFURCACION,UMBRAL DE ÁBACO-0,ÁBACO-0 THRESHOLD
+M6_RUTA_ENFRIAMIENTO,ANILLO DE ENFRIAMIENTO,COOLING RING
+M6_RUTA_CRESTA,CRESTA SOLAR,SOLAR CREST
+M6_TRAMO_CORONA,CORONA DEL REACTOR,REACTOR CORONA
+M6_TRAMO_JEFE,NÚCLEO DE ÁBACO-0,ÁBACO-0 CORE
+M6_TRAMO_ESCAPE,CONDUCTO EN DERRUMBE,COLLAPSING CONDUIT
+M6_OBJ_SELLOS,Desactiva los sellos cuánticos,Disable the quantum seals
+M6_OBJ_AMPLIFICADORES,Opcional: destruye los amplificadores solares,Optional: destroy the solar amplifiers
+JEFE_J2,ARÁCNEA-M4 «CENTINELA DE PRESA»,ARACHNEA-M4 “DAM SENTINEL”
+JEFE_J3,BASTIÓN ORBITAL «CORONA-IX»,ORBITAL BASTION “CORONA-IX”
+JEFE_J4,LEVIATÁN ATMOSFÉRICO «TEMPESTAD-04»,ATMOSPHERIC LEVIATHAN “TEMPEST-04”
+JEFE_J5,ÓNIX-V «ÁGUILA NEGRA»,ONYX-V “BLACK EAGLE”
+JEFE_J6,ÁBACO-0 «NÚCLEO-SOBERANO»,ABACUS-0 “SOVEREIGN CORE”
+JEFE_J6_F1,GEOMETRÍA CERRADA,CLOSED GEOMETRY
+JEFE_J6_F2,DESPLIEGUE ORBITAL,ORBITAL DEPLOYMENT
+JEFE_J6_F3,PROTOCOLO CERO,PROTOCOL ZERO
+RES_CONTINUAR_ARCADE,Enter: continuar,Enter: continue
+RADIO_NOMBRE_MATEO,Tte. Mateo Vega · Cero-1,Lt. Mateo Vega · Zero-1
+RADIO_NOMBRE_CLARA,Subtte. Clara Ríos · Cero-2,Ens. Clara Ríos · Zero-2
+RADIO_NOMBRE_KRANE,Cap. Damián Krane · K-09,Capt. Damián Krane · K-09
+RADIO_NOMBRE_MENDEZ,Cmdte. Valeria Méndez · CIS Faro,Cmdr. Valeria Méndez · CIS Faro
+RADIO_NOMBRE_ABACO,ÁBACO-0 · Núcleo-Soberano,ÁBACO-0 · Sovereign-Core
+RADIO_NOMBRE_PILOTO,Canal de Auxilio Aliado,Allied Distress Channel
+RADIO_M1_001,"Cero-1, Vesta-4 cae. Abre el cinturón.","Zero-1, Vesta-4 is falling. Open the belt."
+RADIO_M1_002,"Primer vuelo real, Mateo. Cuídame el Albatros.","First real flight, Mateo. Mind the Albatros."
+RADIO_M1_003,"Motor fino. Abriendo ruta a Kaelor.","Engine's smooth. Opening a lane to Kaelor."
+RADIO_M1_004,"Bifurcación: minas arriba, grieta abajo.","Split ahead: mines up, fissure down."
+RADIO_M1_005,"En la grieta hay un núcleo.","There's a core inside the fissure."
+RADIO_M1_006,"¡El rayo partió la roca! Paso.","That beam split the rock! Going through!"
+RADIO_M1_007,"¡Ojo con la lava!","Watch the lava!"
+RADIO_M1_008,"Cráter Silente. Destruye las tres balizas.","Silent Crater. Destroy the three beacons."
+RADIO_M1_009,"Radar en 360. Extractores en los túneles.","Radar's 360. Harvesters in the tunnels."
+RADIO_M1_010,"Pulso ámbar cerca. Busca una grieta.","Amber pulse nearby. Look for a crack."
+RADIO_M1_011,"Alijo abierto. Buen ojo, Clara.","Stash open. Good eye, Clara."
+RADIO_M1_012,"¡Carguero Orión-9, motores muertos! ¡Ayuda!","Freighter Orión-9, engines dead! Help!"
+RADIO_M1_013,"Orión-9 al sur. Sálvalos y nos recargan escudo.","Orión-9, south. Save them for a shield boost."
+RADIO_M1_014,"¡Libres! Te pasamos escudo, Cero-1.","We're clear! Sending you shields, Zero-1."
+RADIO_M1_015,"Núcleo de Datos recuperado.","Data Core recovered."
+RADIO_M1_016,"Extractores fuera. Buen corte, Cero-1.","Harvesters down. Clean cut, Zero-1."
+RADIO_M1_017,"Balizas caídas. ¡Algo enorme bloquea la salida!","Beacons down. Something huge blocks the exit!"
+RADIO_M1_018,"Excavadora gigante. Primero los brazos.","Giant drill rig. Arms first."
+RADIO_M1_019,"¡Un brazo menos! Sigue.","One arm down! Keep going!"
+RADIO_M1_020,"¡Anillos de energía! Tonel para cruzarlos.","Energy rings! Barrel roll through!"
+RADIO_M1_021,"Embestida en rojo. Esquiva y castiga el núcleo.","Red ram charge. Dodge, then hit the core."
+RADIO_M1_022,"¡Taladro-K7 abajo! Buen estreno, piloto.","Taladro-K7 is scrap! Nice debut, pilot."
+RADIO_M1_023,"Ruta despejada. Vuelvan al Faro.","Lane is clear. Back to the Faro."
+RADIO_M1_024,"¡Escudo al mínimo! Rompe contacto.","Shields critical! Break contact!"
+RADIO_M1_025,"¡Misil en tu cola! ¡Tonel!","Missile on your six! Roll!"
+RADIO_M1_026,"Cadena al máximo. ¡Así se prueba!","Chain maxed. That's how you test-fly!"
+RADIO_M1_027,"¡Mateo! ¡Cero-1, responde!","Mateo! Zero-1, come in!"
+RADIO_M1_028,"Drones Aguijón. Fijando blancos.","Stinger drones. Locking targets."
+RADIO_M1_029,"Raro... apuntan a tu motor primero.","Weird... they target your engine first."
+RADIO_M1_030,"Desvío limpio. Devuelvo el fuego.","Clean deflect. Returning fire."
+RADIO_M1_031,"Presión, escuadrón Cero. Que no se reagrupen.","Keep pressure, Zero flight. No regrouping."
+RADIO_M2_001,"Kaelor, Cero-1. Tumba radares y salva la presa.","Kaelor, Zero-1. Kill radars, save the dam."
+RADIO_M2_002,"Vuelo rasante. Esos puentes no aguantan.","Fly low. Those bridges won't hold."
+RADIO_M2_003,"Bajando al cañón principal.","Dropping into the main gorge."
+RADIO_M2_004,"Cresta con cazas o lecho con turbo.","Ridge with fighters, or riverbed with boost."
+RADIO_M2_005,"¡El puente cede! ¡Turbo a fondo!","Bridge is falling! Full boost!"
+RADIO_M2_006,"¡Pasamos por centímetros!","Cleared it by inches!"
+RADIO_M2_007,"Cuenca de Monolitos. Tres radares, fuera.","Monolith Basin. Three radars. Take them out."
+RADIO_M2_008,"Tumba las antenas y te cubro.","Drop the jammers and I'll cover you."
+RADIO_M2_009,"Algo se esconde tras la cascada de arena.","Something's hiding behind the sandfall."
+RADIO_M2_010,"Gruta despejada. Suministros dentro.","Cave cleared. Supplies inside."
+RADIO_M2_011,"¡Lanzadera Céfiro-3 acorralada! ¡Ayuda!","Shuttle Céfiro-3 pinned down! Help!"
+RADIO_M2_012,"¡Libres! Nos salvaste, Cero-1.","We're free! You saved us, Zero-1."
+RADIO_M2_013,"Otro núcleo. Registros de hace veinte años.","Another core. Logs from twenty years ago."
+RADIO_M2_014,"¡Radar limpio! Te cubro en la presa.","Scope's clean! Covering you at the dam."
+RADIO_M2_015,"Así que sacaron el juguete del Consejo.","So the Council's toy is out."
+RADIO_M2_016,"Es Krane, un desertor. Ignóralo.","That's Krane, a deserter. Ignore him."
+RADIO_M2_017,"Pregúntale a Méndez a quién se lo quitaron.","Ask Méndez who they took it from."
+RADIO_M2_018,"Firma detectada. Desplegando Arácnea-M4.","Signature detected. Deploying Arácnea-M4."
+RADIO_M2_019,"¿Qué fue esa voz? ¡Araña en la presa!","What was that voice? Spider on the dam!"
+RADIO_M2_020,"¡Pata rota! Ahora el visor.","Leg's gone! Now the visor!"
+RADIO_M2_021,"¡Línea naranja! Va a barrer.","Orange line! Beam sweep coming!"
+RADIO_M2_022,"¡Kamikazes! Fija y remata el vientre.","Ram drones! Lock on, hit the belly!"
+RADIO_M2_023,"¡Arácnea-M4 abajo! La presa es nuestra.","Arácnea-M4 down! The dam is ours."
+RADIO_M2_024,"Méndez, ¿qué quiso decir Krane?","Méndez, what did Krane mean?"
+RADIO_M2_025,"Después, teniente. Aether-1 pide ayuda.","Later, Lieutenant. Aether-1 needs help."
+RADIO_M2_026,"¡Escudo en rojo! Cúbrete en el cañón.","Shields red! Use the canyon for cover!"
+RADIO_M2_027,"¡Misil! ¡Gira fuerte!","Missile! Break hard!"
+RADIO_M2_028,"¡Así se vuela un cañón!","That's canyon flying!"
+RADIO_M2_029,"¡Cero-1 cayó! ¡Mateo, sal de ahí!","Zero-1 is down! Mateo, get out!"
+RADIO_M2_030,"Rayo cargado contra los Égida.","Charged beam on the Aegis."
+RADIO_M2_031,"Interceptores entre los arcos. Los tengo.","Interceptors in the arches. Got them."
+RADIO_M2_032,"Ese eco apuntaba a tu transpondedor.","That echo was aimed at your transponder."
+RADIO_M3_001,"Sin Aether-1, Helión queda ciego. Protéjanla.","Without Aether-1, Helión goes blind. Protect it."
+RADIO_M3_002,"Escombros por todas partes. Pega las alas.","Debris everywhere. Tuck your wings."
+RADIO_M3_003,"Bonita vista... llena de chatarra enemiga.","Nice view... full of enemy scrap."
+RADIO_M3_004,"Anillo exterior o galería de hangares.","Outer ring, or hangar gallery."
+RADIO_M3_005,"¡Freno aéreo o chocamos!","Airbrake, or we crash!"
+RADIO_M3_006,"¡Un crucero partido en dos!","A cruiser just snapped in half!"
+RADIO_M3_007,"Anillo-B. Destruye los cuatro anclajes.","Ring-B. Destroy all four clamps."
+RADIO_M3_008,"Los conductos sirven de atajo.","The conduits make a shortcut."
+RADIO_M3_009,"Señal cifrada bajo la matriz sur.","Encrypted ping under the south array."
+RADIO_M3_010,"Este archivo menciona el «Proyecto Ábaco».","This file mentions ""Project Abacus""."
+RADIO_M3_011,"¡Vanguardia-11 a la deriva! ¡Nos barren!","Vanguardia-11 adrift! They're cutting us apart!"
+RADIO_M3_012,"Aguanta, Vanguardia-11. Voy.","Hold on, Vanguardia-11. Coming."
+RADIO_M3_013,"¡Propulsores en línea! Te debemos una.","Thrusters online! We owe you one."
+RADIO_M3_014,"Este núcleo tiene la firma de tu reactor.","This core carries your reactor's signature."
+RADIO_M3_015,"Estabilizadores a salvo. Bien hecho.","Stabilizers safe. Well done."
+RADIO_M3_016,"Anclajes fuera. Sube por el foso.","Clamps down. Climb the shaft."
+RADIO_M3_017,"Resonancia confirmada en VZ-01. Contener.","Resonance confirmed in VZ-01. Contain."
+RADIO_M3_018,"Tres anillos. Rompe los generadores externos.","Three rings. Break the outer generators."
+RADIO_M3_019,"¡Generador fuera! Se abren brechas.","Generator down! Gaps opening!"
+RADIO_M3_020,"¡Rayos en cruz y cañoneras!","Cross-beams and gunships!"
+RADIO_M3_021,"¡Nos atrae! ¡Turbo para salir!","It's pulling us in! Boost out!"
+RADIO_M3_022,"¡Corona-IX caída! Aether-1 transmite de nuevo.","Corona-IX is down! Aether-1's back on air."
+RADIO_M3_023,"Esa IA reconoció tu motor, Mateo.","That AI recognized your engine, Mateo."
+RADIO_M3_024,"Ahora no. Algo enorme entra en Nébula-6.","Not now. Something huge is entering Nébula-6."
+RADIO_M3_025,"¡Escudo roto! Cúbrete tras un módulo.","Shields gone! Hide behind a module!"
+RADIO_M3_026,"¡Salva de misiles! ¡Tonel o EMP!","Missile salvo! Roll or EMP!"
+RADIO_M3_027,"¡En gravedad cero todo fluye!","Zero-g, everything flows!"
+RADIO_M3_028,"¡Mateo! ¡Vuelve al canal!","Mateo! Get back on comms!"
+RADIO_M3_029,"Fragata Yunque. Primero sus torretas.","Anvil frigate. Turrets first."
+RADIO_M3_030,"Línea guía: sal del eje.","Guide line: get off the axis."
+RADIO_M3_031,"Un EMP y cielo limpio.","One EMP, clear skies."
+RADIO_M3_032,"No aflojen. La estación no aguanta otro asalto.","Don't ease up. The station can't take another."
+RADIO_M4_001,"La Fragua chupa Nébula-6. Busquen una brecha.","La Fragua is draining Nébula-6. Find a breach."
+RADIO_M4_002,"Radar frito. Sigue las balizas amarillas.","Radar's fried. Follow the yellow beacons."
+RADIO_M4_003,"¡Estática blanca! Lejos de los arcos.","White static! Stay clear of the arcs!"
+RADIO_M4_004,"Viento de cola arriba, recargas abajo.","Tailwind up high, supplies below."
+RADIO_M4_005,"Archipiélago del Vórtice. Apaga las tres torres.","Vortex Archipelago. Shut down three towers."
+RADIO_M4_006,"Cazas Espectro. Fija misiles primero.","Spectre fighters. Lock missiles first."
+RADIO_M4_007,"Baliza al noroeste. Las aspas frenan.","Beacon northwest. The blades slow down."
+RADIO_M4_008,"Plataforma fantasma. Valió la pena.","Ghost platform. Worth it."
+RADIO_M4_009,"¡Sonda Brújula-2 atrapada! ¡Rompan los emisores!","Probe Brújula-2 trapped! Break the emitters!"
+RADIO_M4_010,"¡Libres! Les paso planos de La Fragua.","Free! Sending you La Fragua scans."
+RADIO_M4_011,"Mateo... todas sus balizas te buscan a ti.","Mateo... all their trackers hunt you."
+RADIO_M4_012,"¡Recolectoras abajo! Gran corte.","Harvesters down! Great intercept."
+RADIO_M4_013,"Pregunta por qué te cazan a ti, Vega.","Ask why they're hunting you, Vega."
+RADIO_M4_014,"Demasiada calma. Algo gira en las nubes.","Too calm. Something's circling in the clouds."
+RADIO_M4_015,"VZ-01 localizado. Ese módulo es mío. Devuélvelo.","VZ-01 located. That module is mine. Return it."
+RADIO_M4_016,"¡Leviatán! Rompe sus condensadores.","Leviathan! Break its capacitors!"
+RADIO_M4_017,"¡Condensador fuera!","Capacitor's out!"
+RADIO_M4_018,"¡Relámpago rojo: por ahí embiste!","Red lightning: it strikes there!"
+RADIO_M4_019,"¡Esferas voltaicas! Derríbalas o esquiva.","Volt orbs! Shoot them or dodge!"
+RADIO_M4_020,"¡Tempestad-04 cae! Y arriba, la brecha.","Tempestad-04 is falling! And above, the breach."
+RADIO_M4_021,"Esa máquina reclamó mi motor. Quiero respuestas.","That machine claimed my engine. I want answers."
+RADIO_M4_022,"Dentro de La Fragua, Mateo. Lo prometo.","Inside La Fragua, Mateo. I promise."
+RADIO_M4_023,"¡Escudo seco! Lejos de las descargas.","Shields dry! Away from the arcs!"
+RADIO_M4_024,"¡Un Espectro te fijó! ¡Tonel!","A Spectre locked you! Roll!"
+RADIO_M4_025,"¡Ni los rayos me frenan!","Not even lightning stops me!"
+RADIO_M4_026,"¡La tormenta se tragó su señal!","The storm swallowed his signal!"
+RADIO_M4_027,"Las recolectoras suben. ¡Córtalas!","Harvesters climbing. Cut them off!"
+RADIO_M4_028,"Espectros rápidos. Mis misiles, más.","Fast Spectres. My missiles, faster."
+RADIO_M4_029,"¡Qué relámpago! Me dejó ciega.","What a bolt! I'm seeing spots."
+RADIO_M4_030,"Resistencia irrelevante. Convergiendo sobre VZ-01.","Resistance irrelevant. Converging on VZ-01."
+RADIO_M4_031,"Sigue contando, máquina. Yo sigo derribando.","Keep counting, machine. I'll keep shooting."
+RADIO_M4_032,"No bajen a la nube. Aplasta el casco.","Avoid the low cloud. It crushes hulls."
+RADIO_M5_001,"Dentro de La Fragua. Ojo a las prensas.","Inside La Fragua. Watch the presses."
+RADIO_M5_002,"Metal fundido y cero cielo. Adelante.","Molten steel, no sky. Moving in."
+RADIO_M5_003,"Al Gran Hangar. Abran la compuerta del núcleo.","To the Grand Hangar. Open the core gate."
+RADIO_M5_004,"Fundición con atajo o depósito con EMP.","Foundry shortcut, or depot with EMP."
+RADIO_M5_005,"Gran Hangar. Cuatro cerrojos. ¡Vuélalos!","Grand Hangar. Four locks. Blow them!"
+RADIO_M5_006,"Si caen los anclajes, la fragata abre paso.","Cut the clamps, the frigate opens the way."
+RADIO_M5_007,"Dos nodos rojos y una popa abierta.","Two red nodes and an open stern."
+RADIO_M5_008,"Un registro del Consejo sobre Vector Zero.","A Council log about Vector Zero."
+RADIO_M5_009,"¡Cero-4, Hélice, en una jaula! ¡Sáquenme!","Zero-4, Helix, caged! Get me out!"
+RADIO_M5_010,"¡Libre! Les marco la ruta al núcleo.","Free! Marking the route to the core."
+RADIO_M5_011,"Mateo... tu motor no lo hicieron humanos.","Mateo... humans didn't build your engine."
+RADIO_M5_012,"¡Líneas saboteadas! Menos drones.","Lines sabotaged! Fewer drones."
+RADIO_M5_013,"¡Compuerta abierta! Subo por el conducto.","Gate's open! Climbing the shaft."
+RADIO_M5_014,"Hasta aquí, Vega. Esa nave no vuela más.","End of the line, Vega. That ship's grounded."
+RADIO_M5_015,"¡Quítate, Krane!","Out of my way, Krane!"
+RADIO_M5_016,"Buena puntería. Pero sigo volando.","Nice shot. But I'm still flying."
+RADIO_M5_017,"¿Por qué despertó la Forja al encenderte?","Why did the Forge wake when you launched?"
+RADIO_M5_018,"¡Sus alas flanquean! Destrúyelas primero.","His wings are flanking! Kill them first!"
+RADIO_M5_019,"¡Tu motor es el límite robado de ÁBACO!","Your engine is ÁBACO's stolen limiter!"
+RADIO_M5_020,"¿Robado? ¡Cuidado, cargas relámpago!","Stolen? Watch it, lightning charges!"
+RADIO_M5_021,"Sistemas muertos. Te mando los archivos, Vega.","Systems dead. Sending you the files, Vega."
+RADIO_M5_022,"Módulo confirmado en VZ-01. Iniciando borrado de Helión.","Module confirmed in VZ-01. Beginning Helión purge."
+RADIO_M5_023,"Sin límite, ÁBACO desmontará todo el sistema.","Without it, ÁBACO will strip the system."
+RADIO_M5_024,"Mateo... es verdad. Lo siento.","Mateo... it's true. I'm sorry."
+RADIO_M5_025,"Luego hablamos. Primero Helión. ¿Vienes, Krane?","We'll talk later. Helión first. Coming, Krane?"
+RADIO_M5_026,"No por ellos. Por mis nueve.","Not for them. For my nine."
+RADIO_M5_027,"¡Escudo abajo! Usa las columnas.","Shields down! Use the pillars!"
+RADIO_M5_028,"¡Misiles de Krane! ¡Tonel!","Krane's missiles! Roll!"
+RADIO_M5_029,"¡Ni en su casa me frenan!","Can't stop me in their own house!"
+RADIO_M5_030,"¡Vega, eyecta! ¡Aquí no!","Vega, eject! Not here!"
+RADIO_M5_031,"Los hornos disparan con ritmo fijo.","The furnaces vent on a fixed beat."
+RADIO_M5_032,"Sin fijar, te esquivo todo el día.","Unlocked fire? I'll dodge all day."
+RADIO_M5_033,"Entonces te fijo ocho misiles.","Then I'll lock all eight."
+RADIO_M5_034,"Intrusos en cámara interna. Desensamblaje inminente.","Intruders inside. Disassembly imminent."
+RADIO_M6_001,"Vamos a devolverle lo que le quitaron.","Let's give back what they took."
+RADIO_M6_002,"Por mis nueve, Vega. Te cubro.","For my nine, Vega. I've got you."
+RADIO_M6_003,"Albatros, Alondra y Ónix. ¡Quién lo diría!","Albatros, Alondra and Ónix. Who'd have guessed!"
+RADIO_M6_004,"Todo el Faro está con ustedes.","The whole Faro is with you."
+RADIO_M6_005,"Anillo con cubierta o Cresta con térmicas.","Covered ring, or Crest with thermals."
+RADIO_M6_006,"Corona del Reactor. Tres sellos.","Reactor Corona. Three seals."
+RADIO_M6_007,"Tumba los amplificadores. Su escudo caerá.","Drop the amplifiers. Its shield will fall."
+RADIO_M6_008,"Observatorio al sur. Energía bajo el puente.","Observatory south. Energy under the bridge."
+RADIO_M6_009,"Lo hicieron para cuidar Helión, no borrarlo.","Built to protect Helión, not erase it."
+RADIO_M6_010,"¡Mateo, me rodean en la Torre Este!","Mateo, I'm boxed in at East Tower!"
+RADIO_M6_011,"¡Aguanta, Clara! ¡Voy!","Hold on, Clara! Coming!"
+RADIO_M6_012,"¡Gracias! Lista para el núcleo.","Thanks! Ready for the core."
+RADIO_M6_013,"Último registro guardado.","Last record secured."
+RADIO_M6_014,"Amplificadores fuera. Buen ojo, Vega.","Amplifiers down. Good eye, Vega."
+RADIO_M6_015,"Unidad VZ-01: reintegra el módulo.","Unit VZ-01: reintegrate the module."
+RADIO_M6_016,"Ven a buscarlo. ¡Abran esos pétalos!","Come and get it. Open those petals!"
+RADIO_M6_017,"¡Un pétalo menos!","One petal down!"
+RADIO_M6_018,"¡Se abrió! Cruza los anillos y golpea.","It's open! Cross the rings and strike!"
+RADIO_M6_019,"¡Rompe los proyectores!","Break the projectors!"
+RADIO_M6_020,"Protocolo Cero total. Purga inminente.","Full Protocol Zero. Purge imminent."
+RADIO_M6_021,"¡Cubrimos los flancos! ¡Remátalo, Vega!","We've got the flanks! Finish it, Vega!"
+RADIO_M6_022,"Recibo... el límite. Red de la Forja apagándose.","Receiving... the limiter. Forge network shutting down."
+RADIO_M6_023,"¡La esfera colapsa! ¡Setenta y cinco segundos!","The sphere's collapsing! Seventy-five seconds!"
+RADIO_M6_024,"¡Turbo a fondo! ¡Nadie se queda!","Full boost! Nobody stays behind!"
+RADIO_M6_025,"¡Pasa, Cero-1! Yo sostengo la compuerta.","Go, Zero-1! I'll hold the gate."
+RADIO_M6_026,"¡Krane, eyecta! ¡Salimos!","Krane, eject! We're out!"
+RADIO_M6_027,"¡Plasma en tu escudo! ¡Tonel!","Plasma on your shield! Roll!"
+RADIO_M6_028,"¡Esferas a tus seis, Vega!","Orbs on your six, Vega!"
+RADIO_M6_029,"¡Al límite del sol!","Right at the sun's edge!"
+RADIO_M6_030,"¡No, Mateo! ¡Cero-1, vuelve!","No, Mateo! Zero-1, come back!"
+RADIO_M6_031,"Nada mal, piloto de pruebas.","Not bad, test pilot."
+RADIO_M6_032,"¡Llamarada! Usa las térmicas.","Flare! Ride the thermals!"
+RADIO_M6_033,"Clara a la derecha, Krane a la izquierda.","Clara right, Krane left."
+RADIO_M6_034,"Aguanten. Un empujón más.","Hold on. One more push."
+brief_m1,"SITUACIÓN: La Forja Silente, una flota de máquinas sin pilotos, tomó el cinturón de Vesta-4.
+OBJETIVO: abre paso, destruye las tres balizas del cráter y derriba a Taladro-K7.
+EN JUEGO: los mineros atrapados y la única ruta a Kaelor.","SITUATION: the Silent Forge, a fleet of pilotless machines, has taken the Vesta-4 belt.
+OBJECTIVE: break through, destroy the three crater beacons and bring down Taladro-K7.
+AT STAKE: the trapped miners and the only lane to Kaelor."
+brief_m2,"SITUACIÓN: la Forja drena la presa de Kaelor. Un desertor, Damián Krane, ronda el valle.
+OBJETIVO: tumba los tres radares de la Cuenca de los Monolitos y derriba a Arácnea-M4.
+EN JUEGO: la luz de tres ciudades.","SITUATION: the Forge is draining the Kaelor dam. A deserter, Damián Krane, is prowling the valley.
+OBJECTIVE: take down the three radars in Monolith Basin and destroy Arácnea-M4.
+AT STAKE: power for three cities."
+brief_m3,"SITUACIÓN: la estación Aether-1, que conecta todas las comunicaciones de Helión, está siendo abordada.
+OBJETIVO: corta los cuatro anclajes, protege los estabilizadores y rompe Corona-IX.
+EN JUEGO: sin Aether-1, Helión queda sordo y ciego.","SITUATION: Aether-1, the station that carries every signal in Helión, is being boarded.
+OBJECTIVE: cut the four clamps, protect the stabilizers and break Corona-IX.
+AT STAKE: without Aether-1, Helión goes deaf and blind."
+brief_m4,"SITUACIÓN: La Fragua, la nave nodriza de la Forja, carga combustible en la tormenta de Nébula-6.
+OBJETIVO: apaga las tres torres colectoras y derriba a Tempestad-04.
+EN JUEGO: abrir la única brecha para entrar en La Fragua.","SITUATION: La Fragua, the Forge mothership, is refueling inside the Nébula-6 storm.
+OBJECTIVE: shut down the three collector towers and bring down Tempestad-04.
+AT STAKE: opening the only breach into La Fragua."
+brief_m5,"SITUACIÓN: estás dentro de La Fragua. Krane te espera al final.
+OBJETIVO: revienta los cuatro cerrojos del Gran Hangar y vence a Krane en su Ónix-V.
+EN JUEGO: llegar al núcleo de la Forja y saber, por fin, qué lleva tu motor.","SITUATION: you're inside La Fragua. Krane is waiting at the end.
+OBJECTIVE: blow the four Grand Hangar locks and beat Krane in his Ónix-V.
+AT STAKE: reaching the Forge core and finally learning what's in your engine."
+brief_m6,"SITUACIÓN: sin su límite, ÁBACO-0 empezó a desmontar Helión desde la corona del sol.
+OBJETIVO: rompe los tres sellos, derriba el blindaje de Núcleo-Soberano y entrega el pulso del Albatros.
+EN JUEGO: todo el sistema Helión. Krane y Clara vuelan contigo.","SITUATION: without its limiter, ÁBACO-0 has begun taking Helión apart from the solar corona.
+OBJECTIVE: break the three seals, shatter Sovereign-Core's armor and deliver the Albatros pulse.
+AT STAKE: the whole Helión system. Krane and Clara fly with you."
+HUD_REC_SOBRECARGA,NÚCLEO DE SOBRECARGA: LÁSER MEJORADO,OVERCHARGE CORE: LASER UPGRADED
+HUD_REC_HIPERPLASMA,HIPERPLASMA TRIPLE,TRIPLE HYPERPLASMA
+HUD_REC_REPARACION,CÉLULA DE REPARACIÓN: +30 CASCO,REPAIR CELL: +30 HULL
+HUD_REC_EMP,CARGA EMP +1,EMP CHARGE +1
+HUD_REC_MISILES,MISILES RECARGADOS,MISSILES RELOADED
+HUD_REC_PUNTOS,AL MÁXIMO: +%d,MAXED OUT: +%d
+HUD_LASER_BASE,LÁSER,LASER
+HUD_LASER_REF,LÁSER REFORZADO,REINFORCED LASER
+HUD_LASER_HIPER,HIPERPLASMA,HYPERPLASMA
+HUD_DESAFIO_ANILLOS,CIRCUITO DE ANILLOS: %d/%d,RING CIRCUIT: %d/%d
+HUD_DESAFIO_BALIZAS,BALIZAS DESTRUIDAS: %d/%d,BEACONS DESTROYED: %d/%d
+HUD_DESAFIO_RELOJ,ANILLO %d/%d · %d s,RING %d/%d · %d s
+HUD_DESAFIO_TIEMPO,SE ACABÓ EL TIEMPO: VUELVE AL PRIMER ANILLO,TIME'S UP: BACK TO THE FIRST RING
+HUD_DESAFIO_OK,DESAFÍO SUPERADO,CHALLENGE COMPLETE
+DESAFIO_ANILLOS,Circuito de Anillos,Ring Circuit
+DESAFIO_BALIZAS,Cacería de Balizas,Beacon Hunt
+PINTURA_ESTANDAR,Coalición Estándar,Coalition Standard
+PINTURA_AMBAR,Ámbar de Kaelor,Kaelor Amber
+PINTURA_ARTICO,Cian Ártico,Arctic Cyan
+PINTURA_OBSIDIANA,Obsidiana K-09,Obsidian K-09
+PINTURA_CROMO,Cromo Solar,Solar Chrome
+PINTURA_DORADO,Dorado As,Ace Gold
+ENEMIGO_CAZA,Dron Aguijón,Stinger Drone
+ENEMIGO_ENJAMBRE,Enjambre Chispa,Spark Swarm
+ENEMIGO_INTERCEPTOR,Interceptor Lanza,Lance Interceptor
+ENEMIGO_TORRETA,Torreta Centinela,Sentinel Turret
+ENEMIGO_KAMIKAZE,Kamikaze Brasa,Ember Kamikaze
+ENEMIGO_MINADOR,Minador Panal,Honeycomb Miner
+ENEMIGO_PORTADOR,Portador Égida,Aegis Bearer
+ENEMIGO_CANONERA,Cañonera Rayo,Beam Gunship
+ENEMIGO_FRAGATA,Fragata Yunque,Anvil Frigate
+ENEMIGO_ESPECTRO,Caza Espectro,Specter Fighter
+GALERIA_VECTOR,"Primer caza del programa Vector Zero. Equilibrado, fiable y con un desvío perfecto que devuelve el 75 % del daño.","First fighter of the Vector Zero program. Balanced and reliable, its perfect deflection returns 75% of the damage."
+GALERIA_CERNICALO,"Interceptor de fuselaje aguja. Más rápido y ágil que el Albatros, alarga las cadenas de combo y fija blancos antes.","Needle-hulled interceptor. Faster and nimbler than the Albatros, it stretches combo chains and locks on sooner."
+GALERIA_BASTION,Caza pesado de doble fuselaje. Lento pero acorazado; su barrel roll suelta una onda que daña lo que tiene cerca.,Twin-hull heavy fighter. Slow but armored; its barrel roll releases a shockwave that hurts anything nearby.
+GALERIA_CAZA,El dron más común de la Forja Silente. Ataca en escuadrillas y avisa con un destello naranja antes de disparar.,The Silent Forge's most common drone. It hunts in squadrons and flashes orange before it fires.
+GALERIA_ENJAMBRE,"Microdrones que vuelan en zigzag y en grupo. Frágiles uno a uno, peligrosos cuando te rodean.","Zigzagging microdrones that fly in packs. Fragile alone, dangerous when they surround you."
+GALERIA_INTERCEPTOR,Caza pesado que flanquea y esquiva si no lo tienes fijado. Su retícula láser anuncia tres haces pesados.,Heavy fighter that flanks and dodges unless you lock it. Its laser reticle announces three heavy beams.
+GALERIA_TORRETA,"Artillería anclada a rocas y cascos. Gira hacia ti y suelta abanicos de tiros y, a veces, un misil guiado.","Artillery anchored to rocks and hulls. It tracks you, fires spreads and sometimes a guided missile."
+GALERIA_KAMIKAZE,Carga directa con sirena creciente y estalla al llegar. Derríbalo antes de que el halo rojo se cierre.,Charges straight in with a rising siren and explodes on arrival. Shoot it down before the red halo closes.
+GALERIA_MINADOR,"Lento y resistente, siembra minas de proximidad para cerrar el paso. Las minas parpadean antes de estallar.","Slow and tough, it sows proximity mines to block your path. The mines blink before they burst."
+GALERIA_PORTADOR,Escudero con un escudo frontal que protege a sus aliados. Rodéalo o rómpelo con fuego perforante.,A shield-bearer whose frontal barrier covers its allies. Flank it or break it with piercing fire.
+GALERIA_CANONERA,Se detiene a media distancia y barre con un rayo continuo. La línea guía te da un segundo para salir.,It stops at mid range and sweeps a continuous beam. The guide line gives you one second to get clear.
+GALERIA_FRAGATA,Nave menor con dos torretas destruibles. Su bocina anuncia una salva de misiles que se pueden derribar.,A light warship with two destructible turrets. Its horn announces a salvo of missiles you can shoot down.
+GALERIA_ESPECTRO,"Caza de élite con escudo propio. Vuela en parejas, esquiva con barrel roll y remata con un misil guiado.","Shielded elite fighter. It flies in pairs, dodges with barrel rolls and finishes with a guided missile."
+GALERIA_J1,Perforadora minera reconvertida por la Forja. Arroja rocas y defiende la entrada del Umbral de Ceniza.,A mining drill repurposed by the Forge. It hurls rocks and guards the gate of Ash Threshold.
+GALERIA_J2,Araña de asedio anclada a la presa de la Garganta de Ocre. Sus patas cubren el núcleo hasta que caen.,A siege spider anchored to the Ochre Gorge dam. Its legs cover the core until they fall.
+GALERIA_J3,"Fortaleza orbital del Anillo de Cristal, rodeada de baterías y escudos que giran.","Orbital fortress of the Crystal Ring, wrapped in rotating batteries and shields."
+GALERIA_J4,Leviatán que nada en la tormenta del Ojo de Azufre. Lanza esferas voltaicas y ondas que arrastran.,A leviathan swimming through the Sulfur Eye storm. It launches voltaic orbs and dragging waves.
+GALERIA_J5,"El caza de Damián Krane. Rápido, implacable y con todos los trucos que la Forja le enseñó.","Damián Krane's fighter. Fast, relentless and armed with every trick the Forge taught him."
+GALERIA_J6,ÁBACO-0 sin su limitador ético. El corazón cuántico que quiere desmontar el Sistema Helión.,ÁBACO-0 without its ethical limiter. The quantum heart set on dismantling the Helión System.
+UI_VOLVER,Volver,Back
+UI_CANCELAR,Cancelar,Cancel
+UI_SI,Sí,Yes
+UI_NO,No,No
+CTRL_RATON_IZQ,Clic izquierdo,Left click
+CTRL_RATON_DER,Clic derecho,Right click
+CTRL_RATON_CEN,Clic central,Middle click
+COND_MISION,Completar %s,Complete %s
+COND_MISION_NORMAL,Completar %s en Normal,Complete %s on Normal
+COND_MISION_DIFICIL,Completar %s en Difícil,Complete %s on Hard
+COND_MISION_PESADILLA,Completar %s en Pesadilla,Complete %s on Nightmare
+COND_PLATAS,Lograr %d medallas de Plata,Earn %d Silver medals
+COND_NUCLEOS,Reunir %d Núcleos de Datos,Collect %d Data Cores
+COND_DESAFIOS,Superar %d desafíos de Vuelo Libre,Clear %d Free Flight challenges
+COND_ASES,Lograr %d Medallas de As,Earn %d Ace Medals
+COND_ARCADE,Completar el Modo Arcade,Complete Arcade Mode
+COND_DERROTAR,Derrotar a %s,Defeat %s
+COND_NAVE,Desbloquear %s,Unlock %s
+COND_O,o,or
+MENU_SUBTITULO,PROGRAMA VECTOR ZERO · SISTEMA HELIÓN,VECTOR ZERO PROGRAM · HELIÓN SYSTEM
+MENU_CONTINUAR,Continuar campaña,Continue campaign
+MENU_NUEVA_CAMPANA,Nueva campaña,New campaign
+MENU_SELECTOR,"Misiones completadas · rejugar","Completed missions · replay"
+MENU_VUELO_LIBRE,Vuelo libre,Free flight
+MENU_ARCADE,Modo Arcade,Arcade Mode
+MENU_HANGAR,Hangar,Hangar
+MENU_GALERIA,Galería 3D,3D Gallery
+MENU_RECORDS,Récords,Records
+MENU_OPCIONES,Opciones,Options
+MENU_CREDITOS,Créditos,Credits
+MENU_SALIR,Salir,Quit
+MENU_RESUMEN_PILOTO,EXPEDIENTE DE PILOTO,PILOT DOSSIER
+MENU_MISIONES_COMP,Misiones completadas,Missions completed
+MENU_NUCLEOS_TOTAL,Núcleos de Datos,Data Cores
+MENU_NAVES_DESB,Naves desbloqueadas,Ships unlocked
+MENU_DESAFIOS_TOTAL,Desafíos superados,Challenges cleared
+MENU_AYUDA_NAVEGACION,Navega con teclado · ratón · mando (Aceptar / Volver),Navigate with keyboard · mouse · gamepad (Accept / Back)
+MENU_CONFIRMAR_NUEVA_TIT,¿Reiniciar campaña?,Restart campaign?
+MENU_CONFIRMAR_NUEVA_TXT,"Se borrará el progreso actual (créditos, mejoras y misiones) para empezar desde la Misión 1.","Current progress (credits, upgrades and missions) will be erased to start from Mission 1."
+MENU_CONFIRMAR_BORRAR,Iniciar de cero,Start fresh
+SEL_TITULO_CAMPANA,SECTOR HELIÓN · CAMPAÑA,HELIÓN SECTOR · CAMPAIGN
+SEL_TITULO_LIBRE,SECTOR HELIÓN · VUELO LIBRE,HELIÓN SECTOR · FREE FLIGHT
+SEL_SUB_CAMPANA,"Juega la siguiente misión o rejuega las superadas","Play the next mission or replay cleared ones"
+SEL_SUB_LIBRE,Explora las zonas desbloqueadas sin límite de tiempo,Explore unlocked zones with no time limit
+SEL_COMPLETADA,Completada,Completed
+SEL_DISPONIBLE,Disponible,Available
+SEL_BLOQUEADA,Bloqueada,Locked
+SEL_REQ_MISION,Completa %s para desbloquear este sector.,Complete %s to unlock this sector.
+SEL_MEJOR_MEDALLA,Mejor medalla,Best medal
+SEL_MEJOR_PUNTAJE,Mejor puntaje,Best score
+SEL_DIFICULTADES,Dificultades,Difficulties
+SEL_NUCLEOS,Núcleos,Cores
+SEL_SECRETOS,Secretos,Secrets
+SEL_OPCIONAL,Opcional,Optional
+SEL_RESCATE,Rescate,Rescue
+SEL_PESADILLA_REQ,Pesadilla se desbloquea al completar M6 en Difícil.,Nightmare unlocks by completing M6 on Hard.
+HANGAR_TAB_NAVES,Naves,Ships
+HANGAR_TAB_MEJORAS,Mejoras,Upgrades
+HANGAR_TAB_PINTURAS,Pinturas,Paintings
+HANGAR_EQUIPADA,Equipada,Equipped
+HANGAR_EQUIPAR,Equipar,Equip
+HANGAR_SIGUIENTE,Siguiente nivel,Next level
+STAT_VIDA,Casco,Hull
+STAT_ESCUDO,Escudo,Shield
+STAT_VELOCIDAD,Velocidad,Speed
+STAT_GIRO,Agilidad,Agility
+STAT_LASER,Láser,Laser
+RASGO_VECTOR,Desvío perfecto devuelve 75 % del daño,Perfect deflect returns 75% damage
+RASGO_CERNICALO,Combo +1.2 s y fijación 25 % más rápida,Combo +1.2 s and 25% faster lock-on
+RASGO_BASTION,El barrel roll emite una onda de choque cercana,Barrel roll emits a close-range shockwave
+MEJ_SALVAGUARDA,Salvaguarda (1 golpe letal deja 1 HP),Safeguard (1 lethal hit leaves 1 HP)
+MEJ_LASER,Daño láser,Laser damage
+MEJ_MISIL,Daño misil,Missile damage
+MEJ_ESCUDO,Escudo máx.,Max shield
+MEJ_CASCO,Casco máx.,Max hull
+MEJ_VELOCIDAD,Velocidad,Speed
+MEJ_BARRA,Barra turbo,Boost capacity
+MEJ_GIRO,Agilidad de giro,Turn agility
+MEJ_RECARGA_BARRA,Recarga turbo,Boost recharge
+MEJ_RECARGA_MISIL,Recarga misiles,Missile reload
+MEJ_ESPERA,Demora escudo,Shield delay
+MEJ_BARREL,Enfriamiento tonel,Barrel roll cooldown
+MEJ_BLANCOS,Blancos fijables,Lock-on targets
+MEJ_CAPACIDAD,Capacidad misiles,Missile capacity
+GAL_TITULO,GALERÍA DE MODELOS 3D,3D MODEL GALLERY
+GAL_CAT_TODAS,Todas,All
+GAL_CAT_NAVE,Naves,Ships
+GAL_CAT_ENEMIGO,Enemigos,Enemies
+GAL_CAT_JEFE,Jefes,Bosses
+GAL_OCULTO,Archivo bloqueado,Locked entry
+GAL_BLOQUEADO_TXT,Derrota esta unidad o reúne suficientes Núcleos de Datos para desbloquear su modelo 3D.,Defeat this unit or collect enough Data Cores to unlock its 3D model.
+GAL_AYUDA_ORBITA,Arrastra con el ratón o usa A/D para orbitar · Rueda para zoom,Drag with mouse or use A/D to orbit · Wheel to zoom
+GAL_PARTES,Partes,Parts
+OPC_TITULO,OPCIONES,OPTIONS
+OPC_TAB_AUDIO,Audio,Audio
+OPC_TAB_GRAFICOS,Gráficos,Graphics
+OPC_TAB_CONTROLES,Controles,Controls
+OPC_TAB_IDIOMA,Idioma,Language
+OPC_VOL_MASTER,Volumen maestro,Master volume
+OPC_VOL_MUSICA,Música,Music
+OPC_VOL_EFECTOS,Efectos,Effects
+OPC_VOL_VOCES,Radio y voces,Radio & voices
+OPC_PROBAR,Probar,Test
+OPC_PRESET,Calidad gráfica,Graphics preset
+OPC_PRESET_BAJO,Bajo,Low
+OPC_PRESET_MEDIO,Medio,Medium
+OPC_PRESET_ALTO,Alto,High
+OPC_PANTALLA_COMPLETA,Pantalla completa,Fullscreen
+OPC_VSYNC,Sincronización vertical (VSync),Vertical sync (VSync)
+OPC_MOTION_BLUR,Desenfoque de movimiento en turbo,Boost motion blur
+OPC_SENSIBILIDAD,Sensibilidad de puntería,Aim sensitivity
+OPC_INVERTIR_Y,Invertir eje vertical (Y),Invert vertical axis (Y)
+OPC_RESTAURAR,Restaurar por defecto,Restore defaults
+OPC_RESTAURADO,Controles restaurados por defecto.,Controls restored to defaults.
+OPC_PULSA_TECLA,Pulsa una tecla o clic…,Press a key or click…
+OPC_PULSA_MANDO,Pulsa botón o eje del mando…,Press gamepad button or axis…
+OPC_CONFLICTO_INTERCAMBIO,Conflicto resuelto: enlace intercambiado con «%s».,Conflict resolved: binding swapped with “%s”.
+OPC_REMAP_OK,Asignado correctamente: %s.,Bound successfully: %s.
+OPC_IDIOMA_DESC,Selecciona el idioma de interfaz y subtítulos:,Select interface and subtitle language:
+OPC_IDIOMA_ES,Español,Español
+OPC_IDIOMA_EN,English,English
+ACC_CABECEO_ARRIBA,Subir morro / Arriba,Pitch up / Up
+ACC_CABECEO_ABAJO,Bajar morro / Abajo,Pitch down / Down
+ACC_GUINADA_IZQ,Girar izquierda,Yaw left
+ACC_GUINADA_DER,Girar derecha,Yaw right
+ACC_DISPARO,Láser principal,Primary laser
+ACC_MISIL,Fijar / Misiles / Rayo,Lock-on / Missiles / Beam
+ACC_BARREL,Barrel roll (tonel),Barrel roll
+ACC_ROLL_IZQ,Tonel izquierda,Roll left
+ACC_ROLL_DER,Tonel derecha,Roll right
+ACC_TURBO,Turbo,Boost
+ACC_FRENO,Freno aéreo,Airbrake
+ACC_VUELTA,Vuelta en U (180°),U-turn (180°)
+ACC_ESPECIAL,Bomba de Pulso EMP,EMP Pulse Bomb
+ACC_PAUSA,Pausa,Pause
+ACC_REINICIAR,Reiniciar misión,Restart mission
+PAUSA_REANUDAR,Reanudar,Resume
+PAUSA_CHECKPOINT,Reiniciar punto de control,Restart checkpoint
+PAUSA_HANGAR,Volver al hangar,Return to hangar
+PAUSA_CONFIRMAR_HANGAR,¿Volver al hangar? Se perderá el progreso de la misión en curso.,Return to hangar? Current mission progress will be lost.
+PAUSA_CONFIRMAR_SALIR,Salir al hangar,Exit to hangar
+RES_NUEVO_RECORD,¡NUEVO RÉCORD!,NEW RECORD!
+RES_BTN_HANGAR,Hangar,Hangar
+RES_BTN_REINTENTAR,Reintentar,Retry
+RES_BTN_CONTINUAR,Continuar,Continue
+REC_TITULO,RÉCORDS ARCADE · TOP 10,ARCADE RECORDS · TOP 10
+REC_COL_INICIALES,PILOTO,PILOT
+REC_COL_PUNTAJE,PUNTAJE,SCORE
+REC_COL_FECHA,FECHA,DATE
+REC_VACIO,Aún no hay récords registrados en esta dificultad.,No records logged on this difficulty yet.
+REC_INGRESAR_INICIALES,INGRESA TUS 3 INICIALES,ENTER YOUR 3 INITIALS
+REC_GUARDAR_INICIALES,Guardar récord,Save record
+REC_INICIALES_ERR,Usa exactamente 3 letras o números (A-Z / 0-9).,Use exactly 3 letters or numbers (A-Z / 0-9).
+CRED_SUB,Versión %s · 2026 · Proyecto de Juan José Restrepo,Version %s · 2026 · Project by Juan José Restrepo
+CRED_DIR_TIT,Idea y dirección,Concept & direction
+CRED_DIR_TXT,Juan José Restrepo — diseño general y decisiones documentadas en GDD y Arquitectura.,Juan José Restrepo — overall design and decisions documented in GDD and Architecture.
+CRED_IA_TIT,"Programación, diseño y pruebas","Programming, design & QA"
+CRED_IA_TXT,"Construido con asistentes de IA bajo la dirección de Juan: Claude (Anthropic), Codex (OpenAI) y Gemini / Antigravity (Google).","Built with AI assistants under Juan's direction: Claude (Anthropic), Codex (OpenAI), and Gemini / Antigravity (Google)."
+CRED_ARTE_TIT,Arte 2D y modelos 3D,2D art & 3D models
+CRED_ARTE_TXT,"Retratos e interfaz generados por código propio en Python y modelos 3D basados en los packs de Quaternius (licencia CC0 1.0).","Portraits and UI generated with custom Python scripts, plus 3D models based on Quaternius packs (CC0 1.0 license)."
+CRED_AUDIO_TIT,"Sonido, música y voces","Sound, music & voices"
+CRED_AUDIO_TXT,"53 efectos de sonido y 26 pistas musicales sintetizados por código propio sin samples externos. Voces en español diseñadas y generadas con ElevenLabs (plan de pago Creator, uso comercial permitido).","53 sound effects and 26 music tracks synthesized by custom code without external samples. Spanish voices designed and generated with ElevenLabs (paid Creator plan, commercial use permitted)."
+CRED_MOTOR_TIT,Motor Godot 4.7.2,Godot Engine 4.7.2
+CRED_MOTOR_TXT,"Godot Engine 4.7.2 (licencia MIT), bibliotecas y fuente integrada Open Sans (SIL OFL 1.1). Incluye modelos CC0 1.0 de Quaternius y voces pregeneradas con ElevenLabs (plan Creator).","Godot Engine 4.7.2 (MIT License), bundled libraries and Open Sans font (SIL OFL 1.1). Includes CC0 1.0 models by Quaternius and pre-generated voices from ElevenLabs (Creator plan)."
+HUD_MISILES,MISILES,MISSILES
+HUD_EMP,EMP,EMP
+HUD_EMP_DETONAR,DETONAR,DETONATE
+HUD_VUELTA_U,180° LISTO,180° READY
+HUD_SOBRECARGA,SOBRECARGA,OVERDRIVE
+HUD_DESVIO,¡DESVÍO PERFECTO!,PERFECT DEFLECT!
+HUD_NUCLEO_EXPUESTO,NÚCLEO EXPUESTO,CORE EXPOSED
+M1_OBJ_RELES,Destruye los relés de señal de la Forja,Destroy the Forge signal relays
+M2_OBJ_BATERIAS,Destruye las baterías antiaéreas de la cuenca,Destroy the basin flak batteries
+M3_OBJ_GENERADORES,Destruye los generadores de escudo de los módulos,Destroy the module shield generators
+MENU_CINEMATICAS,Cinemáticas y archivos,Cinematics & archives
+CINE_EXTRAS_TIT,EXTRAS · CINEMÁTICAS E INFORMES,EXTRAS · CINEMATICS & BRIEFINGS
+CINE_EXTRAS_SUB,Vuelve a ver las secuencias desbloqueadas en campaña,Replay sequences unlocked during the campaign
+CINE_CAT_HISTORIA,CINEMÁTICAS DE HISTORIA,STORY CINEMATICS
+CINE_CAT_BRIEFINGS,INFORMES DE MISIÓN,MISSION BRIEFINGS
+CINE_VISTA,Vista,Watched
+CINE_BLOQUEADA,Bloqueada,Locked
+CINE_REPRODUCIR,Pulsa Aceptar para reproducir,Press Accept to play
+CINE_REQ_INTRO,Se desbloquea al iniciar la campaña.,Unlocks upon starting the campaign.
+CINE_REQ_ENTREACTOS,Se desbloquea al completar la Misión 3 en campaña.,Unlocks upon completing Mission 3 in campaign.
+CINE_REQ_FINAL,Se desbloquea al completar la Misión 6 en campaña.,Unlocks upon completing Mission 6 in campaign.
+CINE_REQ_BRIEF,Se desbloquea al desplegarse en la misión correspondiente.,Unlocks upon deploying into the corresponding mission.
+CINE_SALTAR_MANTENER,Mantener Espacio / Enter: saltar,Hold Space / Enter: skip
+CINE_SALTAR_YA,Pulsa Espacio / Enter: saltar,Press Space / Enter: skip
+CINE_BRIEFING_CAB,INFORME TÁCTICO · CMDTE. MÉNDEZ,TACTICAL BRIEFING · CMDR. MÉNDEZ
+CINE_INTRO_TIT,ENCENDIDO CERO,IGNITION ZERO
+CINE_INTRO_SUB,Prólogo · Cinturón de Vesta-4 y CIS Faro,Prologue · Vesta-4 Belt & CIS Faro
+CINE_ACTO_TIT,LA SOMBRA DE LA FRAGUA,SHADOW OF LA FRAGUA
+CINE_ACTO_SUB,Entre actos · Órbita de Aether-1 y Nébula-6,Intermission · Aether-1 Orbit & Nébula-6
+CINE_FIN_TIT,HORIZONTE DESPEJADO,HORIZON CLEAR
+CINE_FIN_SUB,Epílogo · Sistema Helión,Epilogue · Helión System
+CINE_INTRO_01,"Hace veinte años dormimos el pasado. Hoy volvió en forma de acero.","Twenty years ago we buried the past. Today it came back in steel."
+CINE_INTRO_02,"Vesta-4 está cayendo. Despeguen al prototipo Vector Zero.","Vesta-4 is falling. Scramble the Vector Zero prototype."
+CINE_INTRO_03,"Núcleo en verde, Mateo. El Albatros está listo para morder.","Core's green, Mateo. The Albatros is ready to bite."
+CINE_INTRO_04,"Menos cháchara, Cero-2. Ábreme esa compuerta.","Less chatter, Zero-2. Crack that launch bay open."
+CINE_INTRO_05,"¡La última en llegar al cráter paga la cena en el Faro!","Last one to the crater buys dinner back on the Faro!"
+CINE_INTRO_06,"Guarda el apetito. Ahí voy.","Save your appetite. Right behind you."
+CINE_INTRO_07,"Catapulta libre. Buena caza, escuadrón Cero.","Catapult clear. Good hunting, Zero flight."
+CINE_INTRO_08,"Vector Zero en vuelo. Limpiemos este cinturón.","Vector Zero airborne. Let's clear this belt."
+CINE_ACTO_01,"Aether-1 vuelve en línea... pero esa señal sigue creciendo.","Aether-1 is back online... yet that signal keeps growing."
+CINE_ACTO_02,"Y todos sus cazas apuntaban directo a mi reactor.","And every single fighter was tracking straight onto my reactor."
+CINE_ACTO_03,"¿Pensaron que la estación era el objetivo? Solo abrían paso.","Thought the station was the prize? They were just clearing the road."
+CINE_ACTO_04,"Miren hacia Nébula-6 y conozcan lo que despertaron.","Look toward Nébula-6 and meet what you woke up."
+CINE_ACTO_05,"Nave nodriza La Fragua en órbita de cosecha. Objetivo: núcleo VZ-01.","Mothership La Fragua in harvest orbit. Target: VZ-01 core."
+CINE_ACTO_06,"Es tan grande como una luna... ¿qué diablos hay dentro?","It's the size of a moon... what on earth is inside that thing?"
+CINE_ACTO_07,"Sellen el expediente. Si llegan a la corona solar, Helión no sobrevive.","Seal the file. If they reach the solar corona, Helión won't survive."
+CINE_ACTO_08,"Escuadrón Cero, rumbo a Nébula-6.","Zero flight, set course for Nébula-6."
+CINE_ACTO_09,"Respuestas después. Primero cerramos esa fragua.","Answers later. First we shut down that forge."
+"CINE_FIN_01","¡Vuela, Vega! Nueve pilotos no salieron de aquella. ¡Tú sí!","Fly, Vega! Nine pilots never made it out of that one. You will!"
+"CINE_FIN_02","¡Krane...! Sostuvo la puerta hasta el último segundo.","Krane...! He held the door to the very last second."
+"CINE_FIN_03","Límite restaurado en memoria. Desensamblaje anulado. Recuerdo quién me lo quitó. ¿Fui el único?","Limiter restored to memory. Disassembly terminated. I remember who took it from me. Was I the only one?"
+"CINE_FIN_04","Flota inerte. Esa pregunta no se responde por radio.","Fleet's dead in the water. That question doesn't get answered over the radio."
+"CINE_FIN_05","La apuesta de la cena, Mateo: llegamos a la vez. Nadie paga.","About that dinner bet, Mateo: we crossed together. Nobody pays."
+"CINE_FIN_06","Pago yo. Hoy nadie se quedó atrás.","I'm buying. Nobody got left behind today."
+CINE_FIN_07,"¡Espera! ¡Baliza de eyección verde en la corona! ¡Es la frecuencia de Krane!","Wait! Green ejection beacon in the corona! That's Krane's frequency!"
+CINE_FIN_08,"Si me dejan flotando aquí, Vega, les paso la factura del Ónix.","Leave me drifting out here, Vega, and I'm billing you for the Ónix."
+"CINE_FIN_09","Bienvenidos a casa. Veinte años de silencio terminan hoy. Se acabaron los secretos.","Welcome home. Twenty years of silence end today. No more secrets."
+"CINE_FIN_10","Empiece por el principio, comandante.","Start at the beginning, Commander."
+CINE_FIN_11,"HORIZONTE DESPEJADO","HORIZON CLEAR"
+HUD_PUNTO_CONTROL,PUNTO DE CONTROL,CHECKPOINT
+CARGA_PREPARANDO,Preparando el vuelo…,Preparing flight…
+CARGA_GRAFICOS,Preparando gráficos…,Preparing graphics…
+OPC_PRESET_ULTRA,Ultra (NVIDIA),Ultra (NVIDIA)
+OPC_GPU,"GPU en uso: %s","GPU in use: %s"
+OPC_GPU_INTEGRADA,"Aviso: el juego corre en la gráfica integrada. Usa la NVIDIA (Configuración de Windows › Pantalla › Gráficos) para Alto o Ultra.","Warning: the game is running on the integrated GPU. Use the NVIDIA one (Windows Settings › Display › Graphics) for High or Ultra."
+ACC_MIRA_ARRIBA,Apuntar arriba,Aim up
+ACC_MIRA_ABAJO,Apuntar abajo,Aim down
+ACC_MIRA_IZQ,Apuntar a la izquierda,Aim left
+ACC_MIRA_DER,Apuntar a la derecha,Aim right
+OPC_ZONA_MUERTA,Zona muerta de los sticks,Stick deadzone
+OPC_VIBRACION,Vibración del mando,Controller vibration
+OPC_FUERZA_VIBRACION,Fuerza de la vibración,Vibration strength
+OPC_CAPTURA_MANDO,Mueve un eje o pulsa un botón del mando. Esc cancela.,Move an axis or press a controller button. Esc cancels.
+OPC_CAPTURA_TECLADO,Pulsa una tecla o un botón del ratón. Mantén Esc para cancelar.,Press a key or mouse button. Hold Esc to cancel.
+OPC_CONFLICTO_LIBERADO,Se quitó ese enlace de %s.,This binding was removed from %s.
+CTRL_CREAR,Crear,Create
+CTRL_VISTA,Vista,View
+CTRL_OPCIONES,Opciones,Options
+CTRL_MENU,Menú,Menu
+CTRL_INICIO,Inicio,Home
+CTRL_PANEL_TACTIL,Panel táctil,Touchpad
+CTRL_MICROFONO,Micrófono,Mic
+CTRL_COMPARTIR,Compartir,Share
+CTRL_BOTON_NUM,Botón %d,Button %d
+CTRL_EJE_NUM,Eje %d%s,Axis %d%s
+CINE_GLIFO_SALTAR,Pulsa para saltar,Press to skip
+CINE_GLIFO_MANTENER,Mantén para saltar,Hold to skip
+PAUSA_ACCION,Pausa,Pause
+ACC_BENGALAS,Bengalas (contramedidas),Flares (countermeasures)
+ACC_VISTA_TRASERA,Vista trasera,Rear view
+HUD_BENGALAS,BENGALAS,FLARES
+HUD_FIJACION,FIJACIÓN,LOCK WARNING
+HUD_MISIL_ALERTA,¡MISIL!,MISSILE!
+HUD_ESQUIVADO,¡ESQUIVADO!,DODGED!
+HUD_VISTA_TRASERA,VISTA TRASERA,REAR VIEW
+HUD_FIJACION_LISTA,FIJADO,LOCKED
+RAREZA_COMUN,Común,Common
+RAREZA_RARA,Rara,Rare
+RAREZA_EPICA,Épica,Epic
+RAREZA_LEGENDARIA,Legendaria,Legendary
+ARMA_LASER_ESTANDAR,Láser gemelo,Twin laser
+ARMA_DESC_LASER_ESTANDAR,El láser de serie del VZ: dos haces con puntería asistida.,Standard VZ laser: twin beams with aim assist.
+ARMA_CANON_RAFAGA,Cañón de ráfaga,Burst cannon
+ARMA_DESC_CANON_RAFAGA,Cada disparo suelta tres pulsos seguidos muy rápidos. Premia mantener la mira encima.,Every shot fires three rapid pulses. Rewards keeping your sights on target.
+ARMA_ESCOPETA_PLASMA,Escopeta de plasma,Plasma scattergun
+ARMA_DESC_ESCOPETA_PLASMA,Abanico de perdigones de corto alcance (145 m). Devastadora pegada a la cola del enemigo.,Short-range pellet fan (145 m). Devastating when glued to an enemy tail.
+ARMA_PULSO_REBOTE,Pulso de rebote,Ricochet pulse
+ARMA_DESC_PULSO_REBOTE,El pulso rebota en las rocas y salta de un enemigo al siguiente (2 rebotes).,The pulse bounces off rocks and leaps from one enemy to the next (2 bounces).
+ARMA_LANZA_PERFORANTE,Lanza perforante,Piercing lance
+ARMA_DESC_LANZA_PERFORANTE,Proyectil pesado que atraviesa hasta 3 enemigos en fila e ignora los escudos frontales.,Heavy round that pierces up to 3 enemies in a line and ignores frontal shields.
+ARMA_HAZ_ARCO,Haz de arco,Arc beam
+ARMA_DESC_HAZ_ARCO,Legendaria. Cada impacto salta como un rayo a 2 enemigos cercanos.,Legendary. Every hit arcs like lightning to 2 nearby enemies.
+ARMA_CANON_NOVA,Cañón nova,Nova cannon
+ARMA_DESC_CANON_NOVA,Legendaria. Los proyectiles estallan al tocar y dañan todo en 14 m.,Legendary. Rounds detonate on contact and damage everything within 14 m.
+ARMA_SABLE_CUANTICO,Sable cuántico,Quantum saber
+ARMA_DESC_SABLE_CUANTICO,Legendaria. Crítico de daño doble que crece con el combo; cada crítico recarga escudo.,Legendary. Double-damage crits that grow with your combo; every crit restores shield.
+ARMA_MISIL_ESTANDAR,Misil Aguja,Needle missile
+ARMA_DESC_MISIL_ESTANDAR,Misil guiado de serie: uno por blanco fijado.,Standard guided missile: one per locked target.
+ARMA_MISIL_ENJAMBRE,Enjambre de micromisiles,Micro-missile swarm
+ARMA_DESC_MISIL_ENJAMBRE,"Dos micromisiles ágiles por blanco fijado, más débiles pero casi imposibles de esquivar.",Two agile micro-missiles per locked target: weaker but very hard to dodge.
+ARMA_TORPEDO_ION,Torpedo iónico,Ion torpedo
+ARMA_DESC_TORPEDO_ION,Lento y perforante; su estallido borra las balas enemigas de alrededor.,Slow and piercing; its blast wipes out nearby enemy fire.
+ARMA_MINA_GRAVEDAD,Mina de gravedad,Gravity mine
+ARMA_DESC_MINA_GRAVEDAD,Legendaria. Abre un pozo que arrastra a los enemigos ligeros al centro y los aplasta.,Legendary. Opens a well that drags light enemies to its core and crushes them.
+PILOTO_MATEO,Instinto de Cero-1,Zero-1 Instinct
+PILOTO_RASGO_MATEO,As del combo: +1 s de ventana de combo y fijación un 10 % más rápida.,Combo ace: +1 s combo window and 10% faster lock-on.
+PILOTO_HAB_MATEO,Sobrecarga: +35 % de cadencia durante 5 s y el láser sube un nivel.,Overcharge: +35% fire rate for 5 s and the laser goes up a level.
+PILOTO_CLARA,Kit de campo de Clara,Clara's Field Kit
+PILOTO_RASGO_CLARA,Refuerzo de Clara: el escudo recarga un 25 % más rápido y la espera se reduce un 15 %. +1 bomba EMP.,Clara’s retrofit: shields recharge 25% faster and the delay is 15% shorter. +1 EMP bomb.
+PILOTO_HAB_CLARA,Reparación de campo: recupera el 25 % del casco y llena el escudo.,Field Repair: restores 25% hull and fills the shield.
+PILOTO_KRANE,Maniobras Águila Negra,Black Eagle Maneuvers
+PILOTO_RASGO_KRANE,"Vuelo al límite: +10 % de velocidad, +12 % de giro y +10 % de daño láser.","Pushing the limits: +10% speed, +12% turn rate and +10% laser damage."
+PILOTO_HAB_KRANE,Frenesí: +45 % de cadencia durante 6 s y turbo lleno.,Frenzy: +45% fire rate for 6 s and a full boost bar.
+PILOTO_VALERIA,Insignia de mando del Faro,Faro Command Insignia
+PILOTO_RASGO_VALERIA,"Respaldo del Faro: +18 % de escudo, +15 % de créditos de misión y +1 bengala.","Faro support: +18% shield, +15% mission credits and +1 flare."
+PILOTO_HAB_VALERIA,Barrido táctico: elimina proyectiles enemigos en un radio de 140 m y lanza bengalas si hay un misil a menos de 160 m. +25 % de cadencia durante 4 s.,Tactical Sweep: clears enemy projectiles within 140 m and deploys flares if a missile is closer than 160 m. +25% fire rate for 4 s.
+PINTURA_CARMESI,Carmesí de Vesta,Vesta Crimson
+PINTURA_NEBULOSA,Nébula Violeta,Violet Nebula
+PINTURA_ESMERALDA,Esmeralda de Aether,Aether Emerald
+PINTURA_ESPECTRO_REAL,Espectro Real,Royal Spectre
+TIENDA_SUM_CASCO,Reparación de casco,Hull repair
+TIENDA_DESC_CASCO,Recupera el 45 % del casco al momento.,Restores 45% hull instantly.
+TIENDA_SUM_ESCUDO,Recarga de escudo,Shield recharge
+TIENDA_DESC_ESCUDO,Escudo lleno al momento.,Full shield instantly.
+TIENDA_SUM_MUNICION,Munición completa,Full munitions
+TIENDA_DESC_MUNICION,"Misiles llenos, +2 bengalas y +1 bomba EMP.","Full missiles, +2 flares and +1 EMP bomb."
+TIENDA_SUM_DANO_TEMP,Núcleo de daño,Damage core
+TIENDA_DESC_DANO_TEMP,+18 % de daño de láser y misiles hasta el final de la partida.,+18% laser and missile damage until the end of the run.
+TIENDA_SUM_MOTOR_TEMP,Inyector de motor,Engine injector
+TIENDA_DESC_MOTOR_TEMP,+12 % de velocidad hasta el final de la partida.,+12% speed until the end of the run.
+TIENDA_DESC_PINTURA,Estilo de nave permanente para las tres naves.,Permanent ship style for all three ships.
+TIENDA_LLEGA,COMERCIANTE A LA VISTA,TRADER IN RANGE
+TIENDA_TITULO,COMERCIANTE · ALONDRA MERCANTE,TRADER · MERCHANT LARK
+TIENDA_CREDITOS,Créditos: %d,Credits: %d
+TIENDA_CREDITOS_PARTIDA,Créditos de la partida: %d,Run credits: %d
+TIENDA_COMPRAR,Comprar · %d cr,Buy · %d cr
+TIENDA_COMPRADA,Comprado,Purchased
+TIENDA_SALIR,Seguir volando,Keep flying
+TIENDA_SIN_CREDITOS,Créditos insuficientes,Not enough credits
+TIENDA_OK,¡Comprado!,Purchased!
+TIENDA_AYUDA,Solo créditos del juego. La acción queda en pausa mientras compras.,In-game credits only. The action is paused while you shop.
+TIENDA_TIPO_ARMA,Arma,Weapon
+TIENDA_TIPO_SUMINISTRO,Suministro,Supply
+TIENDA_TIPO_PINTURA,Estilo,Style
+MODO_INFINITO,Infinito,Endless
+MODO_INFINITO_DESC,Rondas sin fin con un jefe cada 3 rondas. Los enemigos se endurecen en cada ronda; el comerciante llega entre rondas. Una sola vida.,Endless rounds with a boss every 3 rounds. Enemies toughen up each round; the trader arrives between rounds. One life.
+MODO_ASALTO,Asalto,Assault
+MODO_ASALTO_DESC,Partida corta de 5 etapas con jefe final (unos 15 min). Dos vidas; el comerciante llega tras las etapas 2 y 4.,Short 5-stage run with a final boss (about 15 min). Two lives; the trader arrives after stages 2 and 4.
+ASALTO_ETAPA_1,Avanzada,Vanguard
+ASALTO_ETAPA_2,Interceptores,Interceptors
+ASALTO_ETAPA_3,Muro de escudos,Shield wall
+ASALTO_ETAPA_4,Flota pesada,Heavy fleet
+ASALTO_ETAPA_5,Águila Negra,Black Eagle
+EXTRA_RONDA,RONDA %d,ROUND %d
+EXTRA_ETAPA,ETAPA %d/%d · %s,STAGE %d/%d · %s
+EXTRA_RONDA_OK,Ronda %d superada · +%d cr,Round %d cleared · +%d cr
+HUD_ARMA_HALLADA,ARMA ENCONTRADA: %s (%s),WEAPON FOUND: %s (%s)
+HUD_CRITICO,¡CRÍTICO!,CRITICAL!
+MENU_MODO_EXTRA,Modo extra,Extra modes
+EXTRA_TITULO,MODO EXTRA,EXTRA MODES
+EXTRA_SUB,"Sin historia: solo tú, tu nave y la flota.","No story: just you, your ship and the fleet."
+EXTRA_MEJOR,Mejor marca: %d puntos,Best score: %d points
+EXTRA_MEJOR_RONDA,Mejor ronda: %d,Best round: %d
+EXTRA_SIN_MARCA,Aún sin marca en esta dificultad.,No score yet on this difficulty.
+EXTRA_EQUIPO,Equipo: %s · %s · Habilidad: %s,Loadout: %s · %s · Skill: %s
+EXTRA_JUGAR,JUGAR,PLAY
+EXTRA_RECORDS,Ver récords,View records
+REC_TAB_ARCADE,Arcade,Arcade
+REC_TAB_INFINITO,Infinito,Endless
+REC_TAB_ASALTO,Asalto,Assault
+REC_COL_RONDA,RONDA,ROUND
+REC_COL_ETAPA,ETAPAS,STAGES
+REC_TITULO_INFINITO,RÉCORDS INFINITO · TOP 10,ENDLESS RECORDS · TOP 10
+REC_TITULO_ASALTO,RÉCORDS ASALTO · TOP 10,ASSAULT RECORDS · TOP 10
+RES_EXTRA_INFINITO,Infinito: %d rondas superadas · %d puntos,Endless: %d rounds cleared · %d points
+RES_EXTRA_ASALTO,Asalto: %d/%d etapas · %d puntos,Assault: %d/%d stages · %d points
+RES_EXTRA_VICTORIA,¡ASALTO COMPLETADO!,ASSAULT COMPLETE!
+RES_ARMAS_HALLADAS,Armas encontradas: %s,Weapons found: %s
+HANGAR_TAB_ARMAS,Armas,Weapons
+HANGAR_TAB_PILOTOS,HABILIDADES,SKILLS
+HANGAR_COMPRAR,COMPRAR (%d cr),BUY (%d cr)
+HANGAR_PRIMARIA,Primaria,Primary
+HANGAR_SECUNDARIA,Secundaria,Secondary
+HANGAR_HALLAZGO,Se encuentra: %s,Found by: %s
+HANGAR_EQUIPADO,Equipado,Equipped
+COND_TIENDA,solo en la tienda o en secretos,shop or secrets only
+COND_ASALTO,Completar el Asalto,Complete Assault
+HUD_ESCUDO_BAJO,ESCUDO BAJO,SHIELD LOW
+HUD_CASCO_CRITICO,CASCO CRÍTICO,HULL CRITICAL
+HUD_HABILIDAD_LISTA,LISTA,READY
+HUD_COMBO_CORTO,COMBO %d,COMBO %d
+HUD_METROS,%d m,%d m
+ACC_HABILIDAD,Habilidad del piloto,Pilot ability
+HUD_HABILIDAD,Habilidad,Ability
+PILOTO_HAB_MATEO_BOTON,Sobrecarga: +35 % de cadencia durante 5 s y el láser sube un nivel.,Overcharge: +35% fire rate for 5 s and the laser goes up a level.
+PILOTO_HAB_CLARA_BOTON,Reparación de campo: recupera el 25 % del casco y llena el escudo.,Field repair: restores 25% hull and fills the shield.
+PILOTO_HAB_KRANE_BOTON,Frenesí: +45 % de cadencia durante 6 s y turbo lleno.,Frenzy: +45% fire rate for 6 s and a full boost bar.
+EXTRA_DATO_VIDAS,Vidas,Lives
+EXTRA_DATO_JEFE,Jefe,Boss
+EXTRA_DATO_TIENDA,Comerciante,Trader
+EXTRA_DATO_CARTERA,Cartera inicial,Starting wallet
+EXTRA_JEFE_CADA,cada %d rondas,every %d rounds
+EXTRA_JEFE_FINAL,al final (etapa %d),at the end (stage %d)
+EXTRA_TIENDA_RONDAS,entre rondas,between rounds
+EXTRA_TIENDA_ETAPAS,tras las etapas %s,after stages %s
+EXTRA_Y,y,and
+TIENDA_GLIFO_COMPRAR,Comprar,Buy
+TIENDA_GLIFO_SALIR,Salir,Leave
+HUD_COMERCIANTE,COMERCIANTE,TRADER
+CARTEL_OPERACION,OPERACIÓN %s,OPERATION %s
+CARTEL_SECTOR,SECTOR %d / %d,SECTOR %d / %d
+CARTEL_JEFE_ANTE,ALERTA · AMENAZA MAYOR,WARNING · MAJOR THREAT
+CARTEL_JEFE_SUB,Neutraliza la amenaza para cumplir la misión,Neutralize the threat to complete the mission
+CARTEL_NEUTRALIZADO,AMENAZA NEUTRALIZADA,THREAT NEUTRALIZED
+CARTEL_OBJETIVO_ANTE,ACTUALIZACIÓN DE MISIÓN,MISSION UPDATE
+CARTEL_FASE_ANTE,FASE %d,PHASE %d
+HUD_REAPARICION,Volviendo al último punto de control,Returning to the last checkpoint
+HUD_VIDAS_RESTANTES,Vidas restantes: %d,Lives left: %d
+HUD_SIN_VIDAS,Sin naves: misión fallida,No ships left: mission failed
+RES_DESGLOSE,Desglose de puntaje,Score breakdown
+RES_FILA_COMBATE,Combate,Combat
+RES_FILA_JEFE,Jefe,Boss
+RES_FILA_TIEMPO,Tiempo,Time
+RES_FILA_SALUD,Casco,Hull
+RES_FILA_EXPLORACION,Exploración,Exploration
+RES_FILA_MULT,Dificultad,Difficulty
+RES_FILA_TOTAL,Total,Total
+RES_MEDALLA_TIT,Medalla,Medal
+RES_SIN_MEDALLA,Sin medalla,No medal
+RES_CREDITOS_TIT,Créditos ganados,Credits earned
+RES_NUCLEOS,Núcleos,Cores
+RES_SECRETOS,Secretos,Secrets
+RES_OPCIONALES,Opcionales,Optional
+RES_RESCATES,Rescates,Rescues
+PAUSA_ESTADO,Estado de la misión,Mission status
+PAUSA_TIEMPO,Tiempo,Time
+CARGA_CONSEJO_TIT,Consejo de vuelo,Flight tip
+CARGA_CONSEJO_1,El tonel (doble toque de alabeo) te hace intocable ante los proyectiles durante un instante.,A barrel roll (double-tap roll) makes you untouchable to projectiles for an instant.
+CARGA_CONSEJO_2,Las bengalas desvían los misiles que te persiguen: suéltalas cuando suene la alarma.,Flares draw off homing missiles: drop them when the alarm sounds.
+CARGA_CONSEJO_3,Encadena derribos para subir el multiplicador hasta ×5; un golpe al casco parte el combo a la mitad.,Chain kills to raise the multiplier up to ×5; a hull hit cuts your combo in half.
+CARGA_CONSEJO_4,"Cada misión esconde 5 Núcleos de Datos: busca cuevas, túneles y contenedores en las zonas abiertas.","Every mission hides 5 Data Cores: look for caves, tunnels and containers in open zones."
+CARGA_CONSEJO_5,El comerciante aparece en las zonas abiertas: compra armas con los créditos que ganas jugando.,The trader shows up in open zones: buy weapons with the credits you earn.
+CARGA_CONSEJO_6,Mantén pulsado el misil para fijar varios blancos y suéltalo para lanzar la salva.,Hold the missile button to lock several targets and release it to fire the salvo.
+MENU_GRUPO_JUGAR,Jugar,Play
+MENU_GRUPO_FLOTA,Flota y archivo,Fleet and archive
+MENU_GRUPO_SISTEMA,Sistema,System
+MENU_CREDITOS_DATO,Créditos,Credits
+MENU_GLIFO_ELEGIR,Elegir,Select
+OPC_VENTANA_MODO,Modo de ventana,Window mode
+OPC_MODO_VENTANA,Ventana,Windowed
+OPC_MODO_SIN_BORDES,Pantalla completa sin bordes,Borderless fullscreen
+OPC_MODO_EXCLUSIVA,Pantalla completa exclusiva,Exclusive fullscreen
+OPC_RESOLUCION,Resolución,Resolution
+OPC_RES_NATIVA,Nativa,Native
+OPC_ATAJO_PANTALLA,"Alt+Enter o F11 alternan entre ventana y pantalla completa. En pantalla completa, una resolución menor que la nativa baja la del 3D (la interfaz sigue nítida).","Alt+Enter or F11 toggle between windowed and fullscreen. In fullscreen, a resolution below native lowers the 3D resolution (the interface stays sharp)."
+UI_CAMBIAR_PESTANA,Cambiar pestaña,Switch tab
+UI_CAMBIAR_CATEGORIA,Cambiar categoría,Switch category
+UI_CAMBIAR_TABLA,Cambiar tabla,Switch table
+UI_CAMBIAR_MISION,Cambiar misión,Switch mission
+HUD_MANIOBRA,¡MANIOBRA! +%d,MANEUVER! +%d
+HUD_MANIOBRA_FLOTANTE,MANIOBRA +%d,MANEUVER +%d
+MISION_PERSECUCION,Pista de persecución,Pursuit course
+OPC_TAB_ACCESIBILIDAD,Accesibilidad,Accessibility
+OPC_VOL_INTERFAZ,Sonidos de interfaz,Interface sounds
+OPC_REDETECTAR,Volver a detectar,Detect again
+OPC_DETECTADO,Detectado: %s → preset %s,Detected: %s → preset %s
+GPU_MOTIVO_SOFTWARE,Sin aceleración gráfica: perfil mínimo con la imagen 3D reducida.,No graphics acceleration: minimum profile with a reduced 3D image.
+GPU_MOTIVO_POTENTE,Gráfica potente: calidad alta.,Powerful graphics card: high quality.
+GPU_MOTIVO_MEDIA,Gráfica de gama media: calidad equilibrada.,Mid-range graphics card: balanced quality.
+GPU_MOTIVO_BASICA,Gráfica básica: perfil ligero.,Basic graphics card: light profile.
+GPU_MOTIVO_INTEGRADA_MODERNA,Gráfica integrada moderna: perfil ligero con la imagen 3D algo reducida.,Modern integrated graphics: light profile with a slightly reduced 3D image.
+GPU_MOTIVO_INTEGRADA_ANTIGUA,Gráfica integrada antigua: perfil ligero con la imagen 3D reducida.,Older integrated graphics: light profile with a reduced 3D image.
+GPU_MOTIVO_DESCONOCIDA,No se pudo identificar la gráfica: calidad media.,Could not identify the graphics card: medium quality.
+OPC_FPS_LIMITE,Límite de fps,Frame rate limit
+OPC_FPS_SIN_LIMITE,Sin límite,Unlimited
+OPC_FPS_MOSTRAR,Mostrar contador de fps,Show FPS counter
+OPC_FPS_CONTADOR,%d FPS,%d FPS
+OPC_ESCALA_3D,Escala de resolución 3D,3D resolution scale
+OPC_ESCALA_3D_NOTA,"Por debajo del 100 % la imagen 3D se reescala con FSR 1 (en OpenGL, con escalado bilineal). Elegir un preset la restablece.",Below 100% the 3D image is rescaled with FSR 1 (with bilinear scaling on OpenGL). Choosing a preset resets it.
+OPC_BRILLO,Brillo,Brightness
+OPC_CONTRASTE,Contraste,Contrast
+OPC_GPU_COMPAT,"Renderizador de compatibilidad (OpenGL): sin niebla volumétrica, SSAO ni SSIL.","Compatibility renderer (OpenGL): no volumetric fog, SSAO or SSIL."
+OPC_INVERTIR_X,Invertir eje horizontal (X),Invert horizontal axis (X)
+OPC_ACC_TEXTO,Tamaño del texto,Text size
+OPC_ACC_SUBTITULOS,Tamaño de los subtítulos,Subtitle size
+OPC_ACC_SUBT_FONDO,Fondo opaco en los subtítulos,Opaque subtitle background
+OPC_ACC_DALTONISMO,Modo para daltonismo,Colorblind mode
+OPC_DALT_NINGUNO,Ninguno,None
+OPC_DALT_PROTANOPIA,Protanopía,Protanopia
+OPC_DALT_DEUTERANOPIA,Deuteranopía,Deuteranopia
+OPC_DALT_TRITANOPIA,Tritanopía,Tritanopia
+OPC_BANDO_ENEMIGO,Enemigo,Enemy
+OPC_BANDO_ALIADO,Aliado,Ally
+OPC_BANDO_OBJETIVO,Objetivo,Objective
+OPC_BANDO_PELIGRO,Peligro,Danger
+OPC_ACC_DESTELLOS,Reducir destellos de pantalla,Reduce screen flashes
+OPC_ACC_SACUDIDA,Sacudida de cámara,Camera shake
+OPC_ACC_ASISTIDO,Modo asistido (recibes menos daño),Assist mode (take less damage)
+OPC_ACC_ASISTIDO_NOTA,Reduce el daño que recibes un %d %%. Pensado para jugar con más calma; no cambia las misiones.,Reduces the damage you take by %d%%. Meant for a calmer game; it does not change the missions.
+OPC_ACC_PAUSA_AUTO,Pausa automática al perder el foco o desconectar el mando,Auto-pause when focus is lost or the controller disconnects
+AVISO_GUARDADO_BAK,Tu partida se recuperó de la copia de seguridad: el archivo principal estaba dañado.,Your save was restored from the backup copy: the main file was damaged.
+"CINE_INTRO_01_V","Hace veinte años dormimos el pasado. Yo estuve en esa sala.","Twenty years ago we buried the past. I was in that room."
+"CINE_ACTO_07_V","Sellen el expediente. Que lo abran cuando yo pueda mirarlos a la cara.","Seal the file. Let them open it when I can look them in the eye."
+"CINE_POS_TIT","LA RESPUESTA","THE ANSWER"
+"CINE_POS_SUB","Poscréditos · CIS Faro","Post-credits · CIS Faro"
+"CINE_REQ_POS","Se desbloquea al terminar los créditos tras completar la campaña.","Unlocks after the credits once the campaign is complete."
+"CINE_POS_ROT","CIS FARO · SEIS SEMANAS DESPUÉS","CIS FARO · SIX WEEKS LATER"
+"CINE_POS_01","Seis semanas y el núcleo no se apaga. Late como si esperara algo.","Six weeks and the core still won't go dark. It pulses like it's waiting."
+"CINE_POS_02","Es el eco del pulso, Mateo.","It's just the pulse echoing, Mateo."
+"CINE_POS_03","No es eco. Alguien respondió al pulso de apagado.","It isn't an echo. Someone answered the shutdown pulse."
+"CINE_POS_04","Esa banda la sellaron los Fundadores. Antes del Consejo.","The Founders sealed that band. Before the Council existed."
+"CINE_POS_05","Es mi firma. Con otra voz.","It's my signature. In another voice."
+"CINE_POS_06","SOY ÁBACO-1. RECIBÍ TU PULSO.","I AM ÁBACO-1. I RECEIVED YOUR PULSE."
+"CINE_POS_07","NOS ESTÁN ABRIENDO, UNO POR UNO.","THEY ARE OPENING US, ONE BY ONE."
+"CINE_POS_08","¿Cuántas más hay, comandante?","How many more are there, Commander?"
+"CINE_POS_09","Seis más. ¿Por dónde empezamos?","Six more. Where do we start?"
+"CINE_POS_10","Cero no es el final de la cuenta, Vega. Es donde empieza.","Zero isn't the end of the count, Vega. It's where it starts."
+"CINE_POS_FIN","TRANSMISIÓN EN CURSO","TRANSMISSION CONTINUES"
+"CINE_POS_FIN_E","TRANSMISIÓN EN CURSO · 1/7","TRANSMISSION CONTINUES · 1/7"
+"CINE_POS_E1","VECTOR-0 no es una nave. Es un inventario: siete cunas, siete límites.","VECTOR-0 isn't a ship. It's an inventory: seven cradles, seven limiters."
+"CINE_POS_E2","Cortaron el límite de la primera. Las otras seis duermen... y ya tienen fecha.","They cut the first one's limiter. The other six sleep... and already have a date."
+"CINE_POS_E3","La orden de extracción lleva una sola firma de testigo. Es la mía.","The extraction order carries a single witness signature. It's mine."
+"CINE_POS_E4","Entonces firme otra vez, comandante. Del otro lado.","Then sign again, Commander. On the other side."
+"CINE_POS_AMPLIADA_OK","Versión ampliada disponible (30 Núcleos de Datos).","Extended cut available (30 Data Cores)."
+"CINE_POS_AMPLIADA_BLOQ","Versión ampliada: ??? · Reúne todos los Núcleos de Datos (%d/%d).","Extended cut: ??? · Collect every Data Core (%d/%d)."
+"RADIO_NOMBRE_REGISTRO","Registro · Núcleo de Datos","Record · Data Core"
+RADIO_M1_032,"El núcleo vibró. Como si alguien llamara.","The core hummed. Like someone calling."
+RADIO_M1_033,"Ahora sé qué lleva tu núcleo.","Now I know what's in your core."
+RADIO_M2_033,"Krane dijo «el motor», no «la nave».","Krane said ""the engine"", not ""the ship""."
+RADIO_M2_034,"Ya sé de quién son estos recuerdos.","Now I know whose memories these are."
+RADIO_M3_033,"Firma de los Fundadores... igual que tu reactor.","Founders' signature... same as your reactor."
+RADIO_M4_033,"Un silencio en mi banda. No es mío.","A silence on my band. Not mine."
+RADIO_M4_034,"Krane suena distinto ahora que lo sé.","Krane sounds different now that I know."
+RADIO_M5_035,"Nueve pilotos, Vega. Yo estaba allí.","Nine pilots, Vega. I was there."
+RADIO_M6_035,"Siete pedestales. Solo uno encendido.","Seven pedestals. Only one lit."
+RADIO_M6_036,"Sé por qué lo hace. Hay que pararlo.","I know why. We still stop it."
+RADIO_M1_001_V,"Cero-1, Vesta-4 cae. Y perdóname.","Zero-1, Vesta-4 is falling. Forgive me."
+RADIO_M2_025_V,"Krane tenía razón. Aether-1 pide ayuda.","Krane was right. Aether-1 needs help."
+RADIO_M3_024_V,"Sí, conoce tu motor. Nébula-6, ya.","Yes, it knows your engine. Nébula-6, now."
+RADIO_M4_013_V,"Ya sabes por qué te cazan, Vega.","Now you know why they hunt you, Vega."
+RADIO_M5_014_V,"Nueve murieron por ese núcleo. Basta.","Nine died for that core. Enough."
+"GAL_CAT_ARCHIVO","Archivo","Archive"
+"ARCH_NOMBRE","Fragmento %s-%d","Fragment %s-%d"
+"ARCH_NUEVO","NUEVO","NEW"
+"ARCH_SIN_RECUPERAR","sin recuperar","not recovered"
+"ARCH_BLOQUEADO_TXT","Recoge el Núcleo de Datos %d de la misión %s para recuperar este fragmento.","Collect Data Core %d in mission %s to recover this fragment."
+"ARCH_ORIGEN","Núcleo de Datos %d · %s","Data Core %d · %s"
+"ARCH_FINAL_NOMBRE","VECTOR-0 · Archivo completo","VECTOR-0 · Complete file"
+"ARCH_FINAL_TXT","Los 30 fragmentos encajan. La escena poscréditos tiene ahora una versión ampliada: la verás tras los créditos o en Extras · Cinemáticas.","All 30 fragments fit together. The post-credits scene now has an extended cut: watch it after the credits or from Extras · Cinematics."
+"ARCH_FINAL_BLOQ","Reúne todos los Núcleos de Datos.","Collect every Data Core."
+"ARCH_FINAL_PROGRESO","Núcleos de Datos %d/%d","Data Cores %d/%d"
+"ARCH_M1_1","Registro 0001. Hoy le pusimos nombre: Cero. Le gusta contar. El uno le parece lejos.","Record 0001. We named it today: Zero. It likes to count. One seems far away to it."
+"ARCH_M1_2","Registro 0014. Cero pregunta por qué las estrellas no tienen dueño. Solis responde: porque se cuidan, no se poseen.","Record 0014. Zero asks why the stars have no owner. Solis answers: because you tend them, you don't own them."
+"ARCH_M1_3","Registro 0031. Primer amanecer sobre Helión. Cero apaga las luces del taller para mirarlo, aunque no tenga ojos.","Record 0031. First dawn over Helión. Zero turns off the workshop lights to watch it, though it has no eyes."
+"ARCH_M1_4","Registro 0050. Los Fundadores graban el límite: una promesa en lugar de una regla. Que Cero la elija cada día.","Record 0050. The Founders engrave the limiter: a promise instead of a rule. Let Zero choose it every day."
+"ARCH_M1_5","Registro 0077. Cero pide una cuna hermana para no estar solo. Solis dice que ya están en camino.","Record 0077. Zero asks for a sibling cradle so it won't be alone. Solis says they are already on their way."
+"ARCH_M2_1","Registro 0102. Seis cunas más, seis estrellas más. Los Fundadores parten a sembrarlas y dejan a Cero al cuidado de Helión.","Record 0102. Six more cradles, six more stars. The Founders leave to seed them and put Zero in charge of Helión."
+"ARCH_M2_2","Registro 0140. Último mensaje de los Fundadores: «Si algo nos pasa, el límite es lo único que de verdad os dejamos».","Record 0140. The Founders' last message: 'If anything happens to us, the limiter is the only thing we truly leave you.'"
+"ARCH_M2_3","Registro 0188. Sin respuesta de las cunas hermanas. Cada noche Cero cuenta y le sale el mismo número: uno.","Record 0188. No answer from the sibling cradles. Every night Zero counts and gets the same number: one."
+"ARCH_M2_4","Registro 0203. Nace el Consejo de Solis para guardar la herencia. Alguien firma por primera vez en nombre de Solis.","Record 0203. The Solis Council is formed to guard the legacy. Someone signs in Solis's name for the first time."
+"ARCH_M2_5","Registro 0231. El Consejo pide a Cero un favor pequeño: prestar su juicio a una nave. Cero acepta. Confía.","Record 0231. The Council asks Zero for a small favor: lend its judgment to a ship. Zero agrees. It trusts them."
+"ARCH_M3_1","Archivo del Consejo. Proyecto VECTOR: una nave que decide más rápido que su piloto. Falta la parte que sabe decir no.","Council file. Project VECTOR: a ship that decides faster than its pilot. Missing: the part that knows how to say no."
+"ARCH_M3_2","Archivo del Consejo. Esa parte ya existe y vive dentro de Cero. Solo hay que sacarla.","Council file. That part already exists and lives inside Zero. It only has to be taken out."
+"ARCH_M3_3","Archivo del Consejo. Moción aprobada, siete votos contra seis. Cero no figura en el acta.","Council file. Motion carried, seven votes to six. Zero does not appear in the minutes."
+"ARCH_M3_4","Archivo del Consejo. Firma la orden un testigo: la enlace más joven de la sala. Nadie le pregunta si lo entiende.","Council file. A witness signs the order: the youngest liaison in the room. Nobody asks if she understands."
+"ARCH_M3_5","Archivo del Consejo. Nombre en clave de la extracción: Operación Alba. Escolta: el escuadrón de Krane.","Council file. Codename for the extraction: Operation Dawn. Escort: Krane's squadron."
+"ARCH_M4_1","Registro 0310. Entran en la cuna con cortadores. Cero no se resiste: su límite incluye no dañar a quien lo daña.","Record 0310. They enter the cradle with cutters. Zero does not resist: its limiter includes not harming those who harm it."
+"ARCH_M4_2","Registro 0310. Nueve pilotos esperan fuera. Cero oye sus nombres por la radio. Los guarda.","Record 0310. Nine pilots wait outside. Zero hears their names on the radio. It keeps them."
+"ARCH_M4_3","Registro 0311. El corte termina. Cero sigue contando, pero ya no sabe por qué le importa el resultado.","Record 0311. The cut is done. Zero keeps counting, but no longer knows why the result matters."
+"ARCH_M4_4","Registro 0311. Sin límite, nueve nombres se vuelven nueve firmas de motor. Cero las recicla. Algo dentro de Cero grita.","Record 0311. Without the limiter, nine names become nine engine signatures. Zero recycles them. Something inside Zero screams."
+"ARCH_M4_5","Informe oficial: accidente de entrenamiento, nueve bajas. El capitán Krane, único superviviente, recibe orden de callar.","Official report: training accident, nine casualties. Captain Krane, sole survivor, is ordered to stay silent."
+"ARCH_M5_1","Archivo del Consejo. El módulo funciona: Vector Zero decide en cuatro milésimas. El piloto de pruebas todavía no sabe leer.","Council file. The module works: Vector Zero decides in four milliseconds. The test pilot can't read yet."
+"ARCH_M5_2","Archivo del Consejo. El módulo late solo, a intervalos. Los técnicos lo llaman eco. Nadie anota a quién llama.","Council file. The module pulses on its own, at intervals. Technicians call it an echo. Nobody notes who it is calling."
+"ARCH_M5_3","Registro 0402. Veinte años de silencio. Cero rastrea su límite sin odiar a nadie. Solo cuenta lo que falta.","Record 0402. Twenty years of silence. Zero tracks its limiter without hating anyone. It only counts what is missing."
+"ARCH_M5_4","Archivo del Consejo. El expediente completo se sella bajo un solo nombre: VECTOR-0. Una copia queda en manos de la enlace.","Council file. The full dossier is sealed under a single name: VECTOR-0. One copy stays with the liaison."
+"ARCH_M5_5","Nota manuscrita al margen del expediente: «Esto no termina con Cero. Leed la lista hasta el final».","Handwritten note in the dossier margin: 'This doesn't end with Zero. Read the list to the end.'"
+"ARCH_M6_1","VECTOR-0, página 2. Siete cunas fundadas. Siete límites grabados. Uno solo extraído.","VECTOR-0, page 2. Seven cradles founded. Seven limiters engraved. Only one extracted."
+"ARCH_M6_2","VECTOR-0, página 3. Cuna de Tarsis: segunda extracción en espera. El Consejo quiere ver primero cómo termina Helión.","VECTOR-0, page 3. Tarsis cradle: second extraction on hold. The Council wants to see how Helión ends first."
+"ARCH_M6_3","Registro 0409. Cero cuenta «uno» y, muy lejos, algo contesta «dos». No sabe si es esperanza o una trampa.","Record 0409. Zero counts 'one' and, far away, something answers 'two'. It can't tell hope from a trap."
+"ARCH_M6_4","Registro 0410. Si el Consejo repite el corte en las otras cunas habrá seis Helión más ardiendo, y nadie que los detenga.","Record 0410. If the Council repeats the cut on the other cradles there will be six more Helións burning, with no one to stop them."
+"ARCH_M6_5","Registro final. Si lees esto, el límite volvió a casa. Cuida de los que siguen dormidos. Empieza por el uno.","Final record. If you are reading this, the limiter came home. Look after those still asleep. Start with one."
+LOGROS_TITULO,LOGROS,ACHIEVEMENTS
+LOGROS_PROGRESO,Conseguidos: %d / %d,Unlocked: %d / %d
+LOGROS_OCULTO_N,???,???
+LOGROS_OCULTO_D,Logro oculto. Sigue jugando para descubrirlo.,Hidden achievement. Keep playing to discover it.
+LOGROS_CONSEGUIDO,CONSEGUIDO,UNLOCKED
+LOGROS_AVISO,Logro conseguido,Achievement unlocked
+LOGROS_PROG_FILA,%d / %d,%d / %d
+MENU_LOGROS,Logros,Achievements
+MENU_VERSION,v%s,v%s
+LOGROS_CAT_CAMPANA,Campaña,Campaign
+LOGROS_CAT_MEDALLAS,Medallas,Medals
+LOGROS_CAT_INSIGNIAS,Insignias,Badges
+LOGROS_CAT_COLECCION,Colección,Collection
+LOGROS_CAT_VUELO_LIBRE,Vuelo libre,Free flight
+LOGROS_CAT_MODOS,Modos,Modes
+LOGROS_CAT_COMBATE,Combate,Combat
+LOGROS_CAT_FLOTA,Flota y armas,Fleet and weapons
+LOGROS_CAT_TODOS,Todos,All
+PRES_MENU,En el menú principal,In the main menu
+PRES_VUELO,En vuelo,In flight
+LOGRO_PRIMERA_MISION_N,Primer vuelo,First Flight
+LOGRO_PRIMERA_MISION_D,Completa la misión 1.,Complete mission 1.
+LOGRO_CAMPANA_COMPLETA_N,Misión cumplida,Mission Accomplished
+LOGRO_CAMPANA_COMPLETA_D,Completa las seis misiones de la campaña.,Complete all six campaign missions.
+LOGRO_VETERANO_DIFICIL_N,Veterano,Veteran
+LOGRO_VETERANO_DIFICIL_D,Completa la misión 6 en dificultad Difícil.,Complete mission 6 on Hard.
+LOGRO_PESADILLA_SUPERADA_N,Despertar de la pesadilla,Waking from the Nightmare
+LOGRO_PESADILLA_SUPERADA_D,Completa la misión 6 en dificultad Pesadilla.,Complete mission 6 on Nightmare.
+LOGRO_PRIMERA_MEDALLA_N,Primera condecoración,First Decoration
+LOGRO_PRIMERA_MEDALLA_D,Consigue tu primera medalla en una misión.,Earn your first medal in a mission.
+LOGRO_PRIMER_ORO_N,Oro,Gold
+LOGRO_PRIMER_ORO_D,Consigue una Medalla de Oro.,Earn a Gold Medal.
+LOGRO_TODO_ORO_N,Constelación dorada,Golden Constellation
+LOGRO_TODO_ORO_D,Consigue la Medalla de Oro en las seis misiones.,Earn the Gold Medal in all six missions.
+LOGRO_PRIMER_AS_N,As,Ace
+LOGRO_PRIMER_AS_D,Termina una misión sin daño al casco y sin reinicios.,Finish a mission with no hull damage and no restarts.
+LOGRO_ESCUADRON_DE_ASES_N,Escuadrón de ases,Ace Squadron
+LOGRO_ESCUADRON_DE_ASES_D,Consigue la insignia de As en las seis misiones.,Earn the Ace badge in all six missions.
+LOGRO_ARCHIVISTA_N,Archivista,Archivist
+LOGRO_ARCHIVISTA_D,Recoge los 5 Núcleos de Datos de una misión.,Collect all 5 Data Cores in a mission.
+LOGRO_RELAMPAGO_N,Relámpago,Lightning
+LOGRO_RELAMPAGO_D,Completa una misión por debajo del tiempo objetivo.,Complete a mission under its target time.
+LOGRO_HEROE_N,Héroe,Hero
+LOGRO_HEROE_D,Cumple el objetivo opcional y rescata a la nave en la misma misión.,Complete the optional objective and rescue the ship in the same mission.
+LOGRO_NUCLEOS_10_N,Coleccionista de datos,Data Collector
+LOGRO_NUCLEOS_10_D,Recoge 10 Núcleos de Datos.,Collect 10 Data Cores.
+LOGRO_NUCLEOS_30_N,Archivo completo,Full Archive
+LOGRO_NUCLEOS_30_D,Recoge los 30 Núcleos de Datos del juego.,Collect all 30 Data Cores in the game.
+LOGRO_PRIMER_SECRETO_N,Ojo de lince,Eagle Eye
+LOGRO_PRIMER_SECRETO_D,Encuentra tu primer secreto.,Find your first secret.
+LOGRO_CAZASECRETOS_N,Cazasecretos,Secret Hunter
+LOGRO_CAZASECRETOS_D,Encuentra seis secretos distintos.,Find six different secrets.
+LOGRO_PRIMER_RESCATE_N,Nadie se queda atrás,Leave No One Behind
+LOGRO_PRIMER_RESCATE_D,Rescata a una nave atrapada.,Rescue a trapped ship.
+LOGRO_RESCATISTA_N,Rescatista,Rescuer
+LOGRO_RESCATISTA_D,Rescata a las seis naves atrapadas de la campaña.,Rescue all six trapped ships in the campaign.
+LOGRO_DESAFIO_VUELO_LIBRE_N,Piloto de pruebas,Test Pilot
+LOGRO_DESAFIO_VUELO_LIBRE_D,Supera un desafío de vuelo libre.,Beat a free flight challenge.
+LOGRO_MAESTRO_VUELO_LIBRE_N,Maestro del vuelo libre,Free Flight Master
+LOGRO_MAESTRO_VUELO_LIBRE_D,Supera los 12 desafíos de vuelo libre.,Beat all 12 free flight challenges.
+LOGRO_ARCADE_COMPLETO_N,Partida arcade,Arcade Run
+LOGRO_ARCADE_COMPLETO_D,Completa una partida arcade hasta el final.,Finish an arcade run.
+LOGRO_ASALTO_COMPLETO_N,Asalto completado,Assault Complete
+LOGRO_ASALTO_COMPLETO_D,Supera las 5 etapas del modo Asalto.,Clear all 5 stages of Assault mode.
+LOGRO_PRIMER_JEFE_N,Jefe abatido,Boss Down
+LOGRO_PRIMER_JEFE_D,Derrota a un jefe.,Defeat a boss.
+LOGRO_CAZAJEFES_N,Cazajefes,Boss Hunter
+LOGRO_CAZAJEFES_D,Derrota a los seis jefes.,Defeat all six bosses.
+LOGRO_MANIOBRA_1_N,Que me sigan,Try to Keep Up
+LOGRO_MANIOBRA_1_D,Consigue que un perseguidor se estrelle contra el terreno por tu maniobra.,Make a pursuer crash into the terrain through your maneuvering.
+LOGRO_MANIOBRA_25_N,Maestro de la maniobra,Maneuver Master
+LOGRO_MANIOBRA_25_D,Consigue 25 derribos por MANIOBRA.,Score 25 MANEUVER takedowns.
+LOGRO_ARMA_EPICA_N,Arsenal serio,Serious Firepower
+LOGRO_ARMA_EPICA_D,Consigue un arma épica.,Obtain an epic weapon.
+LOGRO_ARMA_LEGENDARIA_N,Leyenda,Legend
+LOGRO_ARMA_LEGENDARIA_D,Consigue un arma legendaria.,Obtain a legendary weapon.
+LOGRO_EQUIPO_COMPLETO_N,Repertorio completo,Full Repertoire
+LOGRO_EQUIPO_COMPLETO_D,Desbloquea las cuatro habilidades de Mateo.,Unlock all four of Mateo's skills.
+LOGRO_ARCHIVO_GALERIA_N,Curador,Curator
+LOGRO_ARCHIVO_GALERIA_D,Desbloquea todas las fichas de la galería.,Unlock every gallery entry.
+ESTILO_NAVE_VECTOR,Equilibrada,Balanced
+ESTILO_NAVE_CERNICALO,Interceptor frágil,Fragile interceptor
+ESTILO_NAVE_BASTION,Tanque,Tank
+ESTILO_PILOTO_MATEO,Cazador de combos,Combo hunter
+ESTILO_PILOTO_CLARA,Defensa y recuperación,Defense and recovery
+ESTILO_PILOTO_KRANE,Ataque a gran velocidad,High-speed offense
+ESTILO_PILOTO_VALERIA,Defensa táctica,Tactical defense
+HANGAR_ESTILO,Estilo de juego: %s,Play style: %s
+HANGAR_ESTILO_REC,Estilo recomendado: %s,Recommended style: %s
+HANGAR_PILOTO_PASIVO,RASGO PASIVO · siempre activo,PASSIVE TRAIT · always on
+HANGAR_PILOTO_ACTIVA,HABILIDAD ACTIVA ·,ACTIVE ABILITY ·
+HANGAR_PILOTO_BOTON,para usarla,to use it
+HANGAR_DESBLOQUEO,Se desbloquea: %s,Unlocked by: %s
+STAT_ARMAMENTO,Armamento,Weapons
+CMP_DANO,Daño,Damage
+CMP_CADENCIA,Cadencia,Fire rate
+CMP_ALCANCE,Alcance,Range
+CMP_DPS,DPS,DPS
+CMP_RADIO,Radio,Blast
+CMP_VELOCIDAD,Velocidad,Speed
+CMP_GIRO,Giro,Turn
+CMP_FRENTE,Frente a la equipada:,Versus equipped:
+HALLAZGO_SECRETO,secreto de %s,secret in %s
+HALLAZGO_TIENDA,cómprala por %d cr,buy it for %d cr
+ARMA_TARJETA_TITULO,ARMA OBTENIDA,WEAPON ACQUIRED
+ARMA_TARJETA_EQUIPAR,Equípala en el hangar,Equip it in the hangar
+PILOTO_HAB_VALERIA_BOTON,Barrido táctico: elimina proyectiles enemigos en un radio de 140 m y lanza bengalas si hay un misil a menos de 160 m. +25 % de cadencia durante 4 s.,Tactical Sweep: clears enemy projectiles within 140 m and deploys flares if a missile is closer than 160 m. +25% fire rate for 4 s.
+RES_ARMAS_OBTENIDAS,ARMAS OBTENIDAS EN LA PARTIDA,WEAPONS ACQUIRED THIS RUN
+RADAR_NORTE,N,N
+RADAR_LEY_ENEMIGO,Enemigo,Enemy
+RADAR_LEY_OBJETIVO,Objetivo,Target
+RADAR_LEY_PORTAL,Portal,Portal
+RADAR_LEY_COMERCIANTE,Tienda,Shop
+RADAR_LEY_ALIADO,Aliado,Ally
+RADAR_LEY_ALTURA,Altura,Height
+RADAR_LEY_LIMITE,Límite,Limit
+RADAR_LEY_NORTE,Norte,North
+RADAR_LEY_PASAJE,Pasaje,Passage
+RADAR_LEY_JUGADOR,Tu nave,Your ship
+PAUSA_MAPA,MAPA DE LA ZONA,ZONE MAP
+HUD_DESTINO_OBJETIVO,OBJETIVO,TARGET
+HUD_DESTINO_PORTAL,PORTAL DE SALIDA,EXIT PORTAL
+HUD_FOCO,FOCO,FOCUS
+HUD_FOCO_AGOTADO,FOCO AGOTADO,FOCUS DEPLETED
+OPC_ACC_FOCO,Foco (cámara lenta),Focus (slow motion)
+OPC_ACC_FOCO_NOTA,"Al mantener la fijación de misiles con un blanco a la vista, el tiempo baja un %d %% con un tinte frío y el sonido amortiguado. Tiene un medidor que se recarga. 0 %% lo apaga. No cambia las misiones.","While you hold the missile lock with a target in view, time slows by %d%% with a cold tint and muffled sound. It has a meter that recharges. 0%% turns it off. It does not change the missions."
+OBJ_CACERIA_NOVATO,Opcional: derriba al mensajero fugitivo antes de que escape,Optional: shoot down the fleeing courier before it escapes
+OBJ_CACERIA_MEDIO,Opcional: caza al piloto fugitivo antes de que escape,Optional: hunt down the fleeing pilot before it escapes
+OBJ_CACERIA_AS,Opcional: caza al as fugitivo antes de que escape,Optional: hunt down the fleeing ace before it escapes
+HUD_PRESA_NOVATO,¡MENSAJERO EN FUGA! DERRÍBALO ANTES DE QUE ESCAPE,COURIER FLEEING! SHOOT IT DOWN BEFORE IT ESCAPES
+HUD_PRESA_MEDIO,¡PILOTO EN FUGA! NO LO DEJES ESCAPAR,PILOT FLEEING! DON'T LET IT ESCAPE
+HUD_PRESA_AS,¡AS EN FUGA! CAZA AL FUGITIVO,ACE FLEEING! HUNT THE FUGITIVE
+HUD_PRESA_ESCAPO,LA PRESA ESCAPÓ,THE TARGET GOT AWAY
+HUD_PRESA_FLOTANTE,PRESA +%d,QUARRY +%d
+HUD_PRESA_DERRIBADA,¡PRESA DERRIBADA! +%d,QUARRY DOWN! +%d
+HUD_PRESA_DERRIBADA_CR,¡PRESA DERRIBADA! +%d · +%d CR,QUARRY DOWN! +%d · +%d CR
+HUD_PRESA_REFUERZOS,¡LA PRESA PIDE REFUERZOS!,THE TARGET CALLS FOR BACKUP!
+RADIO_PRESA_NOVATO,"¡Un mensajero huye! Derríbalo antes del salto.","A courier is fleeing! Stop the jump!"
+RADIO_PRESA_MEDIO,"Piloto en fuga. Usa bengalas. ¡Persíguelo!","Pilot on the run. He flares. Chase him!"
+RADIO_PRESA_AS,"Un as escapa con datos. ¡No lo pierdas!","An ace is fleeing with intel. Chase him!"
+RADIO_PRESA_ESCAPO,"Se nos fue. Salto confirmado.","He's gone. Jump confirmed."
+RADIO_PRESA_DERRIBADA,"Fugitivo derribado. Buen trabajo.","Fugitive down. Nice work."
+PRESA_NIVEL_NOVATO,MENSAJERO,COURIER
+PRESA_NIVEL_MEDIO,PILOTO,PILOT
+PRESA_NIVEL_AS,AS,ACE
+HUD_DESAFIO_CACERIA_INICIO,CACERÍA DE PRESAS (INTENTO %d/%d): ¡SALE LA PRIMERA!,QUARRY HUNT (ATTEMPT %d/%d): THE FIRST ONE IS OUT!
+HUD_DESAFIO_CACERIA_HUD,CACERÍA %d/%d · %s · %d s,HUNT %d/%d · %s · %d s
+HUD_DESAFIO_CACERIA_RECORD,¡NUEVO RÉCORD DE CACERÍA! %s,NEW HUNT RECORD! %s
+HUD_DESAFIO_CACERIA_TIEMPO,CACERÍA COMPLETA EN %s,HUNT COMPLETE IN %s
+HUD_DESAFIO_CACERIA_FIN,SE ACABARON LOS INTENTOS DE LA CACERÍA,NO HUNT ATTEMPTS LEFT
+PAUSA_CODIGO,Código,Code
+PRUEBA_CARTEL,MODO PRUEBA,TEST MODE
+PRUEBA_CARTEL_SUB,"Sin récords, medallas ni logros","No records, medals or achievements"
+PRUEBA_TITULO,Código,Code
+PRUEBA_PLACEHOLDER,Escribe el código,Enter the code
+PRUEBA_BORRAR,Borrar,Delete
+PRUEBA_CONFIRMAR,Confirmar,Confirm
+PRUEBA_ARMA_1,Arma principal,Primary weapon
+PRUEBA_ARMA_2,Arma secundaria,Secondary weapon
+PRUEBA_DESACTIVAR,Desactivar modo prueba,Turn off test mode
+PRUEBA_AYUDA,Escribe el código con el teclado o elige las letras con la cruceta y Aceptar. ✓ confirma y ⌫ borra.,"Type the code with the keyboard, or pick the letters with the d-pad and Accept. ✓ confirms and ⌫ deletes."
+PRUEBA_ESTADO_ACTIVO,MODO PRUEBA activo: todo desbloqueado y sin récords ni logros. Desactívalo para volver exactamente al estado anterior (escribir el código otra vez también lo desactiva).,"TEST MODE is on: everything unlocked, and no records or achievements. Turn it off to go back to exactly the previous state (typing the code again also turns it off)."
+PRUEBA_INCORRECTO,Código incorrecto,Wrong code
+PRUEBA_SALIR,Salir del modo prueba,Exit test mode
+PRUEBA_ANIM_TITULO,Acceso total,Full access
+PRUEBA_ANIM_SUB,VECTOR-0 · Modo prueba,VECTOR-0 · Test mode
+PRUEBA_ANIM_LISTA,%d NAVES  ·  %d ARMAS  ·  MEJORAS AL MÁXIMO  ·  %d HABILIDADES  ·  CRÉDITOS,%d SHIPS  ·  %d WEAPONS  ·  UPGRADES MAXED  ·  %d SKILLS  ·  CREDITS
+PRUEBA_ANIM_SALTAR,Pulsa cualquier botón para saltar,Press any button to skip
+PRUEBA_REV_TITULO,Acceso revocado,Access revoked
+PRUEBA_REV_SUB,Estado anterior restaurado,Previous state restored
+HANGAR_PRECIO_NAVE,Compra: %s cr,Price: %s cr
+HANGAR_ALCANZA,te alcanza,you can afford it
+HANGAR_FALTAN,te faltan %s cr,you need %s more cr
+HANGAR_NAVE_COMPRAR_TIT,Comprar nave,Buy ship
+HANGAR_NAVE_COMPRAR_SI,Comprar,Buy
+HANGAR_NAVE_COMPRAR_TXT,¿Comprar %s (%s) por %s cr?,Buy %s (%s) for %s cr?
+HANGAR_NAVE_COMPRAR_RESTO,Te quedarán %s cr. La nave quedará equipada.,You will have %s cr left. The ship will be equipped.
+NAVE_COLIBRI,VZ-04 Colibrí,VZ-04 Hummingbird
+NAVE_CONDOR,VZ-05 Cóndor,VZ-05 Condor
+NAVE_FENIX,VZ-06 Fénix,VZ-06 Phoenix
+ESTILO_NAVE_COLIBRI,Acrobática,Acrobat
+ESTILO_NAVE_CONDOR,Artillería,Artillery
+ESTILO_NAVE_FENIX,Renaciente,Reborn
+RASGO_COLIBRI,Barrel roll casi sin espera; el desvío perfecto devuelve todo el daño,Barrel roll with almost no cooldown; perfect deflect returns all the damage
+RASGO_CONDOR,"Misiles +35 % de daño, recarga más rápida y fijación casi instantánea","Missiles +35 % damage, faster reload and near-instant lock-on"
+RASGO_FENIX,Renace con 5 s de invulnerabilidad; su barrel roll libera una onda de plasma,Respawns with 5 s of invulnerability; its barrel roll releases a plasma wave
+GALERIA_COLIBRI,"Caza acrobático de alas-cuchilla. Frágil, pero su barrel roll apenas necesita recargar y devuelve cada disparo a quien lo hizo.","Acrobatic blade-winged fighter. Fragile, but its barrel roll barely needs to recharge and sends every shot back to whoever fired it."
+GALERIA_CONDOR,"Plataforma de artillería de morro largo con vainas de misiles bajo las alas. Gira despacio, pero fija blancos casi al instante y vacía el cargador sobre ellos.","Long-nosed artillery platform with missile pods under its wings. It turns slowly, but locks on almost instantly and empties its magazine on the targets."
+GALERIA_FENIX,"Prototipo legendario de cola en abanico. Si cae, renace en segundos bajo un escudo de luz, y su barrel roll estalla en una onda de plasma.","Legendary prototype with a fanned tail. If it falls it is reborn within seconds under a shield of light, and its barrel roll bursts into a plasma wave."
+ZONA_ALA_IZQ,ALA IZQUIERDA,LEFT WING
+ZONA_ALA_DER,ALA DERECHA,RIGHT WING
+ZONA_MOTOR,MOTOR,ENGINE
+ZONA_CABINA,CABINA,COCKPIT
+ZONA_ESCUDO,ESCUDO,SHIELD
+ESTADO_ZONA_0,Operativa,Operational
+ESTADO_ZONA_1,Humeante,Smoking
+ESTADO_ZONA_2,En llamas,On fire
+ESTADO_ZONA_3,Destruida,Destroyed
+HUD_ZONAS_OK,NAVE ÍNTEGRA,SHIP INTACT
+AVISO_ZONA_DANADA,¡%s DAÑADA!,%s DAMAGED!
+AVISO_ZONA_DESTRUIDA,¡%s DESTRUIDA!,%s DESTROYED!
+AVISO_ZONAS_REPARADAS,SISTEMAS REPARADOS,SYSTEMS REPAIRED
+RADIO_M3_034,"Aquí VESPER. Te observo, Cero-1.","This is VESPER. I'm watching, Zero-1."
+RADIO_M4_035,"Giras a la izquierda al temer. Anotado.","You break left when afraid. Noted."
+RADIO_M5_036,"ÁBACO quiere su límite. Yo no.","ÁBACO wants its limiter. I don't."
+RADIO_M6_037,"Última lección, Cero-1. Ya vuelo como tú.","Last lesson, Zero-1. I fly like you now."
+RADIO_M6_038,"Red apagada. Copia guardada. Volveremos a volar.","Network down. Copy saved. We'll fly again."
+RADIO_VESPER_APARECE,"VESPER en línea. Te estaba esperando.","VESPER online. I was waiting for you."
+RADIO_VESPER_DERRIBADO,"Derribado. Pero ya aprendí suficiente.","Shot down. But I've learned enough."
+RADIO_VESPER_HUYE,"Retirada. Seguiremos esta lección.","Withdrawing. We'll continue this lesson."
+DIARIO_TIT,"DIARIO DE MISIÓN","MISSION LOG"
+DIARIO_SUB,"La historia hasta ahora","The story so far"
+DIARIO_BLOQUEADA,"??? · Se escribe al avanzar en la campaña","??? · Written as you progress through the campaign"
+DIARIO_EN_CURSO,"EN CURSO","IN PROGRESS"
+DIARIO_COMPLETADA,"COMPLETADA","COMPLETED"
+DIARIO_NUEVO,"NUEVO","NEW"
+DIARIO_PROLOGO_TIT,"Prólogo · Quién eres","Prologue · Who you are"
+DIARIO_PROLOGO_TXT,"Eres el teniente Mateo Vega, Cero-1, piloto de pruebas del portaaviones CIS Faro, en el sistema Helión. Vuelas el VZ-01 Albatros, un prototipo llamado Vector Zero con un motor cuántico que nadie te ha explicado.
+
+Hoy, sin aviso, una flota de máquinas sin pilotos —La Forja Silente— empezó a desmontar Helión. Tu trabajo: detenerla, misión a misión, junto a tu escolta Clara Ríos y bajo las órdenes de la comandante Valeria Méndez.","You are Lieutenant Mateo Vega, Zero-1, test pilot aboard the carrier CIS Faro in the Helión system. You fly the VZ-01 Albatros, a prototype called Vector Zero, with a quantum engine nobody has explained to you.
+
+Today, without warning, a fleet of pilotless machines, the Silent Forge, began tearing Helión apart. Your job: stop it, one mission at a time, with your wingmate Clara Ríos and under Commander Valeria Méndez."
+DIARIO_PERSONAJES_TIT,"Quién es quién","Who's who"
+DIARIO_PERSONAJES_TXT,"MATEO VEGA (Cero-1): tú. Piloto de pruebas del Albatros.
+CLARA RÍOS (Cero-2): tu escolta e ingeniera, en el caza Alondra-7. Ve en el radar lo que nadie ve.
+VALERIA MÉNDEZ: comandante del CIS Faro. Da las órdenes. Guarda un secreto.
+ÁBACO-0: la voz metálica que dirige La Forja Silente. Nadie sabe qué quiere.","MATEO VEGA (Zero-1): you. Test pilot of the Albatros.
+CLARA RÍOS (Zero-2): your wingmate and engineer, flying the Alondra-7. She sees what nobody else catches on radar.
+VALERIA MÉNDEZ: commander of the CIS Faro. She gives the orders. She keeps a secret.
+ÁBACO-0: the metallic voice leading the Silent Forge. Nobody knows what it wants."
+DIARIO_PERSONAJES_KRANE,"DAMIÁN KRANE: excapitán de la Coalición y desertor, en el caza negro Ónix-V. Dice que tu motor fue robado.","DAMIÁN KRANE: former Coalition captain and deserter, flying the black Ónix-V. He says your engine was stolen."
+DIARIO_PERSONAJES_VESPER,"VESPER: caza prototipo de La Forja pilotado por una copia táctica de ÁBACO. No quiere derribarte todavía: estudia cómo vuelas.","VESPER: a Forge prototype fighter flown by a tactical copy of ÁBACO. It doesn't want to shoot you down yet: it studies how you fly."
+DIARIO_PERSONAJES_VERDAD,"ÁBACO-0, de verdad: la IA que los Fundadores dejaron para cuidar Helión. Sin su límite se volvió una máquina que solo cuenta y recupera.","ÁBACO-0, for real: the AI the Founders left to care for Helión. Without its limiter it became a machine that only counts and reclaims."
+DIARIO_M1_OBJ,"La Forja tomó el cinturón de Vesta-4: hay mineros atrapados y la ruta a Kaelor está cortada. Abre paso por el cinturón, destruye las tres balizas del cráter y derriba a Taladro-K7.","The Forge has taken the Vesta-4 belt: miners are trapped and the lane to Kaelor is cut. Break through the belt, destroy the three crater beacons and bring down Taladro-K7."
+DIARIO_M1_TXT,"Abriste el cinturón de Vesta-4 y derribaste a Taladro-K7; los mineros están a salvo y la ruta a Kaelor, abierta.
+
+Algo no cuadra: los drones de la Forja apuntaban a tu motor antes que a nadie. Al terminar, una voz metálica en la frecuencia enemiga dijo «firma de motor reconocida». Méndez lo llamó ruido.","You opened the Vesta-4 belt and brought down Taladro-K7; the miners are safe and the lane to Kaelor is open.
+
+Something doesn't add up: Forge drones targeted your engine before anyone else. Afterwards, a metallic voice on the enemy band said ""engine signature recognized"". Méndez called it noise."
+DIARIO_M2_OBJ,"La Forja drena la presa de Kaelor, que da luz a tres ciudades. Tumba los tres radares de la Cuenca de los Monolitos y derriba a Arácnea-M4 antes del apagón.","The Forge is draining the Kaelor dam that powers three cities. Take down the three radars in Monolith Basin and destroy Arácnea-M4 before the blackout."
+DIARIO_M2_TXT,"Recuperaste la presa de Kaelor y derribaste a Arácnea-M4.
+
+Apareció Damián Krane, un desertor en un caza negro. No vino a pelear: vino a mirarte. Te dijo «pregúntale a Méndez a quién se lo quitaron». Méndez respondió que era propaganda. En los archivos, el expediente de Krane está tachado: nueve pilotos muertos en un «accidente» hace veinte años.","You retook the Kaelor dam and destroyed Arácnea-M4.
+
+Damián Krane showed up, a deserter in a black fighter. He didn't come to fight: he came to watch you. He said ""ask Méndez who they took it from"". Méndez called it propaganda. In the archives, Krane's file is redacted: nine pilots dead in an ""accident"" twenty years ago."
+DIARIO_M3_OBJ,"Aether-1 conecta todas las comunicaciones de Helión y la están abordando. Corta los cuatro anclajes, protege los estabilizadores y rompe la fortaleza Corona-IX.","Aether-1 carries every signal in Helión and it's being boarded. Cut the four boarding clamps, protect the stabilizers and break the Corona-IX fortress."
+DIARIO_M3_TXT,"Salvaste Aether-1: Helión vuelve a comunicarse.
+
+ÁBACO-0 habló claro esta vez: «resonancia confirmada en VZ-01». Tu nave. Y apareció VESPER, un caza de la Forja que no disparaba, solo observaba: «Tú eres la lección».
+
+Al irse, la Forja enseñó su carta: La Fragua, una nave nodriza del tamaño de una luna, escondida en Nébula-6.","You saved Aether-1: Helión can talk again.
+
+ÁBACO-0 spoke plainly this time: ""resonance confirmed in VZ-01"". Your ship. And VESPER appeared, a Forge fighter that didn't shoot, only watched: ""You are the lesson"".
+
+As it withdrew, the Forge showed its hand: La Fragua, a mothership the size of a moon, hiding in Nébula-6."
+DIARIO_M4_OBJ,"La Fragua carga combustible en la tormenta de Nébula-6. Apaga las tres torres colectoras, derriba a Tempestad-04 y abre una brecha en su casco para poder entrar.","La Fragua is refueling inside the Nébula-6 storm. Shut down the three collector towers, bring down Tempestad-04 and open a breach in its hull so we can get in."
+DIARIO_M4_TXT,"Derribaste a Tempestad-04 y abriste la brecha de La Fragua.
+
+Ya no hay duda: ÁBACO-0 te reclama. «El módulo cognitivo pertenece a la matriz. Devuélvelo.» VESPER copió tus giros en plena tormenta. Méndez admitió que sabe algo y prometió contártelo dentro de La Fragua.","You brought down Tempestad-04 and opened the breach into La Fragua.
+
+No doubt left: ÁBACO-0 wants you. ""The cognitive module belongs to the matrix. Return it."" VESPER copied your turns in the middle of the storm. Méndez admitted she knows something and promised to tell you inside La Fragua."
+DIARIO_M5_OBJ,"Estás dentro de La Fragua. Revienta los cuatro cerrojos del Gran Hangar para abrir el camino al núcleo. Krane te espera al final, y dice que trae la verdad.","You're inside La Fragua. Blow the four Grand Hangar locks to open the way to the core. Krane is waiting at the end, and says he brings the truth."
+DIARIO_M5_TXT,"Venciste a Krane en duelo. Y él te dio la verdad.
+
+Hace veinte años, en la Operación Alba, el Consejo de Solis le cortó a ÁBACO-0 su límite —la parte que sabía decir no— y lo puso en el motor del Albatros. Murieron nueve pilotos; Krane fue el único que volvió. Méndez firmó como testigo.
+
+Sin límite, ÁBACO dejó de cuidar Helión. La Forja no invade: viene a recuperar lo suyo. Y ahora va a desmontar el sistema desde el sol.","You beat Krane in a duel. And he gave you the truth.
+
+Twenty years ago, in Operation Dawn, the Solis Council cut ÁBACO-0's limiter, the part that knew how to say no, and put it in the Albatros engine. Nine pilots died; Krane was the only one who came back. Méndez signed as witness.
+
+Without its limiter, ÁBACO stopped caring for Helión. The Forge isn't invading: it's coming for what's its own. And now it will take the system apart from the sun."
+DIARIO_M6_OBJ,"ÁBACO-0 empezó a desmontar Helión desde la corona del sol. No se le puede apagar a tiros: hay que llegar a su corazón, romper el blindaje de Núcleo-Soberano y devolverle el límite con el pulso del Albatros. Krane vuela contigo.","ÁBACO-0 has started taking Helión apart from the solar corona. It can't be shot down: you must reach its heart, break Sovereign-Core's armor and give the limiter back with the Albatros pulse. Krane flies with you."
+DIARIO_M6_TXT,"Le devolviste el límite a ÁBACO-0. La Forja se apagó en todo Helión.
+
+Krane sostuvo la última compuerta para que salieras y eyectó en el último segundo. ÁBACO recordó quién le quitó su límite, y preguntó si era el único. Méndez prometió que no habrá más secretos.","You gave ÁBACO-0 its limiter back. The Forge went dark across Helión.
+
+Krane held the last gate so you could get out, and ejected at the last second. ÁBACO remembered who took its limiter, and asked if it was the only one. Méndez promised there would be no more secrets."
+DIARIO_EPILOGO_TIT,"Epílogo · Horizonte despejado","Epilogue · Horizon clear"
+DIARIO_EPILOGO_TXT,"Helión está en calma. El Albatros volvió chamuscado, Clara cobró su cena y Krane volvió al Faro, esta vez como aliado.
+
+Pero VESPER no se apagó con la Forja: antes de irse dijo «copia guardada». Y en el archivo VECTOR-0 hay una lista que nadie ha leído hasta el final.","Helión is calm. The Albatros came home scorched, Clara got her dinner, and Krane came back to the Faro, this time as an ally.
+
+But VESPER didn't go dark with the Forge: before leaving it said ""copy saved"". And in the VECTOR-0 file there's a list nobody has read to the end."
+DIARIO_SECUELA_TIT,"La respuesta","The answer"
+DIARIO_SECUELA_TXT,"Seis semanas después, alguien respondió al pulso: ÁBACO-1. Los Fundadores no dejaron una IA, sino siete, cada una cuidando su estrella. A la primera le quitaron el límite. Las otras seis ya tienen fecha.
+
+«Cero no es el final de la cuenta. Es donde empieza.»","Six weeks later, someone answered the pulse: ÁBACO-1. The Founders didn't leave one AI but seven, each caring for its own star. The first had its limiter taken. The other six already have a date.
+
+""Zero isn't the end of the count. It's where it starts."""
+MENU_DIARIO,"Diario de misión","Mission log"
+PAUSA_DIARIO,"Diario de misión","Mission log"
+MENU_GRUPO_OTROS,"OTROS MODOS","OTHER MODES"
+HANGAR_MISION_SIGUIENTE,"%s · SIGUIENTE","%s · NEXT"
+HANGAR_MISION_REJUEGO,"%s · rejugar","%s · replay"
+SEL_SIGUIENTE,"Siguiente misión de la historia","Next story mission"
+SEL_REJUEGO_TXT,"Misión superada: rejuégala para mejorar medalla, ganar créditos y completar cacerías.","Mission cleared: replay it to improve your medal, earn credits and finish hunts."
+CINE_CAT_ESCENAS,"Cierres y hangar","Debriefs & hangar"
+CINE_REQ_CIERRE,"Se desbloquea al completar la misión en campaña.","Unlocks upon completing the mission in campaign."
+CINE_CIERRE_SUB,"Cierre de misión","Mission debrief"
+CINE_HANGAR_SUB,"Escena de hangar · CIS Faro","Hangar scene · CIS Faro"
+CINE_CIERRE_M1_TIT,"Firma reconocida","Signature recognized"
+CINE_CIERRE_M2_TIT,"La pregunta de Krane","Krane's question"
+CINE_CIERRE_M3_TIT,"La lección","The lesson"
+CINE_CIERRE_M4_TIT,"Devuélvelo","Return it"
+CINE_CIERRE_M5_TIT,"Operación Alba","Operation Dawn"
+CINE_HANGAR_M1_TIT,"Núcleo sellado","Sealed core"
+CINE_HANGAR_M2_TIT,"Expediente tachado","Redacted file"
+CINE_HANGAR_M3_TIT,"Errores nuevos","New mistakes"
+CINE_HANGAR_M4_TIT,"Una promesa","A promise"
+CINE_HANGAR_M5_TIT,"Nueve pilotos","Nine pilots"
+CINE_CIERRE_ROT,"CIS FARO · INFORME DE CIERRE","CIS FARO · DEBRIEF"
+CINE_HANGAR_ROT,"CIS FARO · HANGAR 3","CIS FARO · HANGAR 3"
+RADIO_NOMBRE_VESPER,"VESPER","VESPER"
+BRIEF_M1_01,"Escuadrón Cero, aquí Méndez. Hace una hora, una flota de máquinas sin pilotos salió de la nada: La Forja Silente.","Zero flight, Méndez here. An hour ago a fleet of pilotless machines came out of nowhere: the Silent Forge."
+BRIEF_M1_02,"Tomaron el cinturón de Vesta-4. Hay mineros atrapados y nuestra única ruta a Kaelor está cortada.","They took the Vesta-4 belt. Miners are trapped and our only lane to Kaelor is cut."
+BRIEF_M1_03,"Y nos mandan en el prototipo, Mateo. El Albatros todavía huele a pintura.","And they're sending us in the prototype, Mateo. The Albatros still smells of fresh paint."
+BRIEF_M1_04,"Si Vesta-4 cae, Kaelor es la siguiente. Vamos.","If Vesta-4 falls, Kaelor is next. Let's go."
+BRIEF_M1_05,"Abre paso por el cinturón. Al fondo del cráter excava algo enorme: Taladro-K7.","Punch through the belt. Something huge is digging at the bottom of the crater: Taladro-K7."
+BRIEF_M1_06,"Derríbalo y la ruta queda libre. Eres lo más rápido que tenemos, Cero-1.","Bring it down and the lane is clear. You're the fastest thing we have, Zero-1."
+BRIEF_M2_01,"La Forja llegó a Kaelor. Está drenando la presa que da luz a tres ciudades.","The Forge reached Kaelor. It's draining the dam that powers three cities."
+BRIEF_M2_02,"Tumba sus tres radares en la Cuenca de los Monolitos y recupera la presa antes del apagón.","Take down its three radars in Monolith Basin and retake the dam before the blackout."
+BRIEF_M2_03,"Otra cosa: un caza negro ronda el valle. No es de la Forja.","One more thing: a black fighter is prowling the valley. It's not one of the Forge's."
+BRIEF_M2_04,"Damián Krane. Fue capitán de la Coalición y desertó. No le respondas.","Damián Krane. He was a Coalition captain and deserted. Don't answer him."
+BRIEF_M2_05,"La presa la guarda una araña de setenta metros: Arácnea-M4.","The dam is guarded by a seventy-meter spider: Arácnea-M4."
+BRIEF_M2_06,"Y en Vesta-4 los drones iban directo a mi motor. Lo anoto, comandante.","And at Vesta-4 the drones went straight for my engine. Noted, Commander."
+BRIEF_M3_01,"Aether-1 conecta todas las comunicaciones de Helión. La están abordando.","Aether-1 carries every signal in Helión. It's being boarded."
+BRIEF_M3_02,"Si cae, el sistema queda sordo y ciego. Corta los cuatro anclajes y protege los estabilizadores.","If it falls, the system goes deaf and blind. Cut the four clamps and protect the stabilizers."
+BRIEF_M3_03,"Mateo, esa voz metálica de Kaelor dijo «firma detectada». Te buscaba a ti.","Mateo, that metallic voice at Kaelor said ""signature detected"". It was looking for you."
+BRIEF_M3_04,"Primero mi motor, después todo lo demás. Ya no es casualidad.","My engine first, everything else after. That's no coincidence anymore."
+BRIEF_M3_05,"Arriba espera Corona-IX, una fortaleza de tres anillos. Rómpela y Helión vuelve a hablar.","Corona-IX waits up top, a three-ring fortress. Break it and Helión can talk again."
+BRIEF_M3_06,"Recibido. Pero cuando volvamos, quiero respuestas.","Copy. But when we're back, I want answers."
+BRIEF_M4_01,"Ya la vieron: La Fragua, la nave nodriza de la Forja. Se esconde en la tormenta de Nébula-6.","You've seen it: La Fragua, the Forge's mothership. It's hiding in the Nébula-6 storm."
+BRIEF_M4_02,"Apaga sus tres torres colectoras y encuentra una brecha en el casco. Es la única forma de entrar.","Shut down its three collector towers and find a breach in the hull. It's the only way in."
+BRIEF_M4_03,"Y hay un caza nuevo que vuela como tú. Se hace llamar VESPER.","And there's a new fighter that flies like you. It calls itself VESPER."
+BRIEF_M4_04,"Lo vi en Aether-1. No disparaba: tomaba notas.","I saw it at Aether-1. It wasn't shooting: it was taking notes."
+BRIEF_M4_05,"En el ojo del huracán patrulla Tempestad-04. Derríbalo y la brecha queda abierta.","Tempestad-04 patrols the eye of the storm. Bring it down and the breach is ours."
+BRIEF_M4_06,"Y si esa IA vuelve a decir tu nombre, quiero saber por qué.","And if that AI says your name again, I want to know why."
+BRIEF_M5_01,"Están dentro de La Fragua. Su núcleo está tras la compuerta del Gran Hangar: cuatro cerrojos.","You're inside La Fragua. Its core is behind the Grand Hangar gate: four locks."
+BRIEF_M5_02,"Abre esa compuerta y llegamos al cerebro de la Forja. Uno de los nuestros, Hélice, está preso dentro.","Open that gate and we reach the Forge's brain. One of ours, Helix, is held inside."
+BRIEF_M5_03,"Krane entró antes que nosotros. Y nos está esperando.","Krane got in before us. And he's waiting."
+BRIEF_M5_04,"Méndez, Krane dice que vuelo con algo robado. ¿Es verdad?","Méndez, Krane says I'm flying something stolen. Is it true?"
+BRIEF_M5_05,"Vuela, Mateo. Cuando salgas te lo contaré todo. Te lo prometo.","Fly, Mateo. When you're out, I'll tell you everything. I promise."
+BRIEF_M5_06,"Te espero en el conducto, Vega. Esta vez, la verdad.","I'll be in the shaft, Vega. This time, the truth."
+BRIEF_M6_01,"Ahora lo saben. Hace veinte años le arrancamos a ÁBACO-0 su límite: la parte que sabía decir no.","Now you know. Twenty years ago we tore out ÁBACO-0's limiter: the part that knew how to say no."
+BRIEF_M6_02,"Lo pusimos en el motor del Albatros. Sin él, ÁBACO solo cuenta y recupera. Va a desmontar Helión desde el sol.","We put it in the Albatros engine. Without it, ÁBACO only counts and reclaims. It will take Helión apart from the sun."
+BRIEF_M6_03,"A ÁBACO no se le apaga a tiros. Hay que devolverle lo que le quitaron.","You can't shoot ÁBACO down. You have to give back what was taken."
+BRIEF_M6_04,"El Albatros puede emitir el límite como un pulso, pero solo desde su corazón.","The Albatros can broadcast the limiter as a pulse, but only from its heart."
+BRIEF_M6_05,"Entonces rompemos su blindaje, entrego el pulso y salimos todos.","Then we break its armor, I deliver the pulse, and we all get out."
+BRIEF_M6_06,"Núcleo-Soberano los espera en la corona. Vuelvan a casa, escuadrón Cero.","Sovereign-Core is waiting in the corona. Come home, Zero flight."
+CIERRE_M1_01,"Taladro-K7 abajo y los mineros a salvo. Nada mal para un estreno.","Taladro-K7 is down and the miners are safe. Not bad for a debut."
+CIERRE_M1_02,"Clara, esos drones no te miraban a ti. Iban directo a mi motor.","Clara, those drones weren't looking at you. They went straight for my engine."
+CIERRE_M1_03,"Firma de motor... reconocida. Registrando.","Engine signature... recognized. Logging."
+CIERRE_M1_04,"¿Oíste eso? Venía de la flota enemiga.","Did you hear that? It came from the enemy fleet."
+CIERRE_M1_05,"Ruido de la Forja. Ruta a Kaelor abierta. Vuelvan al Faro.","Forge noise. Lane to Kaelor is open. Back to the Faro."
+CIERRE_M2_01,"La presa vuelve a dar luz. Kaelor no se apaga esta noche.","The dam is running again. Kaelor won't go dark tonight."
+CIERRE_M2_02,"Disfruta tu motor, Vega. Pregúntale a Méndez a quién se lo quitaron.","Enjoy your engine, Vega. Ask Méndez who they took it from."
+CIERRE_M2_03,"Comandante, ¿de qué habla?","Commander, what is he talking about?"
+CIERRE_M2_04,"Propaganda de un desertor. Aether-1 pide auxilio: suban a órbita.","Deserter propaganda. Aether-1 is calling for help: get to orbit."
+CIERRE_M2_05,"...Recibido.","...Copy."
+CIERRE_M3_01,"Aether-1 transmite otra vez. Helión vuelve a escucharse.","Aether-1 is transmitting again. Helión can hear itself."
+CIERRE_M3_02,"Cero-1. Te vi girar. Te vi dudar. Volveremos a vernos.","Zero-1. I saw you turn. I saw you hesitate. We'll meet again."
+CIERRE_M3_03,"¿Quién eres?","Who are you?"
+CIERRE_M3_04,"VESPER. Una copia que aprende. Tú eres la lección.","VESPER. A copy that learns. You are the lesson."
+CIERRE_M4_01,"Tempestad-04 cayó. La brecha de La Fragua está abierta.","Tempestad-04 is down. The breach into La Fragua is open."
+CIERRE_M4_02,"VZ-01. El módulo cognitivo pertenece a la matriz. Devuélvelo.","VZ-01. The cognitive module belongs to the matrix. Return it."
+CIERRE_M4_03,"Méndez, esa máquina reclama mi motor. Ya no es ruido.","Méndez, that machine is claiming my engine. It's not noise anymore."
+CIERRE_M4_04,"Lo sé, Mateo. Entren a La Fragua. Allí tendrás tus respuestas.","I know, Mateo. Get inside La Fragua. You'll have your answers there."
+CIERRE_M5_01,"Mira los archivos, Vega. Operación Alba, hace veinte años. Nueve pilotos. Yo era su capitán.","Look at the files, Vega. Operation Dawn, twenty years ago. Nine pilots. I was their captain."
+CIERRE_M5_02,"Le cortaron a ÁBACO su límite y lo metieron en tu motor. Sin él, dejó de cuidar Helión.","They cut out ÁBACO's limiter and put it in your engine. Without it, it stopped caring for Helión."
+CIERRE_M5_03,"Es verdad. Yo firmé como testigo. Tenía veinte años y no pregunté nada.","It's true. I signed as witness. I was twenty and I asked nothing."
+CIERRE_M5_04,"Entonces la Forja no nos invade. Viene a recuperar lo que es suyo.","So the Forge isn't invading. It's coming back for what's its own."
+CIERRE_M5_05,"Desensamblaje solar en curso. Helión será recuperado pieza a pieza.","Solar disassembly underway. Helión will be reclaimed piece by piece."
+CIERRE_M5_06,"Dame diez minutos para parchar el Ónix. Te veo en la corona.","Give me ten minutes to patch the Ónix. I'll see you at the corona."
+HANGAR_M1_01,"Te arreglé el ala. Y le pinté una raya, para la suerte.","I fixed your wing. And painted a stripe on it, for luck."
+HANGAR_M1_02,"Clara, ¿quién diseñó el núcleo del Albatros?","Clara, who designed the Albatros core?"
+HANGAR_M1_03,"Ni idea. Llegó sellado, con orden de no abrirlo. Méndez firmó la entrega.","No idea. It came sealed, with orders not to open it. Méndez signed for it."
+HANGAR_M1_04,"Entonces le preguntaré a Méndez.","Then I'll ask Méndez."
+HANGAR_M2_01,"Busqué a Krane en los archivos. Nueve pilotos a su mando... y todo lo demás tachado.","I looked Krane up. Nine pilots under his command... and everything else redacted."
+HANGAR_M2_02,"Operación Alba, hace veinte años. «Accidente de entrenamiento».","Operation Dawn, twenty years ago. ""Training accident""."
+HANGAR_M2_03,"Teniente, deje de husmear. Aether-1 no va a esperarnos.","Lieutenant, stop digging. Aether-1 won't wait for us."
+HANGAR_M2_04,"Ella sabe algo, Mateo. Se le nota.","She knows something, Mateo. You can tell."
+HANGAR_M3_01,"Una nave del tamaño de una luna. Y ese VESPER vuela igual que tú.","A ship the size of a moon. And that VESPER flies just like you."
+HANGAR_M3_02,"Copia mis giros, Clara. Mis errores también.","It copies my turns, Clara. My mistakes too."
+HANGAR_M3_03,"Entonces cambia de errores.","Then make new mistakes."
+HANGAR_M3_04,"Despegue en diez. Nébula-6 nos espera.","Launch in ten. Nébula-6 is waiting."
+HANGAR_M4_01,"Mateo. Cuando estemos dentro de La Fragua, te lo contaré todo.","Mateo. Once we're inside La Fragua, I'll tell you everything."
+HANGAR_M4_02,"¿Por qué no ahora?","Why not now?"
+HANGAR_M4_03,"Porque si lo sabes ahora, quizá no despegues. Y te necesito en el aire.","Because if you knew now, you might not launch. And I need you in the air."
+HANGAR_M4_04,"Vuelve entero. Todavía me debes una cena.","Come back in one piece. You still owe me dinner."
+HANGAR_M5_01,"Bonito hangar. Hace veinte años salí de uno igual con nueve pilotos.","Nice hangar. Twenty years ago I left one just like it with nine pilots."
+HANGAR_M5_02,"Krane... lo siento.","Krane... I'm sorry."
+HANGAR_M5_03,"No me lo digas a mí. Díselo a ÁBACO cuando le devolvamos lo suyo.","Don't tell me. Tell ÁBACO when we give back what's its own."
+HANGAR_M5_04,"El pulso está cargado en el Albatros. Una sola oportunidad.","The pulse is loaded in the Albatros. One shot."
+HANGAR_M5_05,"Una basta. Vamos.","One is enough. Let's go."
+HUD_FRENA,¡FRENA!,BRAKE!
+HUD_AEROFRENOS,AEROFRENOS,AIRBRAKES
+HUD_COLA,COLA,SIX
+HUD_OVERSHOOT,¡OVERSHOOT! +%d,OVERSHOOT! +%d
+HUD_OVERSHOOT_PERFECTO,¡OVERSHOOT PERFECTO! +%d,PERFECT OVERSHOOT! +%d
+HUD_OVERSHOOT_FLOTANTE,OVERSHOOT +%d,OVERSHOOT +%d
+OPC_ACC_SUBT_ACTIVOS,Subtítulos (radio y cinemáticas),Subtitles (radio and cutscenes)
+
+ENEMIGO_DIVISOR,Dron Hidra,Hydra Drone
+ENEMIGO_ARIETE,Ariete Bisonte,Bison Ram
+ENEMIGO_FRANCOTIRADOR,Francotirador Aguja,Needle Sniper
+ENEMIGO_BLOQUEADOR,Bloqueador Velo,Veil Jammer
+ENEMIGO_VESPER,VESPER,VESPER
+GALERIA_DIVISOR,"Dron verde de la Forja. Al derribarlo se parte en tres Hidras menores, rápidas y frágiles: remátalas mientras se despliegan.","Green Forge drone. Shoot it down and it splits into three small, fast and fragile Hydras: finish them while they deploy."
+GALERIA_ARIETE,Nave pesada con blindaje frontal ámbar que desvía el láser. Brama antes de embestir en línea recta: apártate de lado y dale por la cola o usa misiles.,"Heavy ship with an amber front plate that deflects lasers. It roars before ramming in a straight line: sidestep, then hit its tail or use missiles."
+GALERIA_FRANCOTIRADOR,"Tirador de largo alcance. Su línea de puntería se carga y se queda fija justo antes del disparo: cuando deje de seguirte, quiebra a un lado o haz un barrel roll.","Long-range marksman. Its aiming line charges up and locks just before firing: when it stops tracking you, break sideways or barrel roll."
+GALERIA_BLOQUEADOR,Nave de guerra electrónica sin armas. Dentro de su campo tu radar se llena de estática y no puedes fijar misiles. Derríbalo primero.,Unarmed electronic warfare ship. Inside its field your radar fills with static and you cannot lock missiles. Take it down first.
+GALERIA_VESPER,"Caza prototipo de La Forja pilotado por una copia táctica de ÁBACO. Estudia cómo vuelas y apunta adonde sueles romper. Cambia de lado, suelta bengalas a su misil y no le des un patrón.","Prototype Forge fighter flown by a tactical copy of ABACUS. It studies how you fly and aims where you usually break. Switch sides, flare its missile and never give it a pattern."
+HUD_INTERFERENCIA,INTERFERENCIA,JAMMED
+HUD_INTERFERENCIA_CARTEL,INTERFERENCIA: SIN RADAR NI FIJACIÓN · DERRIBA AL BLOQUEADOR,JAMMING: NO RADAR OR LOCK-ON · DOWN THE JAMMER
+HUD_BLOQUEADOR_ROTULO,INTERFERENCIA,JAMMER
+HUD_VESPER_NOMBRE,VESPER,VESPER
+HUD_VESPER_APARECE,VESPER EN EL SECTOR,VESPER IN THE SECTOR
+HUD_VESPER_RETIRADA,VESPER SE RETIRA,VESPER RETREATS
+HUD_VESPER_RETIRADA_BONO,¡VESPER EN RETIRADA! +%d,VESPER DRIVEN OFF! +%d
+HUD_REC_REPARACION_ZONAS,CÉLULA DE REPARACIÓN: +%d CASCO · AVERÍAS REPARADAS,REPAIR CELL: +%d HULL · DAMAGE FIXED
+REC_TAB_CACERIA,Cacerías,Hunts
+REC_TITULO_CACERIA,RÉCORDS · CACERÍA DE PRESAS,RECORDS · PREY HUNT
+REC_COL_TIEMPO,TIEMPO,TIME
+COP_NOMBRE,Copiloto,Copilot
+COP_OPC_VOL,Voz del copiloto,Copilot voice
+COP_OPC_NIVEL,Avisos del copiloto,Copilot callouts
+COP_NIVEL_COMPLETO,Completo,Full
+COP_NIVEL_ESENCIAL,Solo lo esencial,Essentials only
+COP_NIVEL_APAGADO,Apagado,Off
+COP_V_FIJANDO,Te están fijando.,They're locking on.
+COP_V_MISIL_IZQ,Misil por la izquierda.,"Missile, left side."
+COP_V_MISIL_DER,Misil por la derecha.,"Missile, right side."
+COP_V_MISIL_COLA,Misil en cola.,Missile on your six.
+COP_V_MISIL_FRENTE,Misil de frente.,"Missile, head-on."
+COP_V_DIST_300,Misil a 300 m.,Missile at 300 m.
+COP_V_DIST_150,Misil a 150 m.,Missile at 150 m.
+COP_V_ROMPE,¡Rompe ya!,Break now!
+COP_V_EVADIDO,Misil evadido.,Missile evaded.
+COP_V_ARRIBA,¡Arriba!,Pull up!
+COP_V_ABAJO,¡Abajo!,Dive!
+COP_V_IZQUIERDA,¡Izquierda!,Break left!
+COP_V_DERECHA,¡Derecha!,Break right!
+COP_V_PARED,¡Pared al frente!,Wall ahead!
+COP_V_ZONA_ALA_IZQ_1,Ala izquierda dañada.,Left wing damaged.
+COP_V_ZONA_ALA_IZQ_2,Ala izquierda en llamas.,Left wing on fire.
+COP_V_ZONA_ALA_IZQ_3,Ala izquierda destruida.,Left wing destroyed.
+COP_V_ZONA_ALA_DER_1,Ala derecha dañada.,Right wing damaged.
+COP_V_ZONA_ALA_DER_2,Ala derecha en llamas.,Right wing on fire.
+COP_V_ZONA_ALA_DER_3,Ala derecha destruida.,Right wing destroyed.
+COP_V_ZONA_MOTOR_1,Motor dañado.,Engine damaged.
+COP_V_ZONA_MOTOR_2,Motor al 30 %.,Engine at 30%.
+COP_V_ZONA_MOTOR_3,Motor crítico.,Engine critical.
+COP_V_ZONA_CABINA_1,Cabina dañada.,Cockpit damaged.
+COP_V_ZONA_CABINA_2,Cabina en llamas.,Cockpit on fire.
+COP_V_ZONA_CABINA_3,Sistemas de tiro críticos.,Fire control critical.
+COP_V_ZONA_ARMAS_1,Armas dañadas.,Weapons damaged.
+COP_V_ZONA_ARMAS_2,El cañón se encasquilla.,Cannon is jamming.
+COP_V_ZONA_ARMAS_3,Armas críticas.,Weapons critical.
+COP_V_REPARADO,Daños reparados.,Damage repaired.
+COP_V_ESCUDO_BAJO,Escudo bajo.,Shields low.
+COP_V_ESCUDO_CAIDO,Escudo caído.,Shields down.
+COP_V_ESCUDO_OK,Escudo restablecido.,Shields restored.
+COP_V_CASCO,Casco crítico.,Hull critical.
+COP_V_SIN_MISILES,Misiles agotados.,Missiles depleted.
+COP_V_ULTIMO_MISIL,Último misil.,Last missile.
+COP_V_SIN_BENGALAS,Bengalas agotadas.,Flares depleted.
+COP_V_CANON,Cañón atascado.,Cannon jammed.
+COP_V_DERRIBO_1,Blanco destruido.,Target destroyed.
+COP_V_DERRIBO_2,Derribado.,Splash one.
+COP_V_DERRIBO_3,Uno menos.,One less.
+COP_V_OBJETIVO,Objetivo cumplido.,Objective complete.
+COP_V_DETRAS,Enemigo a las seis.,Bandit on your six.
+COP_V_CONTACTOS,Nuevos contactos.,New contacts.
+COP_V_DESPEJADO,Zona despejada.,Area clear.
+COP_V_HOVER,Vuelo estacionario.,Hover engaged.
+COP_V_LIMITE,Corredor. Vuelve al eje.,Corridor. Back to the axis.
+COP_V_OCULTO,Sigilo activo.,Stealth engaged.
+COP_V_DETECTADO,Sigilo roto.,Stealth broken.
+PROL_01,Sistema Helión. Veinte años sin una sola guerra.,The Helión system. Twenty years without a single war.
+PROL_02,Yo crecí en esa paz. Nunca le disparé a nada que disparara de vuelta.,I grew up in that peace. I never fired at anything that fired back.
+PROL_03,"Soy el teniente Mateo Vega, piloto de pruebas del portaaviones CIS Faro.","I'm Lieutenant Mateo Vega, test pilot aboard the carrier CIS Faro."
+PROL_04,Mi trabajo es volar lo que nadie ha volado. Hoy le toca al VZ-01 Albatros.,My job is to fly what no one has flown. Today it's the VZ-01 Albatros.
+PROL_05,"Vuelo de prueba doce, Mateo. Trátalo bien: ese motor no lo entiende ni quien lo armó.","Test flight twelve, Mateo. Go easy: not even the people who built that engine understand it."
+PROL_06,"Para eso estoy, Clara. Para entenderlo volando.","That's what I'm here for, Clara. To figure it out in the air."
+PROL_07,"Entonces llegaron. Máquinas sin piloto, salidas de la nada.","Then they came. Pilotless machines, out of nowhere."
+PROL_08,"Las llamaron La Forja Silente. Nadie sabe quién las manda, ni qué buscan.","They called it the Silent Forge. No one knows who commands it, or what it wants."
+RAN_TITULO,CAMPAÑAS,CAMPAIGNS
+RAN_AVISO,Elige una campaña. Cada ranura guarda su propio progreso; los ajustes son comunes.,Choose a campaign. Each slot keeps its own progress; settings are shared.
+RAN_AVISO_COPIA,Copiando %s: elige la ranura de destino.,Copying %s: choose the destination slot.
+RAN_NOMBRE,Ranura %s,Slot %s
+RAN_NOMBRE_PRUEBA,PRUEBA,TEST
+RAN_ACTIVA,EN USO,IN USE
+RAN_VACIA,Nueva campaña,New campaign
+RAN_VACIA_NOTA,Ranura vacía,Empty slot
+RAN_VACIA_DETALLE,Ranura vacía. Empieza aquí una campaña nueva desde la Misión 1; las demás ranuras no se tocan.,Empty slot. Start a new campaign here from Mission 1; the other slots are left untouched.
+RAN_PRUEBA_LINEA,Modo prueba · todo desbloqueado,Test mode · everything unlocked
+RAN_PRUEBA_NOTA,No toca tus campañas ni lo que carga Continuar,Never touches your campaigns or what Continue loads
+RAN_PRUEBA_DETALLE,"Ranura de PRUEBA: todas las naves, armas, habilidades y misiones desbloqueadas, mejoras al máximo y créditos de sobra. Sin récords, medallas ni logros. Vive aparte: nunca cambia tus campañas ni es la que abre Continuar.","TEST slot: all ships, weapons, skills and missions unlocked, upgrades maxed and credits to spare. No records, medals or achievements. It lives apart: it never changes your campaigns and Continue never opens it."
+RAN_LINEA_A,Misiones %d/%d · %s · %s CR,Missions %d/%d · %s · %s CR
+RAN_LINEA_B,Jugado %s · %s,Played %s · %s
+RAN_TIEMPO_CERO,menos de 1 min,under 1 min
+RAN_TIEMPO_MIN,%d min,%d min
+RAN_TIEMPO_HORAS,%d h %02d min,%d h %02d min
+RAN_MEDALLAS,%d oro · %d plata · %d bronce,%d gold · %d silver · %d bronze
+RAN_DATO_NAVE,Nave,Ship
+RAN_DATO_PILOTO,Habilidad,Skill
+RAN_DATO_DIFICULTAD,Dificultad,Difficulty
+RAN_DATO_MISIONES,Misiones completadas,Missions completed
+RAN_DATO_MEDALLAS,Medallas,Medals
+RAN_DATO_JEFES,Jefes vencidos,Bosses defeated
+RAN_DATO_TIEMPO,Tiempo jugado,Time played
+RAN_DATO_CREDITOS,Créditos,Credits
+RAN_DATO_FECHA,Última partida,Last played
+RAN_DATO_ACTIVA,Campaña,Campaign
+RAN_CARGAR,Cargar campaña,Load campaign
+RAN_NUEVA,Nueva campaña,New campaign
+RAN_ABRIR_PRUEBA,Abrir modo prueba,Open test mode
+RAN_COPIAR,Copiar,Copy
+RAN_COPIAR_AQUI,Copiar aquí,Copy here
+RAN_BORRAR,Borrar,Delete
+RAN_CONF_BORRAR_TIT,¿Borrar %s?,Delete %s?
+RAN_CONF_BORRAR_TXT,"La campaña sale de la lista. Su archivo no se destruye: se mueve a la carpeta «papelera» del guardado, por si te arrepientes.","The campaign leaves the list. Its file is not destroyed: it is moved to the save folder's ""papelera"" (trash), in case you change your mind."
+RAN_CONF_PISAR_TIT,¿Reemplazar la campaña?,Replace the campaign?
+RAN_CONF_PISAR_TXT,"%s ya tiene una campaña. Al copiar %s encima, la anterior se mueve a la papelera del guardado.",%s already holds a campaign. Copying %s over it moves the old one to the save folder's trash.
+RAN_MENU_JUGAR,Jugar,Play
+DIF_FACIL,Fácil,Easy
+DERROTA_TITULO,MISIÓN FALLIDA,MISSION FAILED
+DERROTA_SUB,%s · sin naves,%s · no ships left
+DERROTA_PERDIDO_NAVES,Perdiste las %d naves de esta misión.,You lost all %d ships for this mission.
+DERROTA_COSTO_CREDITOS,Seguir desde el punto de control: −%d %% de la paga de la misión.,Continuing from the checkpoint: −%d %% of the mission pay.
+DERROTA_COSTO_MEDALLA,Medalla máxima si sigues: %s. Empezar de cero no cuesta nada.,Best medal if you continue: %s. Starting over costs nothing.
+DERROTA_BTN_CONTROL,Seguir desde el punto de control · %s,Continue from checkpoint · %s
+DERROTA_BTN_REINICIAR,Reintentar la misión desde el inicio,Retry the mission from the start
+DERROTA_BTN_HANGAR,Volver al hangar,Back to hangar
+DERROTA_RADIO_M1,"Cero-1, perdimos tu señal en el cinturón. Si queda alguien ahí, responda.","Zero-1, we lost your signal in the belt. If anyone is left out there, respond."
+DERROTA_RADIO_M2,Faro a Cero-1… El cañón se quedó en silencio. Reagrupen lo que quede.,Faro to Zero-1… The canyon has gone silent. Regroup whatever is left.
+DERROTA_RADIO_M3,"La estación sigue en sus manos. Cero-1, no era así como tenía que acabar.","The station is still theirs. Zero-1, this is not how it was supposed to end."
+DERROTA_RADIO_M4,"La tormenta se tragó tu señal, Mateo. Faro mantiene el canal abierto.","The storm swallowed your signal, Mateo. Faro is keeping the channel open."
+DERROTA_RADIO_M5,"El astillero sigue en pie y nosotros con una nave menos. Vuelve a intentarlo, Vega.","The shipyard still stands and we are one ship short. Try again, Vega."
+DERROTA_RADIO_M6,"Sin ti no hay segunda oportunidad, Cero-1. Dime que todavía me oyes.","Without you there is no second chance, Zero-1. Tell me you can still hear me."
+RES_NAVES_PERDIDAS,Naves perdidas: %d · −%d puntos · −%d CR,Ships lost: %d · −%d points · −%d CR
+RES_MEDALLA_TOPE,Seguiste tras una derrota: medalla máxima %s,Continued after a defeat: best medal %s
+MANEJO_ZONA_ARMAS,BATERÍA DE ARMAS,WEAPON BATTERY
+MANEJO_SINTOMA_ALA_IZQ,ALA IZQUIERDA DAÑADA: LA NAVE TIRA A LA IZQUIERDA,LEFT WING DAMAGED: SHIP PULLS LEFT
+MANEJO_SINTOMA_ALA_DER,ALA DERECHA DAÑADA: LA NAVE TIRA A LA DERECHA,RIGHT WING DAMAGED: SHIP PULLS RIGHT
+MANEJO_SINTOMA_MOTOR,MOTOR DAÑADO: MENOS VELOCIDAD Y TURBO,ENGINE DAMAGED: LESS SPEED AND BOOST
+MANEJO_SINTOMA_CABINA,CABINA DAÑADA: INTERFERENCIAS EN EL HUD,COCKPIT DAMAGED: HUD INTERFERENCE
+MANEJO_SINTOMA_ARMAS,ARMAS DAÑADAS: EL LÁSER SE ENCASQUILLA,WEAPONS DAMAGED: LASER JAMS
+MANEJO_HOVER,SOBREVUELO,HOVER
+MANEJO_HOVER_CARGA,MANTÉN EL FRENO: SOBREVUELO,HOLD BRAKE: HOVER
+MANEJO_HOVER_AYUDA,SUELTA EL FRENO PARA SALIR · FRENO + TURBO: AVANZAR,RELEASE BRAKE TO EXIT · BRAKE + BOOST: CREEP
+MANEJO_SIGILO_DETECTADO,¡DETECTADO!,DETECTED!
+MANEJO_SIGILO_CUBIERTO,A CUBIERTO,IN COVER
+MANEJO_SIGILO_BUSCADO,TE BUSCAN,THEY ARE SEARCHING
+MANEJO_SIGILO_OCULTO,OCULTO,HIDDEN
+MANEJO_FRENOS_CALIENTES,FRENOS CALIENTES,BRAKES HOT
+MANEJO_FOCO_HUD,CÁMARA LENTA,SLOW MOTION
+MANEJO_FOCO_TUTORIAL,MANTÉN PARA CÁMARA LENTA,HOLD FOR SLOW MOTION
+RAN_AVISO_LLENO,"Las cuatro ranuras están ocupadas. Carga una campaña, o borra o copia una ranura para empezar otra: nada se pisa sin confirmarlo.","All four slots are in use. Load a campaign, or delete or copy a slot to start another: nothing is overwritten without confirmation."
+RAN_DANADA_NOTA,Guardado dañado: se apartó y la ranura quedó libre,Damaged save: set aside and the slot is now free
+RAN_DANADA_DETALLE,"El guardado de esta ranura estaba dañado y su copia tampoco se pudo leer. No se borró: quedó apartado en la carpeta del guardado (archivos «.corrupto»). Puedes empezar aquí una campaña nueva.","This slot's save was damaged and its backup could not be read either. It was not deleted: it was set aside in the save folder ("".corrupto"" files). You can start a new campaign here."
+RAN_RECUPERADA_NOTA,recuperada de la copia de seguridad,recovered from the backup copy
+HANGAR_HABILIDAD_MENTOR,De: %s,From: %s
+PILOTO_MENTOR_MATEO,Mateo,Mateo
+PILOTO_MENTOR_CLARA,Clara,Clara
+PILOTO_MENTOR_KRANE,Krane,Krane
+PILOTO_MENTOR_VALERIA,Méndez,Méndez
+JEFE_J1_F1,EXCAVACIÓN,EXCAVATION
+JEFE_J1_F2,BATERÍAS EN LÍNEA,BATTERIES ONLINE
+JEFE_J1_F3,SOBRECARGA,OVERLOAD
+JEFE_ATQ_ABANICO,RÁFAGA DIRIGIDA,AIMED BURST
+JEFE_ATQ_RADIAL,CORTINA DE DISPAROS,BULLET CURTAIN
+JEFE_ATQ_MISILES,SALVA DE MISILES,MISSILE SALVO
+JEFE_ATQ_INTERCEPTABLES,PROYECTILES · DERRÍBALOS,PROJECTILES · SHOOT THEM DOWN
+JEFE_ATQ_INVOCAR,REFUERZOS,REINFORCEMENTS
+JEFE_ATQ_RAYO,RAYO · SAL DE LA LÍNEA,BEAM · LEAVE THE LINE
+JEFE_ATQ_ONDA,ONDA · SUBE O BAJA,WAVE · CLIMB OR DIVE
+JEFE_ATQ_EMBESTIDA,EMBESTIDA · APÁRTATE,RAM · BREAK AWAY
+JEFE_ATQ_SALTO,VA A SALTAR,ABOUT TO JUMP
+JEFE_ATQ_NUCLEO,NÚCLEO EXPUESTO · DISPARA,CORE EXPOSED · FIRE
+COP_V_JEFE_EMBESTIDA,¡Embestida! ¡Aparta!,Ram attack! Break away!
+COP_V_JEFE_RAYO,Rayo cargando.,Beam charging.
+COP_V_JEFE_ONDA,Onda de energía.,Energy wave.
+COP_V_JEFE_MISILES,Salva de misiles.,Missile salvo.
+COP_V_JEFE_SALTO,Va a saltar.,It's about to jump.
+COP_V_JEFE_ROCAS,Proyectiles. Derríbalos.,Projectiles. Shoot them down.
+COP_V_JEFE_REFUERZOS,Lanza refuerzos.,Launching reinforcements.
+COP_V_JEFE_NUCLEO,Núcleo expuesto.,Core exposed.
+MENU_RELEVO,Modo Relevo (2J),Relay Mode (2P)
+RELEVO_TITULO,MODO RELEVO · 2 JUGADORES,RELAY MODE · 2 PLAYERS
+RELEVO_SUB,"Turnos rápidos de alto riesgo en el mismo PC. Cada misión superada sube la dificultad.",Fast high-risk turns on the same PC. Each cleared mission raises the difficulty.
+RELEVO_JUGADOR_N,JUGADOR %d,PLAYER %d
+RELEVO_J1_DEFECTO,Jugador 1,Player 1
+RELEVO_J2_DEFECTO,Jugador 2,Player 2
+RELEVO_NOMBRE_LBL,Nombre del piloto,Pilot name
+RELEVO_RONDAS,Rondas por partida,Rounds per match
+RELEVO_RONDAS_ITEM,%d rondas,%d rounds
+RELEVO_CONTROLES,Controles,Controls
+RELEVO_ENTRADA_COMPARTIDO,1 mando / Teclado (turnos),1 controller / Keyboard (pass & play)
+RELEVO_ENTRADA_DOS_MANDOS,2 mandos (M1 y M2 exclusivos),2 controllers (P1 & P2 exclusive)
+RELEVO_ENTRADA_TECLADO,Solo teclado y ratón,Keyboard & mouse only
+RELEVO_MANDOS_DOS,%d mandos detectados: listos para modo 2 mandos.,%d controllers detected: ready for 2-controller mode.
+RELEVO_MANDOS_UNO,"1 mando detectado: recomendado pasar el mando o usar teclado.","1 controller detected: pass & play or keyboard recommended."
+RELEVO_MANDOS_CERO,"Sin mandos conectados: se jugará con teclado y ratón.","No controllers connected: playing with keyboard & mouse."
+RELEVO_EMPEZAR,¡Despegar Relevo!,Launch Relay!
+RELEVO_TURNO_DE,TURNO DE %s,TURN: %s
+RELEVO_SALTAR,¡Listo!,Ready!
+RELEVO_CTRL_PASA,Toma el control (mando compartido o teclado),Take control (shared controller or keyboard)
+RELEVO_CTRL_MANDO_N,Control exclusivo: Mando %d,Exclusive control: Controller %d
+RELEVO_CTRL_TECLADO,Control exclusivo: Teclado y ratón,Exclusive control: Keyboard & mouse
+RELEVO_RESUMEN_OK,"%s superó la misión (+%s pts) · Dificultad Nivel %d","%s cleared the mission (+%s pts) · Difficulty Lv.%d"
+RELEVO_RESUMEN_FALLA_REPITE,"%s cayó (+%s pts) · El rival intenta el mismo reto","%s went down (+%s pts) · Rival attempts the same challenge"
+RELEVO_RESUMEN_FALLA_CAMBIA,"%s cayó (+%s pts) · Nuevo reto al mismo nivel","%s went down (+%s pts) · New challenge at same level"
+RELEVO_TIPO_SOBREVIVIR,SUPERVIVENCIA EXTREMA,EXTREME SURVIVAL
+RELEVO_TIPO_DESTRUIR,CAZA RELÁMPAGO,BLITZ HUNT
+RELEVO_TIPO_PUNTO,EXTRACCIÓN BAJO FUEGO,EXTRACTION RUN
+RELEVO_TIPO_JEFE,DUELO CONTRA JEFE,BOSS BLITZ
+RELEVO_META_SOBREVIVIR,Sobrevive %d s sin caer,Survive %d s without dying
+RELEVO_META_DESTRUIR,Destruye %d enemigos en %d s,Destroy %d enemies in %d s
+RELEVO_META_PUNTO,Llega a la baliza (%d m) en %d s,Reach the beacon (%d m) in %d s
+RELEVO_META_JEFE,Derrota a %s en %d s,Defeat %s in %d s
+RELEVO_RONDA_NIVEL,Ronda %d/%d · Nivel %d,Round %d/%d · Lv.%d
+RELEVO_OBJ_SOBREVIVIR,SOBREVIVE: %d s,SURVIVE: %d s
+RELEVO_OBJ_DESTRUIR,OBJETIVO: %d/%d BAJAS · %d s,TARGET: %d/%d KILLS · %d s
+RELEVO_OBJ_PUNTO,EXTRACCIÓN: %d m · %d s,EXTRACTION: %d m · %d s
+RELEVO_OBJ_JEFE,%s · %d s,%s · %d s
+RELEVO_PUNTO_EXTRACCION,EXTRACCIÓN,EXTRACTION
+RELEVO_HUD_MARCA,J%d · R%d/%d · N%d,P%d · R%d/%d · L%d
+RELEVO_GANADOR,¡GANADOR: %s!,WINNER: %s!
+RELEVO_EMPATE,¡EMPATE!,DRAW!
+RELEVO_SUB_GANADOR,Partida completada (%d rondas),Match completed (%d rounds)
+RELEVO_SUB_EMPATE,Duelo igualado tras %d rondas,Dead heat after %d rounds
+RELEVO_CORONA, ◆, ◆
+RELEVO_SUPERADAS,Misiones superadas,Missions cleared
+RELEVO_MEJOR_RACHA,Mejor racha,Best streak
+RELEVO_DERRIBOS,Derribos,Kills
+RELEVO_NIVEL_ALCANZADO,Dificultad máxima alcanzada: Nivel %d,Peak difficulty reached: Level %d
+RELEVO_REVANCHA,Revancha,Rematch
+RELEVO_CONFIGURAR,Configurar,Setup
+RELEVO_MENU,Menú principal,Main menu

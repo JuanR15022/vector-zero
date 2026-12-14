@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://cfdjvrma5u7qv"
+
+[deps]
+
+files=["res://docs/perf-transiciones/antes-caliente.t.translation", "res://docs/perf-transiciones/antes-caliente.nombre.translation", "res://docs/perf-transiciones/antes-caliente.dur.translation", "res://docs/perf-transiciones/antes-caliente.frames.translation", "res://docs/perf-transiciones/antes-caliente.max.translation", "res://docs/perf-transiciones/antes-caliente.sobre.translation", "res://docs/perf-transiciones/antes-caliente.sobre.translation", "res://docs/perf-transiciones/antes-caliente.pipelines.translation", "res://docs/perf-transiciones/antes-caliente.detalle.translation"]
+
+source_file="res://docs/perf-transiciones/antes-caliente.csv"
+dest_files=["res://docs/perf-transiciones/antes-caliente.t.translation", "res://docs/perf-transiciones/antes-caliente.nombre.translation", "res://docs/perf-transiciones/antes-caliente.dur.translation", "res://docs/perf-transiciones/antes-caliente.frames.translation", "res://docs/perf-transiciones/antes-caliente.max.translation", "res://docs/perf-transiciones/antes-caliente.sobre.translation", "res://docs/perf-transiciones/antes-caliente.sobre.translation", "res://docs/perf-transiciones/antes-caliente.pipelines.translation", "res://docs/perf-transiciones/antes-caliente.detalle.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

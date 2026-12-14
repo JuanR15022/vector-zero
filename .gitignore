@@ -1,0 +1,23 @@
+# Motor y descargas (se bajan con tools/README.md)
+tools/godot/
+tools/dl/
+# TTS local de las voces (se instala con tools/voces/instalar_piper.sh, ver docs/VOCES.md)
+tools/piper/
+# TTS local de la muestra de voces v1.5 (se instala con tools/voces/instalar_kokoro.sh, ver docs/VOCES.md)
+tools/kokoro/
+# Audio ya pagado de ElevenLabs (caché por hash; se regenera gratis desde aquí, ver docs/VOCES.md §10)
+tools/voces/cache_elevenlabs/
+tools/voces/.lote_elevenlabs.lock
+# Godot
+.godot/
+*.translation
+# Salidas
+build/
+logs/
+*.tmp
+override.cfg
+__pycache__/
+# Copias de trabajo de agentes
+.claude/
+# Configuración local de conectores del entorno
+/.mcp.json

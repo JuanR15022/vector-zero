@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://bge3u6c7wfrpg"
+
+[deps]
+
+files=["res://docs/perf-transiciones/frio2.t.translation", "res://docs/perf-transiciones/frio2.nombre.translation", "res://docs/perf-transiciones/frio2.dur.translation", "res://docs/perf-transiciones/frio2.frames.translation", "res://docs/perf-transiciones/frio2.max.translation", "res://docs/perf-transiciones/frio2.sobre.translation", "res://docs/perf-transiciones/frio2.sobre.translation", "res://docs/perf-transiciones/frio2.pipelines.translation", "res://docs/perf-transiciones/frio2.detalle.translation"]
+
+source_file="res://docs/perf-transiciones/frio2.csv"
+dest_files=["res://docs/perf-transiciones/frio2.t.translation", "res://docs/perf-transiciones/frio2.nombre.translation", "res://docs/perf-transiciones/frio2.dur.translation", "res://docs/perf-transiciones/frio2.frames.translation", "res://docs/perf-transiciones/frio2.max.translation", "res://docs/perf-transiciones/frio2.sobre.translation", "res://docs/perf-transiciones/frio2.sobre.translation", "res://docs/perf-transiciones/frio2.pipelines.translation", "res://docs/perf-transiciones/frio2.detalle.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true
