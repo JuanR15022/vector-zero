@@ -12,7 +12,9 @@ Código bajo licencia MIT; las voces y los recursos de terceros tienen sus propi
 
 
 ## Cómo abrir
-- Doble clic en **VECTOR ZERO** en el escritorio, o abre `build\VECTOR-ZERO.exe`.
+- Baja `VECTOR-ZERO-1.8.exe` desde [Releases](https://github.com/JuanR15022/vector-zero/releases/latest) y ábrelo con doble clic. Es un solo archivo: no hay que instalar nada.
+- Windows puede mostrar «Windows protegió su PC» porque el archivo no está firmado: pulsa **Más información → Ejecutar de todas formas**.
+- La primera vez tarda unos segundos en «Preparar gráficos»; después abre rápido.
 - El juego usa la tarjeta NVIDIA (RTX) automáticamente. En Opciones › Gráficos se ve qué GPU está en uso.
 
 ## Controles (se cambian todos en Opciones › Controles)
